@@ -13949,7 +13949,7 @@
      "status": "INJURY_RESERVE",
      "expected_return": "2026-12-05",
      "games_missed": 2,
-     "pct_owned": 55.93,
+     "pct_owned": 55.92,
      "ros": {
       "mean": 44.9,
       "p10": 33.2,
@@ -13995,7 +13995,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 64.09,
+     "pct_owned": 64.07,
      "ros": {
       "mean": 44.7,
       "p10": 33.1,
@@ -14041,7 +14041,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 52.77,
+     "pct_owned": 52.73,
      "ros": {
       "mean": 43.3,
       "p10": 33.2,
@@ -14087,7 +14087,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 36.64,
+     "pct_owned": 36.6,
      "ros": {
       "mean": 42.0,
       "p10": 31.1,
@@ -14271,7 +14271,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 65.8,
+     "pct_owned": 65.74,
      "ros": {
       "mean": 40.5,
       "p10": 30.0,
@@ -14317,7 +14317,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 47.26,
+     "pct_owned": 47.24,
      "ros": {
       "mean": 39.8,
       "p10": 26.8,
@@ -14363,7 +14363,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 63.17,
+     "pct_owned": 63.43,
      "ros": {
       "mean": 39.6,
       "p10": 25.5,
@@ -14411,7 +14411,7 @@
      "status": "INJURY_RESERVE",
      "expected_return": "2026-11-30",
      "games_missed": 1,
-     "pct_owned": 53.41,
+     "pct_owned": 53.39,
      "ros": {
       "mean": 28.3,
       "p10": 16.4,
@@ -14503,7 +14503,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 28.39,
+     "pct_owned": 28.35,
      "ros": {
       "mean": 27.8,
       "p10": 17.7,
@@ -14549,7 +14549,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 35.04,
+     "pct_owned": 35.31,
      "ros": {
       "mean": 27.1,
       "p10": 15.7,
@@ -14643,7 +14643,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 77.74,
+     "pct_owned": 77.73,
      "ros": {
       "mean": 49.2,
       "p10": 36.4,
@@ -14727,7 +14727,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 71.34,
+     "pct_owned": 71.3,
      "ros": {
       "mean": 42.3,
       "p10": 29.8,
