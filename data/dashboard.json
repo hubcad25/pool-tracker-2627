@@ -4,7 +4,18 @@
   "id": 5,
   "name": "hubcad25"
  },
- "alerts": [],
+ "alerts": [
+  {
+   "kind": "status",
+   "message": "Sergachev → OUT (bas du corps), retour ~14 déc, manque 6 matchs",
+   "priority": 3
+  },
+  {
+   "kind": "status",
+   "message": "Benson → OUT (haut du corps), retour ~6 déc, manque 3 matchs",
+   "priority": 3
+  }
+ ],
  "players": [
   {
    "espn_id": 3114727,
@@ -193,74 +204,6 @@
    "verdict": "malchanceux"
   },
   {
-   "espn_id": 5149186,
-   "name": "Zach Benson",
-   "pos": "LW",
-   "group": "F",
-   "team": "BUF",
-   "slot": "F",
-   "injury": {
-    "status": "DAY_TO_DAY",
-    "type": "Upper Body",
-    "expected_return": "2026-12-01",
-    "out_for_season": false,
-    "games_missed": 0
-   },
-   "gp": 25.0,
-   "g": 5.0,
-   "a": 18.0,
-   "points": 23.0,
-   "pace": 77.3,
-   "prior": {
-    "p10": 49.5,
-    "p50": 55.5,
-    "p90": 61.5
-   },
-   "ros_prior": {
-    "p10": 34.6,
-    "p50": 38.8,
-    "p90": 43.0
-   },
-   "ros": {
-    "mean": 45.2,
-    "p10": 33.5,
-    "p90": 56.4,
-    "games_left": 58
-   },
-   "final": {
-    "mean": 68.2,
-    "p10": 56.5,
-    "p90": 79.4
-   },
-   "luck": {
-    "expected_points": 21.4,
-    "net_points": 1.6,
-    "goals": {
-     "obs": 5,
-     "expected": 8.9,
-     "shots": 61,
-     "sh_obs": 0.082,
-     "sh_expected": 0.146,
-     "percentile": 0.076
-    },
-    "assists": {
-     "shots": 228,
-     "sh_obs": 0.167,
-     "sh_expected": 0.116,
-     "percentile": 0.988,
-     "obs_goals": 38,
-     "expected_goals": 26.5
-    },
-    "sh": 0.082,
-    "sh_career": 0.102,
-    "g_minus_ixg": -5.3,
-    "oish": 0.167,
-    "oish_career": 0.106,
-    "toi": 20.3
-   },
-   "verdict": "conforme"
-  },
-  {
    "espn_id": 4697382,
    "name": "Alexis Lafreniere",
    "pos": "LW",
@@ -383,6 +326,74 @@
     "toi": 18.9
    },
    "verdict": "malchanceux"
+  },
+  {
+   "espn_id": 5149186,
+   "name": "Zach Benson",
+   "pos": "LW",
+   "group": "F",
+   "team": "BUF",
+   "slot": "F",
+   "injury": {
+    "status": "OUT",
+    "type": "Upper Body",
+    "expected_return": "2026-12-06",
+    "out_for_season": false,
+    "games_missed": 3
+   },
+   "gp": 25.0,
+   "g": 5.0,
+   "a": 18.0,
+   "points": 23.0,
+   "pace": 77.3,
+   "prior": {
+    "p10": 47.7,
+    "p50": 53.5,
+    "p90": 59.3
+   },
+   "ros_prior": {
+    "p10": 32.8,
+    "p50": 36.8,
+    "p90": 40.7
+   },
+   "ros": {
+    "mean": 42.8,
+    "p10": 31.7,
+    "p90": 53.5,
+    "games_left": 55
+   },
+   "final": {
+    "mean": 65.8,
+    "p10": 54.7,
+    "p90": 76.5
+   },
+   "luck": {
+    "expected_points": 21.4,
+    "net_points": 1.6,
+    "goals": {
+     "obs": 5,
+     "expected": 8.9,
+     "shots": 61,
+     "sh_obs": 0.082,
+     "sh_expected": 0.146,
+     "percentile": 0.076
+    },
+    "assists": {
+     "shots": 228,
+     "sh_obs": 0.167,
+     "sh_expected": 0.116,
+     "percentile": 0.988,
+     "obs_goals": 38,
+     "expected_goals": 26.5
+    },
+    "sh": 0.082,
+    "sh_career": 0.102,
+    "g_minus_ixg": -5.3,
+    "oish": 0.167,
+    "oish_career": 0.106,
+    "toi": 20.3
+   },
+   "verdict": "conforme"
   },
   {
    "espn_id": 4697396,
@@ -770,11 +781,11 @@
    "team": "UTA",
    "slot": "D",
    "injury": {
-    "status": "DAY_TO_DAY",
+    "status": "OUT",
     "type": "Lower Body",
-    "expected_return": "2026-11-30",
+    "expected_return": "2026-12-14",
     "out_for_season": false,
-    "games_missed": 0
+    "games_missed": 6
    },
    "gp": 28.0,
    "g": 7.0,
@@ -782,25 +793,25 @@
    "points": 26.0,
    "pace": 78.0,
    "prior": {
-    "p10": 55.6,
-    "p50": 60.3,
-    "p90": 65.1
+    "p10": 51.6,
+    "p50": 56.0,
+    "p90": 60.5
    },
    "ros_prior": {
-    "p10": 37.1,
-    "p50": 40.2,
-    "p90": 43.4
+    "p10": 33.1,
+    "p50": 35.9,
+    "p90": 38.8
    },
    "ros": {
-    "mean": 42.9,
-    "p10": 30.9,
-    "p90": 56.1,
-    "games_left": 56
+    "mean": 38.3,
+    "p10": 27.6,
+    "p90": 50.1,
+    "games_left": 50
    },
    "final": {
-    "mean": 68.9,
-    "p10": 56.9,
-    "p90": 82.1
+    "mean": 64.3,
+    "p10": 53.6,
+    "p90": 76.1
    },
    "luck": {
     "expected_points": 20.9,
@@ -3424,13 +3435,7 @@
     "group": "F",
     "team": "PHI",
     "slot": "F",
-    "injury": {
-     "status": "DAY_TO_DAY",
-     "type": "Illness",
-     "expected_return": "2026-11-30",
-     "out_for_season": false,
-     "games_missed": 0
-    },
+    "injury": null,
     "gp": 27.0,
     "g": 11.0,
     "a": 9.0,
@@ -3554,13 +3559,7 @@
     "group": "F",
     "team": "MTL",
     "slot": "F",
-    "injury": {
-     "status": "INJURY_RESERVE",
-     "type": "Ankle",
-     "expected_return": "2026-11-30",
-     "out_for_season": false,
-     "games_missed": 0
-    },
+    "injury": null,
     "gp": 2.0,
     "g": 1.0,
     "a": 1.0,
@@ -4292,7 +4291,7 @@
     "slot": "F",
     "injury": {
      "status": "DAY_TO_DAY",
-     "type": "Undisclosed",
+     "type": "Upper Body",
      "expected_return": "2026-12-01",
      "out_for_season": false,
      "games_missed": 0
@@ -5200,74 +5199,6 @@
     "verdict": "malchanceux"
    },
    {
-    "espn_id": 5149186,
-    "name": "Zach Benson",
-    "pos": "LW",
-    "group": "F",
-    "team": "BUF",
-    "slot": "F",
-    "injury": {
-     "status": "DAY_TO_DAY",
-     "type": "Upper Body",
-     "expected_return": "2026-12-01",
-     "out_for_season": false,
-     "games_missed": 0
-    },
-    "gp": 25.0,
-    "g": 5.0,
-    "a": 18.0,
-    "points": 23.0,
-    "pace": 77.3,
-    "prior": {
-     "p10": 49.5,
-     "p50": 55.5,
-     "p90": 61.5
-    },
-    "ros_prior": {
-     "p10": 34.6,
-     "p50": 38.8,
-     "p90": 43.0
-    },
-    "ros": {
-     "mean": 45.2,
-     "p10": 33.5,
-     "p90": 56.4,
-     "games_left": 58
-    },
-    "final": {
-     "mean": 68.2,
-     "p10": 56.5,
-     "p90": 79.4
-    },
-    "luck": {
-     "expected_points": 21.4,
-     "net_points": 1.6,
-     "goals": {
-      "obs": 5,
-      "expected": 8.9,
-      "shots": 61,
-      "sh_obs": 0.082,
-      "sh_expected": 0.146,
-      "percentile": 0.076
-     },
-     "assists": {
-      "shots": 228,
-      "sh_obs": 0.167,
-      "sh_expected": 0.116,
-      "percentile": 0.988,
-      "obs_goals": 38,
-      "expected_goals": 26.5
-     },
-     "sh": 0.082,
-     "sh_career": 0.102,
-     "g_minus_ixg": -5.3,
-     "oish": 0.167,
-     "oish_career": 0.106,
-     "toi": 20.3
-    },
-    "verdict": "conforme"
-   },
-   {
     "espn_id": 4697382,
     "name": "Alexis Lafreniere",
     "pos": "LW",
@@ -5390,6 +5321,74 @@
      "toi": 18.9
     },
     "verdict": "malchanceux"
+   },
+   {
+    "espn_id": 5149186,
+    "name": "Zach Benson",
+    "pos": "LW",
+    "group": "F",
+    "team": "BUF",
+    "slot": "F",
+    "injury": {
+     "status": "OUT",
+     "type": "Upper Body",
+     "expected_return": "2026-12-06",
+     "out_for_season": false,
+     "games_missed": 3
+    },
+    "gp": 25.0,
+    "g": 5.0,
+    "a": 18.0,
+    "points": 23.0,
+    "pace": 77.3,
+    "prior": {
+     "p10": 47.7,
+     "p50": 53.5,
+     "p90": 59.3
+    },
+    "ros_prior": {
+     "p10": 32.8,
+     "p50": 36.8,
+     "p90": 40.7
+    },
+    "ros": {
+     "mean": 42.8,
+     "p10": 31.7,
+     "p90": 53.5,
+     "games_left": 55
+    },
+    "final": {
+     "mean": 65.8,
+     "p10": 54.7,
+     "p90": 76.5
+    },
+    "luck": {
+     "expected_points": 21.4,
+     "net_points": 1.6,
+     "goals": {
+      "obs": 5,
+      "expected": 8.9,
+      "shots": 61,
+      "sh_obs": 0.082,
+      "sh_expected": 0.146,
+      "percentile": 0.076
+     },
+     "assists": {
+      "shots": 228,
+      "sh_obs": 0.167,
+      "sh_expected": 0.116,
+      "percentile": 0.988,
+      "obs_goals": 38,
+      "expected_goals": 26.5
+     },
+     "sh": 0.082,
+     "sh_career": 0.102,
+     "g_minus_ixg": -5.3,
+     "oish": 0.167,
+     "oish_career": 0.106,
+     "toi": 20.3
+    },
+    "verdict": "conforme"
    },
    {
     "espn_id": 4697396,
@@ -5777,11 +5776,11 @@
     "team": "UTA",
     "slot": "D",
     "injury": {
-     "status": "DAY_TO_DAY",
+     "status": "OUT",
      "type": "Lower Body",
-     "expected_return": "2026-11-30",
+     "expected_return": "2026-12-14",
      "out_for_season": false,
-     "games_missed": 0
+     "games_missed": 6
     },
     "gp": 28.0,
     "g": 7.0,
@@ -5789,25 +5788,25 @@
     "points": 26.0,
     "pace": 78.0,
     "prior": {
-     "p10": 55.6,
-     "p50": 60.3,
-     "p90": 65.1
+     "p10": 51.6,
+     "p50": 56.0,
+     "p90": 60.5
     },
     "ros_prior": {
-     "p10": 37.1,
-     "p50": 40.2,
-     "p90": 43.4
+     "p10": 33.1,
+     "p50": 35.9,
+     "p90": 38.8
     },
     "ros": {
-     "mean": 42.9,
-     "p10": 30.9,
-     "p90": 56.1,
-     "games_left": 56
+     "mean": 38.3,
+     "p10": 27.6,
+     "p90": 50.1,
+     "games_left": 50
     },
     "final": {
-     "mean": 68.9,
-     "p10": 56.9,
-     "p90": 82.1
+     "mean": 64.3,
+     "p10": 53.6,
+     "p90": 76.1
     },
     "luck": {
      "expected_points": 20.9,
@@ -10306,13 +10305,7 @@
     "group": "F",
     "team": "NYR",
     "slot": "F",
-    "injury": {
-     "status": "INJURY_RESERVE",
-     "type": "Lower Body",
-     "expected_return": "2026-11-30",
-     "out_for_season": false,
-     "games_missed": 0
-    },
+    "injury": null,
     "gp": 21.0,
     "g": 6.0,
     "a": 6.0,
@@ -11239,32 +11232,38 @@
     "group": "F",
     "team": "UTA",
     "slot": "F",
-    "injury": null,
+    "injury": {
+     "status": "OUT",
+     "type": "Undisclosed",
+     "expected_return": "2026-12-02",
+     "out_for_season": false,
+     "games_missed": 1
+    },
     "gp": 25.0,
     "g": 15.0,
     "a": 16.0,
     "points": 31.0,
     "pace": 104.2,
     "prior": {
-     "p10": 58.4,
-     "p50": 67.3,
-     "p90": 76.4
+     "p10": 57.7,
+     "p50": 66.4,
+     "p90": 75.5
     },
     "ros_prior": {
-     "p10": 40.4,
-     "p50": 46.5,
-     "p90": 52.8
+     "p10": 39.7,
+     "p50": 45.7,
+     "p90": 51.9
     },
     "ros": {
-     "mean": 54.4,
-     "p10": 40.3,
-     "p90": 67.9,
-     "games_left": 56
+     "mean": 53.4,
+     "p10": 39.6,
+     "p90": 66.7,
+     "games_left": 55
     },
     "final": {
-     "mean": 85.4,
-     "p10": 71.3,
-     "p90": 98.9
+     "mean": 84.4,
+     "p10": 70.6,
+     "p90": 97.7
     },
     "luck": {
      "expected_points": 24.6,
@@ -11363,7 +11362,13 @@
     "group": "F",
     "team": "CAR",
     "slot": "F",
-    "injury": null,
+    "injury": {
+     "status": "DAY_TO_DAY",
+     "type": "Undisclosed",
+     "expected_return": "2026-11-30",
+     "out_for_season": false,
+     "games_missed": 0
+    },
     "gp": 26.0,
     "g": 11.0,
     "a": 13.0,
@@ -13175,6 +13180,100 @@
    "verdict": "conforme"
   },
   {
+   "espn_id": 5149186,
+   "name": "Zach Benson",
+   "pos": "LW",
+   "team": "BUF",
+   "owner": "HC25",
+   "mine": true,
+   "status": "OUT",
+   "type": "Upper Body",
+   "expected_return": "2026-12-06",
+   "out_for_season": false,
+   "games_missed": 3,
+   "ros": {
+    "mean": 42.8,
+    "p10": 31.7,
+    "p90": 53.5
+   },
+   "gp": 25.0,
+   "points": 23.0,
+   "luck": {
+    "expected_points": 21.4,
+    "net_points": 1.6,
+    "goals": {
+     "obs": 5,
+     "expected": 8.9,
+     "shots": 61,
+     "sh_obs": 0.082,
+     "sh_expected": 0.146,
+     "percentile": 0.076
+    },
+    "assists": {
+     "shots": 228,
+     "sh_obs": 0.167,
+     "sh_expected": 0.116,
+     "percentile": 0.988,
+     "obs_goals": 38,
+     "expected_goals": 26.5
+    },
+    "sh": 0.082,
+    "sh_career": 0.102,
+    "g_minus_ixg": -5.3,
+    "oish": 0.167,
+    "oish_career": 0.106,
+    "toi": 20.3
+   },
+   "verdict": "conforme"
+  },
+  {
+   "espn_id": 4024868,
+   "name": "Mikhail Sergachev",
+   "pos": "D",
+   "team": "UTA",
+   "owner": "HC25",
+   "mine": true,
+   "status": "OUT",
+   "type": "Lower Body",
+   "expected_return": "2026-12-14",
+   "out_for_season": false,
+   "games_missed": 6,
+   "ros": {
+    "mean": 38.3,
+    "p10": 27.6,
+    "p90": 50.1
+   },
+   "gp": 28.0,
+   "points": 26.0,
+   "luck": {
+    "expected_points": 20.9,
+    "net_points": 5.1,
+    "goals": {
+     "obs": 7,
+     "expected": 4.1,
+     "shots": 69,
+     "sh_obs": 0.101,
+     "sh_expected": 0.059,
+     "percentile": 0.917
+    },
+    "assists": {
+     "shots": 305,
+     "sh_obs": 0.154,
+     "sh_expected": 0.136,
+     "percentile": 0.82,
+     "obs_goals": 47,
+     "expected_goals": 41.5
+    },
+    "sh": 0.101,
+    "sh_career": 0.064,
+    "g_minus_ixg": 3.2,
+    "oish": 0.154,
+    "oish_career": 0.119,
+    "toi": 24.2
+   },
+   "verdict": "chanceux"
+  },
+  {
    "espn_id": 5149125,
    "name": "Connor Bedard",
    "pos": "C",
@@ -13316,6 +13415,53 @@
    "verdict": "chanceux"
   },
   {
+   "espn_id": 5080143,
+   "name": "Logan Cooley",
+   "pos": "C",
+   "team": "UTA",
+   "owner": "GFF",
+   "mine": false,
+   "status": "OUT",
+   "type": "Undisclosed",
+   "expected_return": "2026-12-02",
+   "out_for_season": false,
+   "games_missed": 1,
+   "ros": {
+    "mean": 53.4,
+    "p10": 39.6,
+    "p90": 66.7
+   },
+   "gp": 25.0,
+   "points": 31.0,
+   "luck": {
+    "expected_points": 24.6,
+    "net_points": 6.4,
+    "goals": {
+     "obs": 15,
+     "expected": 9.1,
+     "shots": 42,
+     "sh_obs": 0.357,
+     "sh_expected": 0.217,
+     "percentile": 0.981
+    },
+    "assists": {
+     "shots": 217,
+     "sh_obs": 0.138,
+     "sh_expected": 0.134,
+     "percentile": 0.577,
+     "obs_goals": 30,
+     "expected_goals": 29.1
+    },
+    "sh": 0.357,
+    "sh_career": 0.168,
+    "g_minus_ixg": 6.9,
+    "oish": 0.138,
+    "oish_career": 0.117,
+    "toi": 18.9
+   },
+   "verdict": "chanceux"
+  },
+  {
    "espn_id": 3114770,
    "name": "Nick Schmaltz",
    "pos": "C",
@@ -13361,100 +13507,6 @@
     "toi": 17.1
    },
    "verdict": "chanceux"
-  },
-  {
-   "espn_id": 5216860,
-   "name": "Ivan Demidov",
-   "pos": "RW",
-   "team": "MTL",
-   "owner": "AC",
-   "mine": false,
-   "status": "INJURY_RESERVE",
-   "type": "Ankle",
-   "expected_return": "2026-11-30",
-   "out_for_season": false,
-   "games_missed": 0,
-   "ros": {
-    "mean": 44.4,
-    "p10": 32.9,
-    "p90": 55.5
-   },
-   "gp": 2.0,
-   "points": 2.0,
-   "luck": {
-    "expected_points": 1.4,
-    "net_points": 0.6,
-    "goals": {
-     "obs": 1,
-     "expected": 0.5,
-     "shots": 4,
-     "sh_obs": 0.25,
-     "sh_expected": 0.115,
-     "percentile": 0.772
-    },
-    "assists": {
-     "shots": 9,
-     "sh_obs": 0.111,
-     "sh_expected": 0.101,
-     "percentile": 0.577,
-     "obs_goals": 1,
-     "expected_goals": 0.9
-    },
-    "sh": 0.25,
-    "sh_career": 0.152,
-    "g_minus_ixg": 0.6,
-    "oish": 0.111,
-    "oish_career": 0.169,
-    "toi": 15.6
-   },
-   "verdict": "petit_echantillon"
-  },
-  {
-   "espn_id": 4587588,
-   "name": "Pavel Dorofeyev",
-   "pos": "RW",
-   "team": "NYR",
-   "owner": "IGm",
-   "mine": false,
-   "status": "INJURY_RESERVE",
-   "type": "Lower Body",
-   "expected_return": "2026-11-30",
-   "out_for_season": false,
-   "games_missed": 0,
-   "ros": {
-    "mean": 44.2,
-    "p10": 32.7,
-    "p90": 55.1
-   },
-   "gp": 21.0,
-   "points": 12.0,
-   "luck": {
-    "expected_points": 20.4,
-    "net_points": -8.4,
-    "goals": {
-     "obs": 6,
-     "expected": 9.8,
-     "shots": 64,
-     "sh_obs": 0.094,
-     "sh_expected": 0.153,
-     "percentile": 0.092
-    },
-    "assists": {
-     "shots": 137,
-     "sh_obs": 0.066,
-     "sh_expected": 0.116,
-     "percentile": 0.027,
-     "obs_goals": 9,
-     "expected_goals": 15.9
-    },
-    "sh": 0.094,
-    "sh_career": 0.148,
-    "g_minus_ixg": -3.2,
-    "oish": 0.066,
-    "oish_career": 0.097,
-    "toi": 16.8
-   },
-   "verdict": "malchanceux"
   },
   {
    "espn_id": 4233566,
@@ -14034,10 +14086,10 @@
      "name": "Bryan Rust",
      "pos": "RW",
      "team": "PIT",
-     "status": "INJURY_RESERVE",
-     "expected_return": "2026-11-30",
-     "games_missed": 0,
-     "pct_owned": 56.02,
+     "status": "ACTIVE",
+     "expected_return": null,
+     "games_missed": null,
+     "pct_owned": 56.68,
      "ros": {
       "mean": 46.5,
       "p10": 34.4,
@@ -14083,7 +14135,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 64.16,
+     "pct_owned": 64.27,
      "ros": {
       "mean": 44.7,
       "p10": 33.1,
@@ -14129,7 +14181,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 52.9,
+     "pct_owned": 52.93,
      "ros": {
       "mean": 43.3,
       "p10": 33.2,
@@ -14175,7 +14227,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 36.0,
+     "pct_owned": 35.82,
      "ros": {
       "mean": 42.0,
       "p10": 31.1,
@@ -14221,7 +14273,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 84.92,
+     "pct_owned": 84.97,
      "ros": {
       "mean": 41.5,
       "p10": 30.8,
@@ -14267,7 +14319,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 47.53,
+     "pct_owned": 47.56,
      "ros": {
       "mean": 40.6,
       "p10": 27.4,
@@ -14313,7 +14365,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 12.27,
+     "pct_owned": 12.39,
      "ros": {
       "mean": 40.6,
       "p10": 27.4,
@@ -14359,7 +14411,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 65.38,
+     "pct_owned": 65.28,
      "ros": {
       "mean": 40.5,
       "p10": 30.0,
@@ -14405,7 +14457,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 47.35,
+     "pct_owned": 47.39,
      "ros": {
       "mean": 39.8,
       "p10": 26.8,
@@ -14451,7 +14503,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 44.63,
+     "pct_owned": 44.65,
      "ros": {
       "mean": 39.2,
       "p10": 26.5,
@@ -14499,7 +14551,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 8.87,
+     "pct_owned": 9.09,
      "ros": {
       "mean": 28.3,
       "p10": 17.9,
@@ -14545,7 +14597,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 28.3,
+     "pct_owned": 28.49,
      "ros": {
       "mean": 27.8,
       "p10": 17.7,
@@ -14591,7 +14643,7 @@
      "status": "INJURY_RESERVE",
      "expected_return": "2026-12-06",
      "games_missed": 3,
-     "pct_owned": 53.11,
+     "pct_owned": 52.91,
      "ros": {
       "mean": 26.9,
       "p10": 15.6,
@@ -14637,7 +14689,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 52.08,
+     "pct_owned": 52.37,
      "ros": {
       "mean": 26.9,
       "p10": 15.6,
@@ -14683,7 +14735,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 37.53,
+     "pct_owned": 38.28,
      "ros": {
       "mean": 26.9,
       "p10": 15.6,
@@ -14731,7 +14783,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 77.94,
+     "pct_owned": 77.98,
      "ros": {
       "mean": 49.2,
       "p10": 36.4,
@@ -14739,8 +14791,29 @@
      },
      "gain": 16.4,
      "p_better": 0.873,
-     "gp": 19,
+     "gp": 20,
      "points": 24,
+     "luck": null,
+     "verdict": null
+    },
+    {
+     "espn_id": 3069285,
+     "name": "Linus Ullmark",
+     "pos": "G",
+     "team": "OTT",
+     "status": "ACTIVE",
+     "expected_return": null,
+     "games_missed": null,
+     "pct_owned": 93.54,
+     "ros": {
+      "mean": 49.1,
+      "p10": 36.6,
+      "p90": 61.7
+     },
+     "gain": 16.3,
+     "p_better": 0.874,
+     "gp": 16,
+     "points": 28,
      "luck": null,
      "verdict": null
     },
@@ -14752,7 +14825,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 94.14,
+     "pct_owned": 94.16,
      "ros": {
       "mean": 47.5,
       "p10": 34.8,
@@ -14766,27 +14839,6 @@
      "verdict": null
     },
     {
-     "espn_id": 3069285,
-     "name": "Linus Ullmark",
-     "pos": "G",
-     "team": "OTT",
-     "status": "ACTIVE",
-     "expected_return": null,
-     "games_missed": null,
-     "pct_owned": 93.5,
-     "ros": {
-      "mean": 47.2,
-      "p10": 34.7,
-      "p90": 59.7
-     },
-     "gain": 14.4,
-     "p_better": 0.845,
-     "gp": 15,
-     "points": 26,
-     "luck": null,
-     "verdict": null
-    },
-    {
      "espn_id": 4587909,
      "name": "Joel Hofer",
      "pos": "G",
@@ -14794,7 +14846,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 86.15,
+     "pct_owned": 86.17,
      "ros": {
       "mean": 44.4,
       "p10": 31.8,
@@ -14815,7 +14867,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 71.22,
+     "pct_owned": 71.13,
      "ros": {
       "mean": 42.3,
       "p10": 29.8,
@@ -14838,16 +14890,16 @@
    "name": "hubcad25",
    "mine": true,
    "points": 361.0,
-   "ros": 772.1,
-   "final": 1133.1,
-   "sd": 44.41,
+   "ros": 765.1,
+   "final": 1126.1,
+   "sd": 44.1,
    "luck_points": 5.7,
-   "p10": 1076.2,
-   "p90": 1190.0,
-   "ros_p10": 715.2,
-   "ros_p90": 829.0,
-   "p_first": 0.403,
-   "delta_p_first_per_point": 0.00721
+   "p10": 1069.6,
+   "p90": 1182.6,
+   "ros_p10": 708.6,
+   "ros_p90": 821.6,
+   "p_first": 0.353,
+   "delta_p_first_per_point": 0.00698
   },
   {
    "team_id": 9,
@@ -14863,8 +14915,8 @@
    "p90": 1176.0,
    "ros_p10": 688.0,
    "ros_p90": 796.0,
-   "p_first": 0.283,
-   "delta_p_first_per_point": -0.00316
+   "p_first": 0.305,
+   "delta_p_first_per_point": -0.00302
   },
   {
    "team_id": 4,
@@ -14880,8 +14932,8 @@
    "p90": 1162.9,
    "ros_p10": 683.5,
    "ros_p90": 791.9,
-   "p_first": 0.183,
-   "delta_p_first_per_point": -0.00221
+   "p_first": 0.199,
+   "delta_p_first_per_point": -0.00214
   },
   {
    "team_id": 7,
@@ -14897,8 +14949,8 @@
    "p90": 1146.9,
    "ros_p10": 701.1,
    "ros_p90": 809.9,
-   "p_first": 0.102,
-   "delta_p_first_per_point": -0.00136
+   "p_first": 0.111,
+   "delta_p_first_per_point": -0.00132
   },
   {
    "team_id": 12,
@@ -14914,7 +14966,7 @@
    "p90": 1103.5,
    "ros_p10": 673.3,
    "ros_p90": 775.5,
-   "p_first": 0.013,
+   "p_first": 0.015,
    "delta_p_first_per_point": -0.00024
   },
   {
@@ -14931,7 +14983,7 @@
    "p90": 1089.2,
    "ros_p10": 660.4,
    "ros_p90": 757.2,
-   "p_first": 0.005,
+   "p_first": 0.006,
    "delta_p_first_per_point": -0.00011
   },
   {
@@ -14948,7 +15000,7 @@
    "p90": 1090.1,
    "ros_p10": 678.3,
    "ros_p90": 782.1,
-   "p_first": 0.006,
+   "p_first": 0.007,
    "delta_p_first_per_point": -0.00012
   },
   {
@@ -14957,14 +15009,14 @@
    "name": "Gucci Flip Flops",
    "mine": false,
    "points": 319.0,
-   "ros": 709.6,
-   "final": 1028.6,
-   "sd": 39.18,
+   "ros": 708.6,
+   "final": 1027.6,
+   "sd": 39.13,
    "luck_points": 7.9,
-   "p10": 978.4,
-   "p90": 1078.8,
-   "ros_p10": 659.4,
-   "ros_p90": 759.8,
+   "p10": 977.5,
+   "p90": 1077.7,
+   "ros_p10": 658.5,
+   "ros_p90": 758.7,
    "p_first": 0.003,
    "delta_p_first_per_point": -6e-05
   },
@@ -15696,7 +15748,6 @@
   "5048894": 74,
   "5073306": 43,
   "5075840": 25,
-  "5077308": 62,
   "5080143": 92,
   "5080144": 15,
   "5080145": 61,
