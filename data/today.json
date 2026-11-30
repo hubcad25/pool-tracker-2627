@@ -1,6 +1,6 @@
 {
  "date": "2026-11-30",
- "updated": "2026-11-30T08:02:04-05:00",
+ "updated": "2026-11-30T12:02:38-05:00",
  "games": [
   {
    "id": 2026020430,
@@ -8,7 +8,10 @@
    "away": "OTT",
    "home": "NSH",
    "state": "FUT",
-   "goals": null
+   "goals": {
+    "away": 3.163,
+    "home": 2.765
+   }
   },
   {
    "id": 2026020431,
@@ -16,7 +19,10 @@
    "away": "CAR",
    "home": "NYR",
    "state": "FUT",
-   "goals": null
+   "goals": {
+    "away": 3.676,
+    "home": 2.721
+   }
   },
   {
    "id": 2026020432,
@@ -24,7 +30,10 @@
    "away": "CBJ",
    "home": "PIT",
    "state": "FUT",
-   "goals": null
+   "goals": {
+    "away": 3.196,
+    "home": 3.266
+   }
   },
   {
    "id": 2026020433,
@@ -32,7 +41,10 @@
    "away": "PHI",
    "home": "TOR",
    "state": "FUT",
-   "goals": null
+   "goals": {
+    "away": 3.032,
+    "home": 3.366
+   }
   },
   {
    "id": 2026020434,
@@ -40,7 +52,10 @@
    "away": "CHI",
    "home": "WPG",
    "state": "FUT",
-   "goals": null
+   "goals": {
+    "away": 2.49,
+    "home": 3.907
+   }
   },
   {
    "id": 2026020435,
@@ -48,11 +63,14 @@
    "away": "MTL",
    "home": "UTA",
    "state": "FUT",
-   "goals": null
+   "goals": {
+    "away": 3.349,
+    "home": 3.349
+   }
   }
  ],
  "p_first": {
-  "now": 0.394,
+  "now": 0.403,
   "yesterday": 0.394,
   "history": [
    {
@@ -302,6 +320,10 @@
    {
     "day": "2026-11-29",
     "p_first": 0.394
+   },
+   {
+    "day": "2026-11-30",
+    "p_first": 0.403
    }
   ]
  },
@@ -312,9 +334,9 @@
    "name": "hubcad25",
    "mine": true,
    "points": 361.0,
-   "p_first": 0.394,
-   "delta_p_first_per_point": 0.00718,
-   "final": 1132.1,
+   "p_first": 0.403,
+   "delta_p_first_per_point": 0.00721,
+   "final": 1133.1,
    "sd": 44.41,
    "expected_tonight": 6.8,
    "actual_tonight": null,
@@ -329,7 +351,7 @@
      "game_id": 2026020431,
      "opp": "CAR",
      "start": "2026-12-01T00:00:00Z",
-     "expected": 0.97,
+     "expected": 0.98,
      "actual": null,
      "p_start": null
     },
@@ -355,7 +377,7 @@
      "game_id": 2026020431,
      "opp": "@NYR",
      "start": "2026-12-01T00:00:00Z",
-     "expected": 0.72,
+     "expected": 0.73,
      "actual": null,
      "p_start": null
     },
@@ -368,7 +390,7 @@
      "game_id": 2026020431,
      "opp": "CAR",
      "start": "2026-12-01T00:00:00Z",
-     "expected": 0.72,
+     "expected": 0.73,
      "actual": null,
      "p_start": null
     },
@@ -394,7 +416,7 @@
      "game_id": 2026020432,
      "opp": "@PIT",
      "start": "2026-12-01T00:00:00Z",
-     "expected": 0.42,
+     "expected": 0.41,
      "actual": null,
      "p_start": 0.377
     },
@@ -445,10 +467,10 @@
    "name": "Laurent's Lucrative Team",
    "mine": false,
    "points": 380.0,
-   "p_first": 0.28,
-   "delta_p_first_per_point": -0.00307,
-   "final": 1121.4,
-   "sd": 42.18,
+   "p_first": 0.283,
+   "delta_p_first_per_point": -0.00316,
+   "final": 1122.0,
+   "sd": 42.1,
    "expected_tonight": 4.8,
    "actual_tonight": null,
    "playing_tonight": 6,
@@ -462,7 +484,7 @@
      "game_id": 2026020430,
      "opp": "@NSH",
      "start": "2026-11-30T18:00:00Z",
-     "expected": 1.05,
+     "expected": 1.06,
      "actual": null,
      "p_start": null
     },
@@ -488,7 +510,7 @@
      "game_id": 2026020432,
      "opp": "CBJ",
      "start": "2026-12-01T00:00:00Z",
-     "expected": 0.5,
+     "expected": 0.49,
      "actual": null,
      "p_start": null
     },
@@ -539,10 +561,10 @@
    "name": "NWA",
    "mine": false,
    "points": 371.0,
-   "p_first": 0.179,
-   "delta_p_first_per_point": -0.00213,
-   "final": 1107.8,
-   "sd": 42.33,
+   "p_first": 0.183,
+   "delta_p_first_per_point": -0.00221,
+   "final": 1108.7,
+   "sd": 42.29,
    "expected_tonight": 2.8,
    "actual_tonight": null,
    "playing_tonight": 3,
@@ -594,11 +616,11 @@
    "name": "Vincenzo for the win",
    "mine": false,
    "points": 337.0,
-   "p_first": 0.117,
-   "delta_p_first_per_point": -0.00149,
-   "final": 1095.7,
-   "sd": 42.71,
-   "expected_tonight": 5.4,
+   "p_first": 0.102,
+   "delta_p_first_per_point": -0.00136,
+   "final": 1092.5,
+   "sd": 42.46,
+   "expected_tonight": 5.5,
    "actual_tonight": null,
    "playing_tonight": 6,
    "players": [
@@ -637,7 +659,7 @@
      "game_id": 2026020431,
      "opp": "@NYR",
      "start": "2026-12-01T00:00:00Z",
-     "expected": 0.6,
+     "expected": 0.76,
      "actual": null,
      "p_start": 0.531
     },
@@ -688,7 +710,7 @@
    "name": "Rico",
    "mine": false,
    "points": 328.0,
-   "p_first": 0.014,
+   "p_first": 0.013,
    "delta_p_first_per_point": -0.00024,
    "final": 1052.4,
    "sd": 39.89,
@@ -718,7 +740,7 @@
      "game_id": 2026020431,
      "opp": "CAR",
      "start": "2026-12-01T00:00:00Z",
-     "expected": 0.81,
+     "expected": 0.82,
      "actual": null,
      "p_start": null
     },
@@ -744,7 +766,7 @@
      "game_id": 2026020433,
      "opp": "@TOR",
      "start": "2026-12-01T00:30:00Z",
-     "expected": 0.49,
+     "expected": 0.5,
      "actual": null,
      "p_start": null
     }
@@ -756,10 +778,10 @@
    "name": "GSP",
    "mine": false,
    "points": 308.0,
-   "p_first": 0.007,
-   "delta_p_first_per_point": -0.00013,
-   "final": 1039.3,
-   "sd": 40.67,
+   "p_first": 0.006,
+   "delta_p_first_per_point": -0.00012,
+   "final": 1038.2,
+   "sd": 40.46,
    "expected_tonight": 3.1,
    "actual_tonight": null,
    "playing_tonight": 4,
@@ -825,9 +847,9 @@
    "mine": false,
    "points": 332.0,
    "p_first": 0.005,
-   "delta_p_first_per_point": -0.0001,
-   "final": 1040.1,
-   "sd": 37.85,
+   "delta_p_first_per_point": -0.00011,
+   "final": 1040.8,
+   "sd": 37.78,
    "expected_tonight": 4.9,
    "actual_tonight": null,
    "playing_tonight": 6,
@@ -854,7 +876,7 @@
      "game_id": 2026020431,
      "opp": "@NYR",
      "start": "2026-12-01T00:00:00Z",
-     "expected": 0.92,
+     "expected": 0.93,
      "actual": null,
      "p_start": null
     },
@@ -867,7 +889,7 @@
      "game_id": 2026020432,
      "opp": "CBJ",
      "start": "2026-12-01T00:00:00Z",
-     "expected": 0.8,
+     "expected": 0.79,
      "actual": null,
      "p_start": null
     },
@@ -919,10 +941,10 @@
    "mine": false,
    "points": 319.0,
    "p_first": 0.003,
-   "delta_p_first_per_point": -7e-05,
-   "final": 1028.7,
-   "sd": 40.06,
-   "expected_tonight": 4.5,
+   "delta_p_first_per_point": -6e-05,
+   "final": 1028.6,
+   "sd": 39.18,
+   "expected_tonight": 4.6,
    "actual_tonight": null,
    "playing_tonight": 6,
    "players": [
@@ -961,7 +983,7 @@
      "game_id": 2026020431,
      "opp": "@NYR",
      "start": "2026-12-01T00:00:00Z",
-     "expected": 0.88,
+     "expected": 0.89,
      "actual": null,
      "p_start": null
     },
@@ -1014,9 +1036,9 @@
    "points": 301.0,
    "p_first": 0.0,
    "delta_p_first_per_point": -0.0,
-   "final": 950.4,
-   "sd": 38.87,
-   "expected_tonight": 6.5,
+   "final": 949.5,
+   "sd": 38.76,
+   "expected_tonight": 6.7,
    "actual_tonight": null,
    "playing_tonight": 10,
    "players": [
@@ -1029,7 +1051,7 @@
      "game_id": 2026020430,
      "opp": "OTT",
      "start": "2026-11-30T18:00:00Z",
-     "expected": 0.95,
+     "expected": 0.94,
      "actual": null,
      "p_start": null
     },
@@ -1068,7 +1090,7 @@
      "game_id": 2026020431,
      "opp": "CAR",
      "start": "2026-12-01T00:00:00Z",
-     "expected": 0.79,
+     "expected": 0.8,
      "actual": null,
      "p_start": null
     },
@@ -1081,7 +1103,7 @@
      "game_id": 2026020431,
      "opp": "@NYR",
      "start": "2026-12-01T00:00:00Z",
-     "expected": 0.53,
+     "expected": 0.67,
      "actual": null,
      "p_start": 0.469
     },
@@ -1107,7 +1129,7 @@
      "game_id": 2026020433,
      "opp": "PHI",
      "start": "2026-12-01T00:30:00Z",
-     "expected": 1.12,
+     "expected": 1.13,
      "actual": null,
      "p_start": null
     },
@@ -1120,7 +1142,7 @@
      "game_id": 2026020433,
      "opp": "PHI",
      "start": "2026-12-01T00:30:00Z",
-     "expected": 0.57,
+     "expected": 0.58,
      "actual": null,
      "p_start": null
     },
@@ -1133,7 +1155,7 @@
      "game_id": 2026020434,
      "opp": "@WPG",
      "start": "2026-12-01T00:30:00Z",
-     "expected": 0.54,
+     "expected": 0.55,
      "actual": null,
      "p_start": null
     },
@@ -1267,8 +1289,8 @@
    "points": 269.0,
    "p_first": 0.0,
    "delta_p_first_per_point": -0.0,
-   "final": 918.0,
-   "sd": 36.89,
+   "final": 916.5,
+   "sd": 36.83,
    "expected_tonight": 3.8,
    "actual_tonight": null,
    "playing_tonight": 5,
@@ -1282,7 +1304,7 @@
      "game_id": 2026020430,
      "opp": "OTT",
      "start": "2026-11-30T18:00:00Z",
-     "expected": 0.86,
+     "expected": 0.85,
      "actual": null,
      "p_start": null
     },
@@ -1348,8 +1370,8 @@
    "points": 260.0,
    "p_first": 0.0,
    "delta_p_first_per_point": -0.0,
-   "final": 944.0,
-   "sd": 39.17,
+   "final": 944.7,
+   "sd": 39.22,
    "expected_tonight": 5.8,
    "actual_tonight": null,
    "playing_tonight": 8,
@@ -1376,7 +1398,7 @@
      "game_id": 2026020432,
      "opp": "CBJ",
      "start": "2026-12-01T00:00:00Z",
-     "expected": 0.37,
+     "expected": 0.36,
      "actual": null,
      "p_start": null
     },
@@ -1402,7 +1424,7 @@
      "game_id": 2026020433,
      "opp": "@TOR",
      "start": "2026-12-01T00:30:00Z",
-     "expected": 0.73,
+     "expected": 0.74,
      "actual": null,
      "p_start": null
     },
@@ -1415,7 +1437,7 @@
      "game_id": 2026020433,
      "opp": "@TOR",
      "start": "2026-12-01T00:30:00Z",
-     "expected": 0.71,
+     "expected": 0.72,
      "actual": null,
      "p_start": null
     },
@@ -1471,7 +1493,7 @@
    "game_id": 2026020431,
    "opp": "CAR",
    "start": "2026-12-01T00:00:00Z",
-   "expected": 0.97,
+   "expected": 0.98,
    "actual": null,
    "p_start": null,
    "injury": null
@@ -1499,7 +1521,7 @@
    "game_id": 2026020431,
    "opp": "@NYR",
    "start": "2026-12-01T00:00:00Z",
-   "expected": 0.72,
+   "expected": 0.73,
    "actual": null,
    "p_start": null,
    "injury": null
@@ -1513,7 +1535,7 @@
    "game_id": 2026020431,
    "opp": "CAR",
    "start": "2026-12-01T00:00:00Z",
-   "expected": 0.72,
+   "expected": 0.73,
    "actual": null,
    "p_start": null,
    "injury": null
@@ -1541,7 +1563,7 @@
    "game_id": 2026020432,
    "opp": "@PIT",
    "start": "2026-12-01T00:00:00Z",
-   "expected": 0.42,
+   "expected": 0.41,
    "actual": null,
    "p_start": 0.377,
    "injury": null
@@ -1607,8 +1629,8 @@
     "abbrev": "LLT",
     "name": "Laurent's Lucrative Team"
    },
-   "delta_p_first_per_point": -0.00307,
-   "threat": -0.00424
+   "delta_p_first_per_point": -0.00316,
+   "threat": -0.00437
   },
   {
    "espn_id": 4697384,
@@ -1619,7 +1641,7 @@
    "game_id": 2026020430,
    "opp": "@NSH",
    "start": "2026-11-30T18:00:00Z",
-   "expected": 1.05,
+   "expected": 1.06,
    "actual": null,
    "p_start": null,
    "owner": {
@@ -1627,8 +1649,8 @@
     "abbrev": "LLT",
     "name": "Laurent's Lucrative Team"
    },
-   "delta_p_first_per_point": -0.00307,
-   "threat": -0.00323
+   "delta_p_first_per_point": -0.00316,
+   "threat": -0.00335
   },
   {
    "espn_id": 3904173,
@@ -1647,8 +1669,8 @@
     "abbrev": "NWA",
     "name": "NWA"
    },
-   "delta_p_first_per_point": -0.00213,
-   "threat": -0.00257
+   "delta_p_first_per_point": -0.00221,
+   "threat": -0.00268
   },
   {
    "espn_id": 5037,
@@ -1667,28 +1689,8 @@
     "abbrev": "LLT",
     "name": "Laurent's Lucrative Team"
    },
-   "delta_p_first_per_point": -0.00307,
-   "threat": -0.00247
-  },
-  {
-   "espn_id": 3899952,
-   "nhl_id": 8478398,
-   "name": "Kyle Connor",
-   "pos": "LW",
-   "team": "WPG",
-   "game_id": 2026020434,
-   "opp": "CHI",
-   "start": "2026-12-01T00:30:00Z",
-   "expected": 1.42,
-   "actual": null,
-   "p_start": null,
-   "owner": {
-    "team_id": 7,
-    "abbrev": "VFTH",
-    "name": "Vincenzo for the win"
-   },
-   "delta_p_first_per_point": -0.00149,
-   "threat": -0.00212
+   "delta_p_first_per_point": -0.00316,
+   "threat": -0.00252
   },
   {
    "espn_id": 5080230,
@@ -1707,8 +1709,8 @@
     "abbrev": "NWA",
     "name": "NWA"
    },
-   "delta_p_first_per_point": -0.00213,
-   "threat": -0.0021
+   "delta_p_first_per_point": -0.00221,
+   "threat": -0.00217
   },
   {
    "espn_id": 2563036,
@@ -1727,8 +1729,28 @@
     "abbrev": "LLT",
     "name": "Laurent's Lucrative Team"
    },
-   "delta_p_first_per_point": -0.00307,
-   "threat": -0.002
+   "delta_p_first_per_point": -0.00316,
+   "threat": -0.00206
+  },
+  {
+   "espn_id": 3899952,
+   "nhl_id": 8478398,
+   "name": "Kyle Connor",
+   "pos": "LW",
+   "team": "WPG",
+   "game_id": 2026020434,
+   "opp": "CHI",
+   "start": "2026-12-01T00:30:00Z",
+   "expected": 1.42,
+   "actual": null,
+   "p_start": null,
+   "owner": {
+    "team_id": 7,
+    "abbrev": "VFTH",
+    "name": "Vincenzo for the win"
+   },
+   "delta_p_first_per_point": -0.00136,
+   "threat": -0.00193
   },
   {
    "espn_id": 3539,
@@ -1739,7 +1761,7 @@
    "game_id": 2026020432,
    "opp": "CBJ",
    "start": "2026-12-01T00:00:00Z",
-   "expected": 0.5,
+   "expected": 0.49,
    "actual": null,
    "p_start": null,
    "owner": {
@@ -1747,8 +1769,8 @@
     "abbrev": "LLT",
     "name": "Laurent's Lucrative Team"
    },
-   "delta_p_first_per_point": -0.00307,
-   "threat": -0.00152
+   "delta_p_first_per_point": -0.00316,
+   "threat": -0.00156
   }
  ]
 }

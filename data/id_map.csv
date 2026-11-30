@@ -481,7 +481,7 @@ espn_id,nhl_id,canonical_id,name,method
 3151325,,mark_friedman,Mark Friedman,unmatched
 3151341,,,Kaapo Kahkonen,unmatched
 3151741,8478046,danton_heinen,Danton Heinen,name
-3151763,,pierre_engvall,Pierre Engvall,unmatched
+3151763,8478115,pierre_engvall,Pierre Engvall,name
 3151784,8478055,gustav_forsling,Gustav Forsling,name
 3151981,8478009,ilya_sorokin,Ilya Sorokin,name
 3527554,8478366,frank_vatrano,Frank Vatrano,name
@@ -1038,7 +1038,7 @@ espn_id,nhl_id,canonical_id,name,method
 4697681,8481806,louis_crevier,Louis Crevier,name
 4697683,8482076,nico_daws,Nico Daws,name
 4697686,8482487,jakub_dobes,Jakub Dobes,name
-4697689,,,Riley Duran,unmatched
+4697689,8482213,,Riley Duran,name
 4697699,8482081,,Sean Farrell,name
 4697701,,,Jean-Luc Foudy,unmatched
 4697705,8482193,,Dylan Garand,name
@@ -1413,7 +1413,7 @@ espn_id,nhl_id,canonical_id,name,method
 5188510,8483463,aleksanteri_kaskimaki,Aleksanteri Kaskimaki,name
 5188523,8482178,ian_moore,Ian Moore,name
 5188534,8484268,,Nikita Tolopilo,name
-5188544,,kirill_kudryavtsev,Kirill Kudryavtsev,unmatched
+5188544,8483467,kirill_kudryavtsev,Kirill Kudryavtsev,name
 5188554,,hunter_brzustewicz,Hunter Brzustewicz,unmatched
 5188570,,,Vyacheslav Buteyets,unmatched
 5188581,,,Carl Lindbom,unmatched
