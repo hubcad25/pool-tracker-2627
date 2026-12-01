@@ -1,6 +1,6 @@
 {
  "date": "2026-12-01",
- "updated": "2026-12-01T12:02:05-05:00",
+ "updated": "2026-12-01T12:02:39-05:00",
  "games": [
   {
    "id": 2026020436,
@@ -8,7 +8,10 @@
    "away": "CGY",
    "home": "DET",
    "state": "FUT",
-   "goals": null
+   "goals": {
+    "away": 2.578,
+    "home": 3.156
+   }
   },
   {
    "id": 2026020438,
@@ -16,7 +19,10 @@
    "away": "FLA",
    "home": "NYI",
    "state": "FUT",
-   "goals": null
+   "goals": {
+    "away": 3.019,
+    "home": 2.755
+   }
   },
   {
    "id": 2026020439,
@@ -24,7 +30,10 @@
    "away": "VAN",
    "home": "WSH",
    "state": "FUT",
-   "goals": null
+   "goals": {
+    "away": 2.646,
+    "home": 4.443
+   }
   },
   {
    "id": 2026020437,
@@ -32,7 +41,10 @@
    "away": "SJS",
    "home": "NJD",
    "state": "FUT",
-   "goals": null
+   "goals": {
+    "away": 2.612,
+    "home": 4.058
+   }
   },
   {
    "id": 2026020440,
@@ -40,7 +52,10 @@
    "away": "COL",
    "home": "BOS",
    "state": "FUT",
-   "goals": null
+   "goals": {
+    "away": 3.059,
+    "home": 2.923
+   }
   },
   {
    "id": 2026020441,
@@ -48,7 +63,10 @@
    "away": "BUF",
    "home": "EDM",
    "state": "FUT",
-   "goals": null
+   "goals": {
+    "away": 3.091,
+    "home": 3.509
+   }
   },
   {
    "id": 2026020442,
@@ -56,7 +74,10 @@
    "away": "DAL",
    "home": "SEA",
    "state": "FUT",
-   "goals": null
+   "goals": {
+    "away": 3.332,
+    "home": 2.596
+   }
   },
   {
    "id": 2026020443,
@@ -64,7 +85,10 @@
    "away": "MIN",
    "home": "ANA",
    "state": "FUT",
-   "goals": null
+   "goals": {
+    "away": 3.646,
+    "home": 3.024
+   }
   },
   {
    "id": 2026020444,
@@ -72,11 +96,14 @@
    "away": "VGK",
    "home": "LAK",
    "state": "FUT",
-   "goals": null
+   "goals": {
+    "away": 3.304,
+    "home": 3.094
+   }
   }
  ],
  "p_first": {
-  "now": 0.353,
+  "now": 0.377,
   "yesterday": 0.353,
   "history": [
    {
@@ -330,6 +357,10 @@
    {
     "day": "2026-11-30",
     "p_first": 0.353
+   },
+   {
+    "day": "2026-12-01",
+    "p_first": 0.377
    }
   ]
  },
@@ -340,10 +371,10 @@
    "name": "hubcad25",
    "mine": true,
    "points": 368.0,
-   "p_first": 0.353,
-   "delta_p_first_per_point": 0.00698,
-   "final": 1126.1,
-   "sd": 44.1,
+   "p_first": 0.377,
+   "delta_p_first_per_point": 0.00714,
+   "final": 1129.9,
+   "sd": 43.98,
    "expected_tonight": 6.8,
    "actual_tonight": null,
    "playing_tonight": 7,
@@ -447,10 +478,10 @@
    "name": "Laurent's Lucrative Team",
    "mine": false,
    "points": 385.0,
-   "p_first": 0.305,
-   "delta_p_first_per_point": -0.00302,
-   "final": 1122.0,
-   "sd": 42.1,
+   "p_first": 0.294,
+   "delta_p_first_per_point": -0.00311,
+   "final": 1122.4,
+   "sd": 41.84,
    "expected_tonight": 7.5,
    "actual_tonight": null,
    "playing_tonight": 9,
@@ -580,10 +611,10 @@
    "name": "NWA",
    "mine": false,
    "points": 373.0,
-   "p_first": 0.199,
+   "p_first": 0.186,
    "delta_p_first_per_point": -0.00214,
-   "final": 1108.7,
-   "sd": 42.29,
+   "final": 1108.4,
+   "sd": 42.14,
    "expected_tonight": 10.5,
    "actual_tonight": null,
    "playing_tonight": 13,
@@ -765,10 +796,10 @@
    "name": "Vincenzo for the win",
    "mine": false,
    "points": 343.0,
-   "p_first": 0.111,
-   "delta_p_first_per_point": -0.00132,
-   "final": 1092.5,
-   "sd": 42.46,
+   "p_first": 0.118,
+   "delta_p_first_per_point": -0.00147,
+   "final": 1095.8,
+   "sd": 42.18,
    "expected_tonight": 5.8,
    "actual_tonight": null,
    "playing_tonight": 7,
@@ -872,11 +903,11 @@
    "name": "Rico",
    "mine": false,
    "points": 330.0,
-   "p_first": 0.015,
-   "delta_p_first_per_point": -0.00024,
-   "final": 1052.4,
-   "sd": 39.89,
-   "expected_tonight": 8.3,
+   "p_first": 0.011,
+   "delta_p_first_per_point": -0.0002,
+   "final": 1049.1,
+   "sd": 39.62,
+   "expected_tonight": 8.4,
    "actual_tonight": null,
    "playing_tonight": 11,
    "players": [
@@ -889,7 +920,7 @@
      "game_id": 2026020438,
      "opp": "@NYI",
      "start": "2026-12-02T00:00:00Z",
-     "expected": 0.79,
+     "expected": 0.86,
      "actual": null,
      "p_start": 0.697
     },
@@ -1032,9 +1063,9 @@
    "mine": false,
    "points": 312.0,
    "p_first": 0.007,
-   "delta_p_first_per_point": -0.00012,
-   "final": 1038.2,
-   "sd": 40.46,
+   "delta_p_first_per_point": -0.00013,
+   "final": 1039.4,
+   "sd": 40.55,
    "expected_tonight": 8.6,
    "actual_tonight": null,
    "playing_tonight": 10,
@@ -1177,11 +1208,11 @@
    "name": "Estrie Monsters",
    "mine": false,
    "points": 333.0,
-   "p_first": 0.006,
-   "delta_p_first_per_point": -0.00011,
-   "final": 1040.8,
-   "sd": 37.78,
-   "expected_tonight": 7.1,
+   "p_first": 0.004,
+   "delta_p_first_per_point": -8e-05,
+   "final": 1035.7,
+   "sd": 37.46,
+   "expected_tonight": 7.3,
    "actual_tonight": null,
    "playing_tonight": 9,
    "players": [
@@ -1285,7 +1316,7 @@
      "game_id": 2026020442,
      "opp": "@SEA",
      "start": "2026-12-02T02:40:00Z",
-     "expected": 0.92,
+     "expected": 1.13,
      "actual": null,
      "p_start": 0.815
     },
@@ -1310,11 +1341,11 @@
    "name": "Gucci Flip Flops",
    "mine": false,
    "points": 322.0,
-   "p_first": 0.003,
-   "delta_p_first_per_point": -6e-05,
-   "final": 1027.6,
-   "sd": 39.13,
-   "expected_tonight": 7.7,
+   "p_first": 0.002,
+   "delta_p_first_per_point": -5e-05,
+   "final": 1025.5,
+   "sd": 38.89,
+   "expected_tonight": 7.9,
    "actual_tonight": null,
    "playing_tonight": 10,
    "players": [
@@ -1397,6 +1428,19 @@
      "p_start": null
     },
     {
+     "espn_id": 4874737,
+     "nhl_id": 8482661,
+     "name": "Jesper Wallstedt",
+     "pos": "G",
+     "team": "MIN",
+     "game_id": 2026020443,
+     "opp": "@ANA",
+     "start": "2026-12-02T03:00:00Z",
+     "expected": 1.05,
+     "actual": null,
+     "p_start": 0.797
+    },
+    {
      "espn_id": 5149153,
      "nhl_id": 8484153,
      "name": "Leo Carlsson",
@@ -1408,19 +1452,6 @@
      "expected": 0.99,
      "actual": null,
      "p_start": null
-    },
-    {
-     "espn_id": 4874737,
-     "nhl_id": 8482661,
-     "name": "Jesper Wallstedt",
-     "pos": "G",
-     "team": "MIN",
-     "game_id": 2026020443,
-     "opp": "@ANA",
-     "start": "2026-12-02T03:00:00Z",
-     "expected": 0.9,
-     "actual": null,
-     "p_start": 0.797
     },
     {
      "espn_id": 4874722,
@@ -1458,8 +1489,8 @@
    "points": 303.0,
    "p_first": 0.0,
    "delta_p_first_per_point": -0.0,
-   "final": 949.5,
-   "sd": 38.76,
+   "final": 939.3,
+   "sd": 38.11,
    "expected_tonight": 4.4,
    "actual_tonight": null,
    "playing_tonight": 6,
@@ -1552,8 +1583,8 @@
    "points": 281.0,
    "p_first": 0.0,
    "delta_p_first_per_point": -0.0,
-   "final": 946.1,
-   "sd": 38.27,
+   "final": 946.7,
+   "sd": 38.02,
    "expected_tonight": 4.9,
    "actual_tonight": null,
    "playing_tonight": 7,
@@ -1659,8 +1690,8 @@
    "points": 270.0,
    "p_first": 0.0,
    "delta_p_first_per_point": -0.0,
-   "final": 916.5,
-   "sd": 36.83,
+   "final": 913.0,
+   "sd": 36.55,
    "expected_tonight": 6.5,
    "actual_tonight": null,
    "playing_tonight": 9,
@@ -1752,7 +1783,7 @@
      "game_id": 2026020440,
      "opp": "@BOS",
      "start": "2026-12-02T01:00:00Z",
-     "expected": 0.79,
+     "expected": 0.82,
      "actual": null,
      "p_start": 0.697
     },
@@ -1792,8 +1823,8 @@
    "points": 263.0,
    "p_first": 0.0,
    "delta_p_first_per_point": -0.0,
-   "final": 944.7,
-   "sd": 39.22,
+   "final": 934.9,
+   "sd": 39.11,
    "expected_tonight": 5.0,
    "actual_tonight": null,
    "playing_tonight": 7,
@@ -2010,8 +2041,8 @@
     "abbrev": "LLT",
     "name": "Laurent's Lucrative Team"
    },
-   "delta_p_first_per_point": -0.00302,
-   "threat": -0.00529
+   "delta_p_first_per_point": -0.00311,
+   "threat": -0.00544
   },
   {
    "espn_id": 3899937,
@@ -2030,8 +2061,8 @@
     "abbrev": "LLT",
     "name": "Laurent's Lucrative Team"
    },
-   "delta_p_first_per_point": -0.00302,
-   "threat": -0.00348
+   "delta_p_first_per_point": -0.00311,
+   "threat": -0.00359
   },
   {
    "espn_id": 4565222,
@@ -2070,8 +2101,8 @@
     "abbrev": "LLT",
     "name": "Laurent's Lucrative Team"
    },
-   "delta_p_first_per_point": -0.00302,
-   "threat": -0.00276
+   "delta_p_first_per_point": -0.00311,
+   "threat": -0.00285
   },
   {
    "espn_id": 4352722,
@@ -2110,8 +2141,8 @@
     "abbrev": "LLT",
     "name": "Laurent's Lucrative Team"
    },
-   "delta_p_first_per_point": -0.00302,
-   "threat": -0.00234
+   "delta_p_first_per_point": -0.00311,
+   "threat": -0.00241
   },
   {
    "espn_id": 4233566,
@@ -2130,8 +2161,8 @@
     "abbrev": "LLT",
     "name": "Laurent's Lucrative Team"
    },
-   "delta_p_first_per_point": -0.00302,
-   "threat": -0.00229
+   "delta_p_first_per_point": -0.00311,
+   "threat": -0.00236
   },
   {
    "espn_id": 4024854,
