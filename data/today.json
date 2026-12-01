@@ -1,6 +1,6 @@
 {
  "date": "2026-11-30",
- "updated": "2026-11-30T17:23:12-05:00",
+ "updated": "2026-11-30T23:02:09-05:00",
  "games": [
   {
    "id": 2026020430,
@@ -18,7 +18,7 @@
    "start": "2026-12-01T00:00:00Z",
    "away": "CAR",
    "home": "NYR",
-   "state": "FUT",
+   "state": "FINAL",
    "goals": {
     "away": 3.676,
     "home": 2.721
@@ -29,7 +29,7 @@
    "start": "2026-12-01T00:00:00Z",
    "away": "CBJ",
    "home": "PIT",
-   "state": "FUT",
+   "state": "FINAL",
    "goals": {
     "away": 3.196,
     "home": 3.266
@@ -40,7 +40,7 @@
    "start": "2026-12-01T00:30:00Z",
    "away": "PHI",
    "home": "TOR",
-   "state": "FUT",
+   "state": "FINAL",
    "goals": {
     "away": 3.032,
     "home": 3.366
@@ -51,7 +51,7 @@
    "start": "2026-12-01T00:30:00Z",
    "away": "CHI",
    "home": "WPG",
-   "state": "FUT",
+   "state": "FINAL",
    "goals": {
     "away": 2.49,
     "home": 3.907
@@ -62,7 +62,7 @@
    "start": "2026-12-01T02:30:00Z",
    "away": "MTL",
    "home": "UTA",
-   "state": "FUT",
+   "state": "LIVE",
    "goals": {
     "away": 3.349,
     "home": 3.349
@@ -339,7 +339,7 @@
    "final": 1126.1,
    "sd": 44.1,
    "expected_tonight": 6.8,
-   "actual_tonight": 0,
+   "actual_tonight": 7,
    "playing_tonight": 9,
    "players": [
     {
@@ -352,7 +352,7 @@
      "opp": "CAR",
      "start": "2026-12-01T00:00:00Z",
      "expected": 0.98,
-     "actual": null,
+     "actual": 0,
      "p_start": null
     },
     {
@@ -365,7 +365,7 @@
      "opp": "@NYR",
      "start": "2026-12-01T00:00:00Z",
      "expected": 0.88,
-     "actual": null,
+     "actual": 3,
      "p_start": null
     },
     {
@@ -378,7 +378,7 @@
      "opp": "@NYR",
      "start": "2026-12-01T00:00:00Z",
      "expected": 0.73,
-     "actual": null,
+     "actual": 1,
      "p_start": null
     },
     {
@@ -391,7 +391,7 @@
      "opp": "CAR",
      "start": "2026-12-01T00:00:00Z",
      "expected": 0.73,
-     "actual": null,
+     "actual": 0,
      "p_start": null
     },
     {
@@ -404,7 +404,7 @@
      "opp": "@PIT",
      "start": "2026-12-01T00:00:00Z",
      "expected": 0.63,
-     "actual": null,
+     "actual": 1,
      "p_start": null
     },
     {
@@ -417,7 +417,7 @@
      "opp": "@PIT",
      "start": "2026-12-01T00:00:00Z",
      "expected": 0.41,
-     "actual": null,
+     "actual": 0,
      "p_start": 0.377
     },
     {
@@ -430,7 +430,7 @@
      "opp": "CHI",
      "start": "2026-12-01T00:30:00Z",
      "expected": 0.97,
-     "actual": null,
+     "actual": 1,
      "p_start": null
     },
     {
@@ -443,7 +443,7 @@
      "opp": "PHI",
      "start": "2026-12-01T00:30:00Z",
      "expected": 0.68,
-     "actual": null,
+     "actual": 1,
      "p_start": null
     },
     {
@@ -472,7 +472,7 @@
    "final": 1122.0,
    "sd": 42.1,
    "expected_tonight": 4.8,
-   "actual_tonight": 3,
+   "actual_tonight": 4,
    "playing_tonight": 6,
    "players": [
     {
@@ -511,7 +511,7 @@
      "opp": "CBJ",
      "start": "2026-12-01T00:00:00Z",
      "expected": 0.49,
-     "actual": null,
+     "actual": 0,
      "p_start": null
     },
     {
@@ -524,7 +524,7 @@
      "opp": "CHI",
      "start": "2026-12-01T00:30:00Z",
      "expected": 1.38,
-     "actual": null,
+     "actual": 1,
      "p_start": null
     },
     {
@@ -566,7 +566,7 @@
    "final": 1108.7,
    "sd": 42.29,
    "expected_tonight": 2.8,
-   "actual_tonight": 0,
+   "actual_tonight": 1,
    "playing_tonight": 3,
    "players": [
     {
@@ -579,7 +579,7 @@
      "opp": "@NYR",
      "start": "2026-12-01T00:00:00Z",
      "expected": 1.21,
-     "actual": null,
+     "actual": 1,
      "p_start": null
     },
     {
@@ -621,7 +621,7 @@
    "final": 1092.5,
    "sd": 42.46,
    "expected_tonight": 5.5,
-   "actual_tonight": 0,
+   "actual_tonight": 6,
    "playing_tonight": 6,
    "players": [
     {
@@ -634,7 +634,7 @@
      "opp": "CBJ",
      "start": "2026-12-01T00:00:00Z",
      "expected": 0.9,
-     "actual": null,
+     "actual": 1,
      "p_start": null
     },
     {
@@ -647,7 +647,7 @@
      "opp": "CBJ",
      "start": "2026-12-01T00:00:00Z",
      "expected": 0.89,
-     "actual": null,
+     "actual": 1,
      "p_start": null
     },
     {
@@ -660,7 +660,7 @@
      "opp": "@NYR",
      "start": "2026-12-01T00:00:00Z",
      "expected": 0.76,
-     "actual": null,
+     "actual": 3,
      "p_start": 0.531
     },
     {
@@ -673,7 +673,7 @@
      "opp": "CHI",
      "start": "2026-12-01T00:30:00Z",
      "expected": 1.42,
-     "actual": null,
+     "actual": 0,
      "p_start": null
     },
     {
@@ -686,7 +686,7 @@
      "opp": "PHI",
      "start": "2026-12-01T00:30:00Z",
      "expected": 0.72,
-     "actual": null,
+     "actual": 1,
      "p_start": null
     },
     {
@@ -715,7 +715,7 @@
    "final": 1052.4,
    "sd": 39.89,
    "expected_tonight": 3.1,
-   "actual_tonight": 0,
+   "actual_tonight": 2,
    "playing_tonight": 4,
    "players": [
     {
@@ -728,7 +728,7 @@
      "opp": "@NYR",
      "start": "2026-12-01T00:00:00Z",
      "expected": 0.84,
-     "actual": null,
+     "actual": 1,
      "p_start": null
     },
     {
@@ -741,7 +741,7 @@
      "opp": "CAR",
      "start": "2026-12-01T00:00:00Z",
      "expected": 0.82,
-     "actual": null,
+     "actual": 0,
      "p_start": null
     },
     {
@@ -754,7 +754,7 @@
      "opp": "PHI",
      "start": "2026-12-01T00:30:00Z",
      "expected": 0.98,
-     "actual": null,
+     "actual": 0,
      "p_start": null
     },
     {
@@ -767,7 +767,7 @@
      "opp": "@TOR",
      "start": "2026-12-01T00:30:00Z",
      "expected": 0.5,
-     "actual": null,
+     "actual": 1,
      "p_start": null
     }
    ]
@@ -783,7 +783,7 @@
    "final": 1038.2,
    "sd": 40.46,
    "expected_tonight": 3.1,
-   "actual_tonight": 0,
+   "actual_tonight": 4,
    "playing_tonight": 4,
    "players": [
     {
@@ -796,7 +796,7 @@
      "opp": "@PIT",
      "start": "2026-12-01T00:00:00Z",
      "expected": 0.73,
-     "actual": null,
+     "actual": 2,
      "p_start": null
     },
     {
@@ -809,7 +809,7 @@
      "opp": "@PIT",
      "start": "2026-12-01T00:00:00Z",
      "expected": 0.67,
-     "actual": null,
+     "actual": 1,
      "p_start": null
     },
     {
@@ -822,7 +822,7 @@
      "opp": "CHI",
      "start": "2026-12-01T00:30:00Z",
      "expected": 0.88,
-     "actual": null,
+     "actual": 0,
      "p_start": null
     },
     {
@@ -835,7 +835,7 @@
      "opp": "@TOR",
      "start": "2026-12-01T00:30:00Z",
      "expected": 0.86,
-     "actual": null,
+     "actual": 1,
      "p_start": null
     }
    ]
@@ -877,7 +877,7 @@
      "opp": "@NYR",
      "start": "2026-12-01T00:00:00Z",
      "expected": 0.93,
-     "actual": null,
+     "actual": 0,
      "p_start": null
     },
     {
@@ -890,7 +890,7 @@
      "opp": "CBJ",
      "start": "2026-12-01T00:00:00Z",
      "expected": 0.79,
-     "actual": null,
+     "actual": 0,
      "p_start": null
     },
     {
@@ -903,7 +903,7 @@
      "opp": "PHI",
      "start": "2026-12-01T00:30:00Z",
      "expected": 0.52,
-     "actual": null,
+     "actual": 0,
      "p_start": null
     },
     {
@@ -945,7 +945,7 @@
    "final": 1027.6,
    "sd": 39.13,
    "expected_tonight": 4.6,
-   "actual_tonight": 1,
+   "actual_tonight": 3,
    "playing_tonight": 6,
    "players": [
     {
@@ -984,7 +984,7 @@
      "opp": "@NYR",
      "start": "2026-12-01T00:00:00Z",
      "expected": 0.89,
-     "actual": null,
+     "actual": 0,
      "p_start": null
     },
     {
@@ -997,7 +997,7 @@
      "opp": "@NYR",
      "start": "2026-12-01T00:00:00Z",
      "expected": 0.77,
-     "actual": null,
+     "actual": 0,
      "p_start": null
     },
     {
@@ -1010,7 +1010,7 @@
      "opp": "@WPG",
      "start": "2026-12-01T00:30:00Z",
      "expected": 0.44,
-     "actual": null,
+     "actual": 2,
      "p_start": null
     },
     {
@@ -1039,7 +1039,7 @@
    "final": 949.5,
    "sd": 38.76,
    "expected_tonight": 6.7,
-   "actual_tonight": 0,
+   "actual_tonight": 2,
    "playing_tonight": 10,
    "players": [
     {
@@ -1091,7 +1091,7 @@
      "opp": "CAR",
      "start": "2026-12-01T00:00:00Z",
      "expected": 0.8,
-     "actual": null,
+     "actual": 0,
      "p_start": null
     },
     {
@@ -1104,7 +1104,7 @@
      "opp": "@NYR",
      "start": "2026-12-01T00:00:00Z",
      "expected": 0.67,
-     "actual": null,
+     "actual": 0,
      "p_start": 0.469
     },
     {
@@ -1117,7 +1117,7 @@
      "opp": "@NYR",
      "start": "2026-12-01T00:00:00Z",
      "expected": 0.4,
-     "actual": null,
+     "actual": 0,
      "p_start": null
     },
     {
@@ -1130,7 +1130,7 @@
      "opp": "PHI",
      "start": "2026-12-01T00:30:00Z",
      "expected": 1.13,
-     "actual": null,
+     "actual": 2,
      "p_start": null
     },
     {
@@ -1143,7 +1143,7 @@
      "opp": "PHI",
      "start": "2026-12-01T00:30:00Z",
      "expected": 0.58,
-     "actual": null,
+     "actual": 0,
      "p_start": null
     },
     {
@@ -1156,7 +1156,7 @@
      "opp": "@WPG",
      "start": "2026-12-01T00:30:00Z",
      "expected": 0.55,
-     "actual": null,
+     "actual": 0,
      "p_start": null
     },
     {
@@ -1169,7 +1169,7 @@
      "opp": "@TOR",
      "start": "2026-12-01T00:30:00Z",
      "expected": 0.48,
-     "actual": null,
+     "actual": 0,
      "p_start": null
     }
    ]
@@ -1185,7 +1185,7 @@
    "final": 946.1,
    "sd": 38.27,
    "expected_tonight": 4.6,
-   "actual_tonight": 0,
+   "actual_tonight": 4,
    "playing_tonight": 7,
    "players": [
     {
@@ -1211,7 +1211,7 @@
      "opp": "@PIT",
      "start": "2026-12-01T00:00:00Z",
      "expected": 0.99,
-     "actual": null,
+     "actual": 3,
      "p_start": null
     },
     {
@@ -1224,7 +1224,7 @@
      "opp": "CAR",
      "start": "2026-12-01T00:00:00Z",
      "expected": 0.69,
-     "actual": null,
+     "actual": 0,
      "p_start": null
     },
     {
@@ -1237,7 +1237,7 @@
      "opp": "@TOR",
      "start": "2026-12-01T00:30:00Z",
      "expected": 0.39,
-     "actual": null,
+     "actual": 1,
      "p_start": null
     },
     {
@@ -1292,7 +1292,7 @@
    "final": 916.5,
    "sd": 36.83,
    "expected_tonight": 3.8,
-   "actual_tonight": 0,
+   "actual_tonight": 1,
    "playing_tonight": 5,
    "players": [
     {
@@ -1318,7 +1318,7 @@
      "opp": "PHI",
      "start": "2026-12-01T00:30:00Z",
      "expected": 0.78,
-     "actual": null,
+     "actual": 0,
      "p_start": null
     },
     {
@@ -1331,7 +1331,7 @@
      "opp": "@WPG",
      "start": "2026-12-01T00:30:00Z",
      "expected": 0.68,
-     "actual": null,
+     "actual": 0,
      "p_start": null
     },
     {
@@ -1344,7 +1344,7 @@
      "opp": "CHI",
      "start": "2026-12-01T00:30:00Z",
      "expected": 0.53,
-     "actual": null,
+     "actual": 1,
      "p_start": null
     },
     {
@@ -1373,7 +1373,7 @@
    "final": 944.7,
    "sd": 39.22,
    "expected_tonight": 5.8,
-   "actual_tonight": 0,
+   "actual_tonight": 2,
    "playing_tonight": 8,
    "players": [
     {
@@ -1386,7 +1386,7 @@
      "opp": "@PIT",
      "start": "2026-12-01T00:00:00Z",
      "expected": 0.39,
-     "actual": null,
+     "actual": 0,
      "p_start": null
     },
     {
@@ -1399,7 +1399,7 @@
      "opp": "CBJ",
      "start": "2026-12-01T00:00:00Z",
      "expected": 0.36,
-     "actual": null,
+     "actual": 1,
      "p_start": null
     },
     {
@@ -1412,7 +1412,7 @@
      "opp": "PHI",
      "start": "2026-12-01T00:30:00Z",
      "expected": 0.91,
-     "actual": null,
+     "actual": 0,
      "p_start": null
     },
     {
@@ -1425,7 +1425,7 @@
      "opp": "@TOR",
      "start": "2026-12-01T00:30:00Z",
      "expected": 0.74,
-     "actual": null,
+     "actual": 1,
      "p_start": null
     },
     {
@@ -1438,7 +1438,7 @@
      "opp": "@TOR",
      "start": "2026-12-01T00:30:00Z",
      "expected": 0.72,
-     "actual": null,
+     "actual": 0,
      "p_start": null
     },
     {
@@ -1494,7 +1494,7 @@
    "opp": "CAR",
    "start": "2026-12-01T00:00:00Z",
    "expected": 0.98,
-   "actual": null,
+   "actual": 0,
    "p_start": null,
    "injury": null
   },
@@ -1508,7 +1508,7 @@
    "opp": "@NYR",
    "start": "2026-12-01T00:00:00Z",
    "expected": 0.88,
-   "actual": null,
+   "actual": 3,
    "p_start": null,
    "injury": null
   },
@@ -1522,7 +1522,7 @@
    "opp": "@NYR",
    "start": "2026-12-01T00:00:00Z",
    "expected": 0.73,
-   "actual": null,
+   "actual": 1,
    "p_start": null,
    "injury": null
   },
@@ -1536,7 +1536,7 @@
    "opp": "CAR",
    "start": "2026-12-01T00:00:00Z",
    "expected": 0.73,
-   "actual": null,
+   "actual": 0,
    "p_start": null,
    "injury": null
   },
@@ -1550,7 +1550,7 @@
    "opp": "@PIT",
    "start": "2026-12-01T00:00:00Z",
    "expected": 0.63,
-   "actual": null,
+   "actual": 1,
    "p_start": null,
    "injury": null
   },
@@ -1564,7 +1564,7 @@
    "opp": "@PIT",
    "start": "2026-12-01T00:00:00Z",
    "expected": 0.41,
-   "actual": null,
+   "actual": 0,
    "p_start": 0.377,
    "injury": null
   },
@@ -1578,7 +1578,7 @@
    "opp": "CHI",
    "start": "2026-12-01T00:30:00Z",
    "expected": 0.97,
-   "actual": null,
+   "actual": 1,
    "p_start": null,
    "injury": null
   },
@@ -1592,7 +1592,7 @@
    "opp": "PHI",
    "start": "2026-12-01T00:30:00Z",
    "expected": 0.68,
-   "actual": null,
+   "actual": 1,
    "p_start": null,
    "injury": null
   },
@@ -1608,7 +1608,7 @@
    "expected": 0.77,
    "actual": null,
    "p_start": null,
-   "injury": "OUT"
+   "injury": "INJURY_RESERVE"
   }
  ],
  "watch": [
@@ -1622,7 +1622,7 @@
    "opp": "CHI",
    "start": "2026-12-01T00:30:00Z",
    "expected": 1.38,
-   "actual": null,
+   "actual": 1,
    "p_start": null,
    "owner": {
     "team_id": 9,
@@ -1662,7 +1662,7 @@
    "opp": "@NYR",
    "start": "2026-12-01T00:00:00Z",
    "expected": 1.21,
-   "actual": null,
+   "actual": 1,
    "p_start": null,
    "owner": {
     "team_id": 4,
@@ -1742,7 +1742,7 @@
    "opp": "CHI",
    "start": "2026-12-01T00:30:00Z",
    "expected": 1.42,
-   "actual": null,
+   "actual": 0,
    "p_start": null,
    "owner": {
     "team_id": 7,
@@ -1762,7 +1762,7 @@
    "opp": "CBJ",
    "start": "2026-12-01T00:00:00Z",
    "expected": 0.49,
-   "actual": null,
+   "actual": 0,
    "p_start": null,
    "owner": {
     "team_id": 9,
