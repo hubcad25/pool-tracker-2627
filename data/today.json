@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "updated": "2026-12-02T01:48:02-05:00",
+ "updated": "2026-12-02T04:02:06-05:00",
  "games": [
   {
    "id": 2026020445,
@@ -308,7 +308,7 @@
    "abbrev": "HC25",
    "name": "hubcad25",
    "mine": true,
-   "points": 368.0,
+   "points": 371.0,
    "p_first": 0.403,
    "delta_p_first_per_point": 0.00725,
    "final": 1127.7,
@@ -350,7 +350,7 @@
    "abbrev": "LLT",
    "name": "Laurent's Lucrative Team",
    "mine": false,
-   "points": 385.0,
+   "points": 392.0,
    "p_first": 0.274,
    "delta_p_first_per_point": -0.00312,
    "final": 1115.8,
@@ -431,7 +431,7 @@
    "abbrev": "NWA",
    "name": "NWA",
    "mine": false,
-   "points": 373.0,
+   "points": 384.0,
    "p_first": 0.169,
    "delta_p_first_per_point": -0.00207,
    "final": 1100.7,
@@ -464,7 +464,7 @@
      "start": "2026-12-03T00:30:00Z",
      "expected": 0.74,
      "actual": null,
-     "p_start": 0.596
+     "p_start": 0.594
     }
    ]
   },
@@ -473,7 +473,7 @@
    "abbrev": "VFTH",
    "name": "Vincenzo for the win",
    "mine": false,
-   "points": 343.0,
+   "points": 353.0,
    "p_first": 0.133,
    "delta_p_first_per_point": -0.00172,
    "final": 1094.6,
@@ -580,7 +580,7 @@
    "abbrev": "RICo",
    "name": "Rico",
    "mine": false,
-   "points": 330.0,
+   "points": 342.0,
    "p_first": 0.01,
    "delta_p_first_per_point": -0.00019,
    "final": 1043.4,
@@ -609,7 +609,7 @@
    "abbrev": "GSP",
    "name": "GSP",
    "mine": false,
-   "points": 312.0,
+   "points": 317.0,
    "p_first": 0.005,
    "delta_p_first_per_point": -0.0001,
    "final": 1028.7,
@@ -664,7 +664,7 @@
    "abbrev": "EMs",
    "name": "Estrie Monsters",
    "mine": false,
-   "points": 333.0,
+   "points": 340.0,
    "p_first": 0.003,
    "delta_p_first_per_point": -7e-05,
    "final": 1028.3,
@@ -732,7 +732,7 @@
    "abbrev": "GFF",
    "name": "Gucci Flip Flops",
    "mine": false,
-   "points": 322.0,
+   "points": 329.0,
    "p_first": 0.002,
    "delta_p_first_per_point": -5e-05,
    "final": 1021.0,
@@ -761,7 +761,7 @@
    "abbrev": "POGo",
    "name": "POGO",
    "mine": false,
-   "points": 303.0,
+   "points": 307.0,
    "p_first": 0.0,
    "delta_p_first_per_point": -0.0,
    "final": 934.1,
@@ -809,7 +809,7 @@
      "start": "2026-12-03T00:30:00Z",
      "expected": 0.87,
      "actual": null,
-     "p_start": 0.85
+     "p_start": 0.851
     },
     {
      "espn_id": 4352732,
@@ -857,7 +857,7 @@
    "abbrev": "Nl",
    "name": "Nickla",
    "mine": false,
-   "points": 270.0,
+   "points": 280.0,
    "p_first": 0.0,
    "delta_p_first_per_point": -0.0,
    "final": 910.2,
@@ -925,7 +925,7 @@
    "abbrev": "AC",
    "name": "Cuzo",
    "mine": false,
-   "points": 263.0,
+   "points": 270.0,
    "p_first": 0.0,
    "delta_p_first_per_point": -0.0,
    "final": 934.2,
@@ -1071,7 +1071,7 @@
     "name": "Laurent's Lucrative Team"
    },
    "delta_p_first_per_point": -0.00312,
-   "threat": -0.00333
+   "threat": -0.00334
   },
   {
    "espn_id": 3899952,
@@ -1164,7 +1164,7 @@
    "start": "2026-12-03T00:30:00Z",
    "expected": 0.74,
    "actual": null,
-   "p_start": 0.596,
+   "p_start": 0.594,
    "owner": {
     "team_id": 4,
     "abbrev": "NWA",
