@@ -1201,6 +1201,7 @@ espn_id,nhl_id,canonical_id,name,method
 4997026,8482802,carter_mazur,Carter Mazur,name
 4997033,8483752,dominic_james,Dominic James,name
 4997056,8484901,jacob_quillan,Jacob Quillan,name
+4997078,8482518,,Lucas Mercuri,name
 4997080,8482953,taylor_makar,Taylor Makar,name
 4997092,,brian_halonen,Brian Halonen,unmatched
 4997129,,,Lucas Condotta,unmatched
@@ -1571,6 +1572,7 @@ espn_id,nhl_id,canonical_id,name,method
 5302558,8485467,luke_haymes,Luke Haymes,name
 5302578,8485545,,Michal Postava,name
 5302584,8485468,,Trey Taylor,name
+5310524,8485594,,Yegor Borikov,name
 5334662,8485957,,Alberts Smits,name
 5342440,,,Keaton Verhoeff,unmatched
 5342529,8486067,gavin_mckenna,Gavin McKenna,name
