@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "updated": "2026-12-02T23:02:03-05:00",
+ "updated": "2026-12-03T06:02:06-05:00",
  "games": [
   {
    "id": 2026020445,
@@ -29,7 +29,7 @@
    "start": "2026-12-03T02:30:00Z",
    "away": "WPG",
    "home": "UTA",
-   "state": "LIVE",
+   "state": "FINAL",
    "goals": {
     "away": 3.06,
     "home": 3.337
@@ -327,7 +327,7 @@
      "opp": "@UTA",
      "start": "2026-12-03T02:30:00Z",
      "expected": 0.84,
-     "actual": null,
+     "actual": 0,
      "p_start": null
     },
     {
@@ -340,7 +340,7 @@
      "opp": "WPG",
      "start": "2026-12-03T02:30:00Z",
      "expected": 0.76,
-     "actual": null,
+     "actual": 0,
      "p_start": null
     }
    ]
@@ -350,13 +350,13 @@
    "abbrev": "LLT",
    "name": "Laurent's Lucrative Team",
    "mine": false,
-   "points": 392.0,
+   "points": 395.0,
    "p_first": 0.274,
    "delta_p_first_per_point": -0.00312,
    "final": 1115.8,
    "sd": 41.53,
    "expected_tonight": 3.8,
-   "actual_tonight": 0,
+   "actual_tonight": 3,
    "playing_tonight": 5,
    "players": [
     {
@@ -395,7 +395,7 @@
      "opp": "@UTA",
      "start": "2026-12-03T02:30:00Z",
      "expected": 1.19,
-     "actual": null,
+     "actual": 0,
      "p_start": null
     },
     {
@@ -408,7 +408,7 @@
      "opp": "WPG",
      "start": "2026-12-03T02:30:00Z",
      "expected": 0.65,
-     "actual": null,
+     "actual": 3,
      "p_start": null
     },
     {
@@ -421,7 +421,7 @@
      "opp": "WPG",
      "start": "2026-12-03T02:30:00Z",
      "expected": 0.41,
-     "actual": null,
+     "actual": 0,
      "p_start": null
     }
    ]
@@ -431,7 +431,7 @@
    "abbrev": "NWA",
    "name": "NWA",
    "mine": false,
-   "points": 384.0,
+   "points": 385.0,
    "p_first": 0.169,
    "delta_p_first_per_point": -0.00207,
    "final": 1100.7,
@@ -473,7 +473,7 @@
    "abbrev": "VFTH",
    "name": "Vincenzo for the win",
    "mine": false,
-   "points": 353.0,
+   "points": 358.0,
    "p_first": 0.133,
    "delta_p_first_per_point": -0.00172,
    "final": 1094.6,
@@ -570,7 +570,7 @@
      "opp": "@UTA",
      "start": "2026-12-03T02:30:00Z",
      "expected": 1.2,
-     "actual": null,
+     "actual": 0,
      "p_start": null
     }
    ]
@@ -609,7 +609,7 @@
    "abbrev": "GSP",
    "name": "GSP",
    "mine": false,
-   "points": 317.0,
+   "points": 318.0,
    "p_first": 0.005,
    "delta_p_first_per_point": -0.0001,
    "final": 1028.7,
@@ -654,7 +654,7 @@
      "opp": "@UTA",
      "start": "2026-12-03T02:30:00Z",
      "expected": 0.74,
-     "actual": null,
+     "actual": 0,
      "p_start": null
     }
    ]
@@ -664,7 +664,7 @@
    "abbrev": "EMs",
    "name": "Estrie Monsters",
    "mine": false,
-   "points": 340.0,
+   "points": 343.0,
    "p_first": 0.003,
    "delta_p_first_per_point": -7e-05,
    "final": 1028.3,
@@ -751,7 +751,7 @@
      "opp": "WPG",
      "start": "2026-12-03T02:30:00Z",
      "expected": 0.97,
-     "actual": null,
+     "actual": 0,
      "p_start": null
     }
    ]
@@ -776,7 +776,7 @@
    "abbrev": "IGm",
    "name": "Yan The Man",
    "mine": false,
-   "points": 281.0,
+   "points": 284.0,
    "p_first": 0.0,
    "delta_p_first_per_point": -0.0,
    "final": 942.7,
@@ -847,7 +847,7 @@
      "opp": "WPG",
      "start": "2026-12-03T02:30:00Z",
      "expected": 0.85,
-     "actual": null,
+     "actual": 0,
      "p_start": null
     }
    ]
@@ -857,13 +857,13 @@
    "abbrev": "Nl",
    "name": "Nickla",
    "mine": false,
-   "points": 280.0,
+   "points": 282.0,
    "p_first": 0.0,
    "delta_p_first_per_point": -0.0,
    "final": 910.2,
    "sd": 36.64,
    "expected_tonight": 2.4,
-   "actual_tonight": 1,
+   "actual_tonight": 2,
    "playing_tonight": 4,
    "players": [
     {
@@ -915,7 +915,7 @@
      "opp": "@UTA",
      "start": "2026-12-03T02:30:00Z",
      "expected": 0.46,
-     "actual": null,
+     "actual": 1,
      "p_start": null
     }
    ]
@@ -925,13 +925,13 @@
    "abbrev": "AC",
    "name": "Cuzo",
    "mine": false,
-   "points": 270.0,
+   "points": 273.0,
    "p_first": 0.0,
    "delta_p_first_per_point": -0.0,
    "final": 934.2,
    "sd": 38.62,
    "expected_tonight": 4.2,
-   "actual_tonight": 0,
+   "actual_tonight": 3,
    "playing_tonight": 5,
    "players": [
     {
@@ -983,7 +983,7 @@
      "opp": "WPG",
      "start": "2026-12-03T02:30:00Z",
      "expected": 1.07,
-     "actual": null,
+     "actual": 2,
      "p_start": null
     },
     {
@@ -996,7 +996,7 @@
      "opp": "WPG",
      "start": "2026-12-03T02:30:00Z",
      "expected": 0.8,
-     "actual": null,
+     "actual": 1,
      "p_start": null
     }
    ]
@@ -1013,7 +1013,7 @@
    "opp": "@UTA",
    "start": "2026-12-03T02:30:00Z",
    "expected": 0.84,
-   "actual": null,
+   "actual": 0,
    "p_start": null,
    "injury": null
   },
@@ -1027,7 +1027,7 @@
    "opp": "WPG",
    "start": "2026-12-03T02:30:00Z",
    "expected": 0.76,
-   "actual": null,
+   "actual": 0,
    "p_start": null,
    "injury": "INJURY_RESERVE"
   }
@@ -1043,7 +1043,7 @@
    "opp": "@UTA",
    "start": "2026-12-03T02:30:00Z",
    "expected": 1.19,
-   "actual": null,
+   "actual": 0,
    "p_start": null,
    "owner": {
     "team_id": 9,
@@ -1083,7 +1083,7 @@
    "opp": "@UTA",
    "start": "2026-12-03T02:30:00Z",
    "expected": 1.2,
-   "actual": null,
+   "actual": 0,
    "p_start": null,
    "owner": {
     "team_id": 7,
@@ -1103,7 +1103,7 @@
    "opp": "WPG",
    "start": "2026-12-03T02:30:00Z",
    "expected": 0.65,
-   "actual": null,
+   "actual": 3,
    "p_start": null,
    "owner": {
     "team_id": 9,
