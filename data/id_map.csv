@@ -354,7 +354,7 @@ espn_id,nhl_id,canonical_id,name,method
 3042228,,,Joshua Brown,unmatched
 3042255,8477335,kyle_burroughs,Kyle Burroughs,name
 3042269,8477346,mackenzie_weegar,MacKenzie Weegar,name
-3042283,,anton_blidh,Anton Blidh,unmatched
+3042283,8477320,anton_blidh,Anton Blidh,name
 3059403,,jon_merrill,Jon Merrill,unmatched
 3067264,,,Andrew Hammond,unmatched
 3067313,8476932,anthony_stolarz,Anthony Stolarz,name
@@ -961,6 +961,7 @@ espn_id,nhl_id,canonical_id,name,method
 4588147,,nikolai_kovalenko,Nikolai Kovalenko,unmatched
 4588148,,,Sampo Ranta,unmatched
 4588165,8480843,lukas_dostal,Lukas Dostal,name
+4588170,8481163,,Chase Wouters,name
 4588173,,,Scott Reedy,unmatched
 4588175,8480426,charle_edouard_dastous,Charle-Edouard D'Astous,name
 4588178,8479998,mikey_anderson,Mikey Anderson,name
