@@ -44,6 +44,17 @@
   "pct_owned": 98.11
  },
  {
+  "espn_id": 4197146,
+  "name": "Adam Fox",
+  "pos": "D",
+  "pro_team": "NYR",
+  "injury_status": "DAY_TO_DAY",
+  "injury_type": "Upper Body",
+  "expected_return": "2026-12-05",
+  "out_for_season": false,
+  "pct_owned": 97.71
+ },
+ {
   "espn_id": 4024868,
   "name": "Mikhail Sergachev",
   "pos": "D",
@@ -52,7 +63,7 @@
   "injury_type": "Lower Body",
   "expected_return": "2026-12-14",
   "out_for_season": false,
-  "pct_owned": 97.16
+  "pct_owned": 97.15
  },
  {
   "espn_id": 4065019,
@@ -74,7 +85,7 @@
   "injury_type": "Upper Body",
   "expected_return": "2026-12-07",
   "out_for_season": false,
-  "pct_owned": 95.19
+  "pct_owned": 95.18
  },
  {
   "espn_id": 4352683,
@@ -85,7 +96,7 @@
   "injury_type": "Lower Body",
   "expected_return": "2026-12-05",
   "out_for_season": false,
-  "pct_owned": 94.09
+  "pct_owned": 94.08
  },
  {
   "espn_id": 4233566,
@@ -96,7 +107,7 @@
   "injury_type": "Upper Body",
   "expected_return": "2026-12-07",
   "out_for_season": false,
-  "pct_owned": 93.72
+  "pct_owned": 93.7
  },
  {
   "espn_id": 5545,
@@ -107,7 +118,7 @@
   "injury_type": "Upper Body",
   "expected_return": "2026-12-05",
   "out_for_season": false,
-  "pct_owned": 91.71
+  "pct_owned": 91.69
  },
  {
   "espn_id": 5149153,
@@ -118,7 +129,7 @@
   "injury_type": "Upper Body",
   "expected_return": "2026-12-04",
   "out_for_season": false,
-  "pct_owned": 90.88
+  "pct_owned": 90.87
  },
  {
   "espn_id": 3114770,
@@ -129,14 +140,14 @@
   "injury_type": "Lower Body",
   "expected_return": "2026-12-05",
   "out_for_season": false,
-  "pct_owned": 87.51
+  "pct_owned": 87.5
  },
  {
   "espn_id": 4268771,
   "name": "Jesper Bratt",
   "pos": "RW",
   "pro_team": "NJ",
-  "injury_status": "OUT",
+  "injury_status": "INJURY_RESERVE",
   "injury_type": "Face",
   "expected_return": "2026-12-09",
   "out_for_season": false,
@@ -151,7 +162,7 @@
   "injury_type": "Lower Body",
   "expected_return": "2026-12-05",
   "out_for_season": false,
-  "pct_owned": 77.59
+  "pct_owned": 77.57
  },
  {
   "espn_id": 5509,
@@ -162,7 +173,7 @@
   "injury_type": "Impaired Vision",
   "expected_return": "2026-12-12",
   "out_for_season": false,
-  "pct_owned": 75.42
+  "pct_owned": 75.39
  },
  {
   "espn_id": 5149125,
@@ -173,7 +184,7 @@
   "injury_type": "Shoulder",
   "expected_return": "2027-03-23",
   "out_for_season": false,
-  "pct_owned": 75.39
+  "pct_owned": 75.37
  },
  {
   "espn_id": 4587588,
@@ -184,7 +195,7 @@
   "injury_type": "Lower Body",
   "expected_return": "2026-12-05",
   "out_for_season": false,
-  "pct_owned": 70.61
+  "pct_owned": 70.54
  },
  {
   "espn_id": 3735,
@@ -195,7 +206,7 @@
   "injury_type": "Lower Body",
   "expected_return": "2026-12-06",
   "out_for_season": false,
-  "pct_owned": 59.89
+  "pct_owned": 59.88
  },
  {
   "espn_id": 2976851,
@@ -217,7 +228,7 @@
   "injury_type": "Upper Body",
   "expected_return": "2026-12-05",
   "out_for_season": false,
-  "pct_owned": 51.89
+  "pct_owned": 51.88
  },
  {
   "espn_id": 4565225,
@@ -228,7 +239,7 @@
   "injury_type": "Upper Body",
   "expected_return": "2026-12-06",
   "out_for_season": false,
-  "pct_owned": 51.45
+  "pct_owned": 51.44
  },
  {
   "espn_id": 3652964,
@@ -239,7 +250,7 @@
   "injury_type": "Undisclosed",
   "expected_return": "2026-12-18",
   "out_for_season": false,
-  "pct_owned": 51.26
+  "pct_owned": 51.25
  },
  {
   "espn_id": 5157,
@@ -250,7 +261,7 @@
   "injury_type": "Undisclosed",
   "expected_return": "2026-12-05",
   "out_for_season": false,
-  "pct_owned": 50.62
+  "pct_owned": 50.59
  },
  {
   "espn_id": 3041994,
@@ -261,7 +272,7 @@
   "injury_type": "Hand",
   "expected_return": "2027-01-01",
   "out_for_season": false,
-  "pct_owned": 44.12
+  "pct_owned": 44.08
  },
  {
   "espn_id": 3114777,
@@ -272,7 +283,7 @@
   "injury_type": "Lower Body",
   "expected_return": "2027-01-02",
   "out_for_season": false,
-  "pct_owned": 41.65
+  "pct_owned": 41.64
  },
  {
   "espn_id": 5161,
@@ -294,7 +305,7 @@
   "injury_type": "Upper Body",
   "expected_return": "2026-12-04",
   "out_for_season": false,
-  "pct_owned": 33.71
+  "pct_owned": 33.7
  },
  {
   "espn_id": 5048894,
@@ -327,7 +338,7 @@
   "injury_type": "Undisclosed",
   "expected_return": "2026-12-05",
   "out_for_season": false,
-  "pct_owned": 20.02
+  "pct_owned": 19.99
  },
  {
   "espn_id": 5238086,
@@ -338,7 +349,7 @@
   "injury_type": "Upper Body",
   "expected_return": "2026-12-04",
   "out_for_season": false,
-  "pct_owned": 18.43
+  "pct_owned": 18.42
  },
  {
   "espn_id": 3151297,
@@ -371,7 +382,7 @@
   "injury_type": "Not Injury Related",
   "expected_return": "2026-12-05",
   "out_for_season": false,
-  "pct_owned": 13.76
+  "pct_owned": 13.81
  },
  {
   "espn_id": 3042095,
@@ -393,18 +404,18 @@
   "injury_type": "Lower Body",
   "expected_return": "2026-12-31",
   "out_for_season": false,
-  "pct_owned": 10.64
+  "pct_owned": 10.63
  },
  {
   "espn_id": 4697399,
   "name": "Kaiden Guhle",
   "pos": "D",
   "pro_team": "MTL",
-  "injury_status": "DAY_TO_DAY",
+  "injury_status": "OUT",
   "injury_type": "Upper Body",
-  "expected_return": "2026-12-05",
+  "expected_return": "2026-12-06",
   "out_for_season": false,
-  "pct_owned": 10.39
+  "pct_owned": 10.37
  },
  {
   "espn_id": 3042037,
@@ -437,7 +448,7 @@
   "injury_type": "Illness",
   "expected_return": "2026-12-05",
   "out_for_season": false,
-  "pct_owned": 7.69
+  "pct_owned": 7.64
  },
  {
   "espn_id": 5657,
@@ -459,7 +470,7 @@
   "injury_type": "Lower Body",
   "expected_return": "2026-12-12",
   "out_for_season": false,
-  "pct_owned": 6.36
+  "pct_owned": 6.34
  },
  {
   "espn_id": 5216877,
@@ -470,7 +481,7 @@
   "injury_type": "Lower Body",
   "expected_return": "2026-12-06",
   "out_for_season": false,
-  "pct_owned": 5.62
+  "pct_owned": 5.59
  },
  {
   "espn_id": 3042019,
@@ -514,7 +525,7 @@
   "injury_type": "Undisclosed",
   "expected_return": "2026-12-15",
   "out_for_season": false,
-  "pct_owned": 3.79
+  "pct_owned": 3.78
  },
  {
   "espn_id": 4565275,
@@ -547,7 +558,7 @@
   "injury_type": "Upper Body",
   "expected_return": "2026-12-18",
   "out_for_season": false,
-  "pct_owned": 3.13
+  "pct_owned": 3.12
  },
  {
   "espn_id": 4697404,
@@ -569,7 +580,7 @@
   "injury_type": "Knee",
   "expected_return": "2027-01-30",
   "out_for_season": false,
-  "pct_owned": 3.03
+  "pct_owned": 3.02
  },
  {
   "espn_id": 5080156,
@@ -1001,24 +1012,13 @@
   "pct_owned": 0.12
  },
  {
-  "espn_id": 5291944,
-  "name": "Jake O'Brien",
-  "pos": "C",
-  "pro_team": "SEA",
-  "injury_status": "INJURY_RESERVE",
-  "injury_type": "Lower Body",
-  "expected_return": "2026-12-10",
-  "out_for_season": false,
-  "pct_owned": 0.12
- },
- {
   "espn_id": 4233576,
   "name": "Michael Rasmussen",
   "pos": "C",
   "pro_team": "DET",
-  "injury_status": "DAY_TO_DAY",
+  "injury_status": "OUT",
   "injury_type": "Lower Body",
-  "expected_return": "2026-12-05",
+  "expected_return": "2026-12-09",
   "out_for_season": false,
   "pct_owned": 0.11
  },
@@ -1183,7 +1183,7 @@
   "pro_team": "NJ",
   "injury_status": "INJURY_RESERVE",
   "injury_type": "Ankle",
-  "expected_return": "2026-12-12",
+  "expected_return": "2026-12-26",
   "out_for_season": false,
   "pct_owned": 0.05
  },
