@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "updated": "2026-12-05T12:02:24-05:00",
+ "updated": "2026-12-05T12:54:14-05:00",
  "games": [
   {
    "id": 2026020464,
@@ -1706,7 +1706,7 @@
      "game_id": 2026020468,
      "opp": "@CGY",
      "start": "2026-12-05T20:30:00Z",
-     "expected": 0.67,
+     "expected": 0.66,
      "actual": null,
      "p_start": null
     },
@@ -2695,7 +2695,7 @@
    "expected": 0.59,
    "actual": null,
    "p_start": null,
-   "injury": null
+   "injury": "DAY_TO_DAY"
   },
   {
    "espn_id": 5216887,
