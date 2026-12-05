@@ -882,7 +882,7 @@ espn_id,nhl_id,canonical_id,name,method
 4565244,8481601,simon_holmstrom,Simon Holmstrom,name
 4565245,8481577,philip_tomasino,Philip Tomasino,name
 4565246,8481580,connor_mcmichael,Connor McMichael,name
-4565247,,jakob_pelletier,Jakob Pelletier,unmatched
+4565247,8481592,jakob_pelletier,Jakob Pelletier,name
 4565248,,nolan_foote,Nolan Foote,unmatched
 4565249,,,Ryan Suzuki,unmatched
 4565251,,john_beecher,John Beecher,unmatched
@@ -1149,6 +1149,7 @@ espn_id,nhl_id,canonical_id,name,method
 4874940,8482703,colton_dach,Colton Dach,name
 4874943,8482775,oliver_kapanen,Oliver Kapanen,name
 4893969,8482964,arber_xhekaj,Arber Xhekaj,name
+4894056,8481550,,Adam Beckman,name
 4894222,8481726,adam_edstrom,Adam Edstrom,name
 4894226,,,Jesper Froden,unmatched
 4894239,,,Bryce Kindopp,unmatched
@@ -1410,7 +1411,7 @@ espn_id,nhl_id,canonical_id,name,method
 5188462,8484428,charles_alexis_legault,Charles-Alexis Legault,name
 5188469,,,Hoyt Stanley,unmatched
 5188490,8483733,nikita_grebenkin,Nikita Grebenkin,name
-5188491,,dylan_duke,Dylan Duke,unmatched
+5188491,8482663,dylan_duke,Dylan Duke,name
 5188493,,ryan_ufko,Ryan Ufko,unmatched
 5188510,8483463,aleksanteri_kaskimaki,Aleksanteri Kaskimaki,name
 5188523,8482178,ian_moore,Ian Moore,name
@@ -1471,7 +1472,7 @@ espn_id,nhl_id,canonical_id,name,method
 5216908,,,Dominik Badinka,unmatched
 5216909,,,Lucas Pettersson,unmatched
 5216912,,,Alfons Freij,unmatched
-5216913,,,Ilya Nabokov,unmatched
+5216913,8484996,,Ilya Nabokov,name
 5216915,,,Julius Miettinen,unmatched
 5216916,,,Andrew Basha,unmatched
 5216918,8484873,cole_hutson,Cole Hutson,name
@@ -1494,6 +1495,7 @@ espn_id,nhl_id,canonical_id,name,method
 5229146,8484999,ilya_protas,Ilya Protas,name
 5229176,8484829,justin_hryckowian,Justin Hryckowian,name
 5229186,,tij_iginla,Tij Iginla,unmatched
+5237802,8483833,,Atley Calvert,name
 5238000,,,Kevin He,unmatched
 5238047,,connor_clattenburg,Connor Clattenburg,unmatched
 5238077,,xavier_parent,Xavier Parent,unmatched

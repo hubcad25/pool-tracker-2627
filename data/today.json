@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "updated": "2026-12-05T11:02:04-05:00",
+ "updated": "2026-12-05T12:02:24-05:00",
  "games": [
   {
    "id": 2026020464,
@@ -8,7 +8,10 @@
    "away": "DET",
    "home": "BOS",
    "state": "FUT",
-   "goals": null
+   "goals": {
+    "away": 2.65,
+    "home": 3.278
+   }
   },
   {
    "id": 2026020465,
@@ -16,7 +19,10 @@
    "away": "FLA",
    "home": "MTL",
    "state": "FUT",
-   "goals": null
+   "goals": {
+    "away": 2.879,
+    "home": 2.987
+   }
   },
   {
    "id": 2026020466,
@@ -24,7 +30,10 @@
    "away": "CBJ",
    "home": "NSH",
    "state": "FUT",
-   "goals": null
+   "goals": {
+    "away": 3.032,
+    "home": 3.366
+   }
   },
   {
    "id": 2026020467,
@@ -32,7 +41,10 @@
    "away": "NJD",
    "home": "PIT",
    "state": "FUT",
-   "goals": null
+   "goals": {
+    "away": 3.61,
+    "home": 3.13
+   }
   },
   {
    "id": 2026020468,
@@ -40,7 +52,10 @@
    "away": "WSH",
    "home": "CGY",
    "state": "FUT",
-   "goals": null
+   "goals": {
+    "away": 3.587,
+    "home": 2.971
+   }
   },
   {
    "id": 2026020469,
@@ -48,7 +63,10 @@
    "away": "TBL",
    "home": "OTT",
    "state": "FUT",
-   "goals": null
+   "goals": {
+    "away": 2.531,
+    "home": 3.037
+   }
   },
   {
    "id": 2026020470,
@@ -56,7 +74,10 @@
    "away": "COL",
    "home": "NYR",
    "state": "FUT",
-   "goals": null
+   "goals": {
+    "away": 3.405,
+    "home": 2.938
+   }
   },
   {
    "id": 2026020471,
@@ -64,7 +85,10 @@
    "away": "TOR",
    "home": "CAR",
    "state": "FUT",
-   "goals": null
+   "goals": {
+    "away": 2.612,
+    "home": 4.058
+   }
   },
   {
    "id": 2026020472,
@@ -72,7 +96,10 @@
    "away": "WPG",
    "home": "VGK",
    "state": "FUT",
-   "goals": null
+   "goals": {
+    "away": 2.991,
+    "home": 3.609
+   }
   },
   {
    "id": 2026020473,
@@ -80,7 +107,10 @@
    "away": "PHI",
    "home": "MIN",
    "state": "FUT",
-   "goals": null
+   "goals": {
+    "away": 2.696,
+    "home": 3.647
+   }
   },
   {
    "id": 2026020474,
@@ -88,7 +118,10 @@
    "away": "UTA",
    "home": "LAK",
    "state": "FUT",
-   "goals": null
+   "goals": {
+    "away": 3.23,
+    "home": 3.301
+   }
   },
   {
    "id": 2026020475,
@@ -96,11 +129,14 @@
    "away": "DAL",
    "home": "VAN",
    "state": "FUT",
-   "goals": null
+   "goals": {
+    "away": 4.15,
+    "home": 2.353
+   }
   }
  ],
  "p_first": {
-  "now": 0.414,
+  "now": 0.438,
   "yesterday": 0.414,
   "history": [
    {
@@ -370,6 +406,10 @@
    {
     "day": "2026-12-04",
     "p_first": 0.414
+   },
+   {
+    "day": "2026-12-05",
+    "p_first": 0.438
    }
   ]
  },
@@ -380,10 +420,10 @@
    "name": "hubcad25",
    "mine": true,
    "points": 393.0,
-   "p_first": 0.414,
-   "delta_p_first_per_point": 0.00738,
-   "final": 1139.9,
-   "sd": 43.48,
+   "p_first": 0.438,
+   "delta_p_first_per_point": 0.00747,
+   "final": 1144.2,
+   "sd": 43.47,
    "expected_tonight": 10.7,
    "actual_tonight": null,
    "playing_tonight": 13,
@@ -410,7 +450,7 @@
      "game_id": 2026020466,
      "opp": "@NSH",
      "start": "2026-12-05T19:00:00Z",
-     "expected": 0.33,
+     "expected": 0.3,
      "actual": null,
      "p_start": 0.296
     },
@@ -428,6 +468,19 @@
      "p_start": null
     },
     {
+     "espn_id": 4197146,
+     "nhl_id": 8479323,
+     "name": "Adam Fox",
+     "pos": "D",
+     "team": "NYR",
+     "game_id": 2026020470,
+     "opp": "COL",
+     "start": "2026-12-06T00:00:00Z",
+     "expected": 1.01,
+     "actual": null,
+     "p_start": null
+    },
+    {
      "espn_id": 4697396,
      "nhl_id": 8482093,
      "name": "Seth Jarvis",
@@ -437,19 +490,6 @@
      "opp": "TOR",
      "start": "2026-12-06T00:00:00Z",
      "expected": 1.0,
-     "actual": null,
-     "p_start": null
-    },
-    {
-     "espn_id": 4197146,
-     "nhl_id": 8479323,
-     "name": "Adam Fox",
-     "pos": "D",
-     "team": "NYR",
-     "game_id": 2026020470,
-     "opp": "COL",
-     "start": "2026-12-06T00:00:00Z",
-     "expected": 0.98,
      "actual": null,
      "p_start": null
     },
@@ -467,19 +507,6 @@
      "p_start": null
     },
     {
-     "espn_id": 3025662,
-     "nhl_id": 8476906,
-     "name": "Shayne Gostisbehere",
-     "pos": "D",
-     "team": "CAR",
-     "game_id": 2026020471,
-     "opp": "TOR",
-     "start": "2026-12-06T00:00:00Z",
-     "expected": 0.78,
-     "actual": null,
-     "p_start": null
-    },
-    {
      "espn_id": 4697382,
      "nhl_id": 8482109,
      "name": "Alexis Lafreniere",
@@ -487,6 +514,19 @@
      "team": "NYR",
      "game_id": 2026020470,
      "opp": "COL",
+     "start": "2026-12-06T00:00:00Z",
+     "expected": 0.8,
+     "actual": null,
+     "p_start": null
+    },
+    {
+     "espn_id": 3025662,
+     "nhl_id": 8476906,
+     "name": "Shayne Gostisbehere",
+     "pos": "D",
+     "team": "CAR",
+     "game_id": 2026020471,
+     "opp": "TOR",
      "start": "2026-12-06T00:00:00Z",
      "expected": 0.78,
      "actual": null,
@@ -527,7 +567,7 @@
      "game_id": 2026020473,
      "opp": "PHI",
      "start": "2026-12-06T01:00:00Z",
-     "expected": 1.33,
+     "expected": 1.32,
      "actual": null,
      "p_start": null
     },
@@ -565,10 +605,10 @@
    "name": "Laurent's Lucrative Team",
    "mine": false,
    "points": 410.0,
-   "p_first": 0.289,
-   "delta_p_first_per_point": -0.00338,
-   "final": 1128.8,
-   "sd": 40.88,
+   "p_first": 0.273,
+   "delta_p_first_per_point": -0.00339,
+   "final": 1129.3,
+   "sd": 40.86,
    "expected_tonight": 9.7,
    "actual_tonight": null,
    "playing_tonight": 13,
@@ -595,7 +635,7 @@
      "game_id": 2026020466,
      "opp": "CBJ",
      "start": "2026-12-05T19:00:00Z",
-     "expected": 0.93,
+     "expected": 0.94,
      "actual": null,
      "p_start": null
     },
@@ -673,7 +713,7 @@
      "game_id": 2026020470,
      "opp": "@NYR",
      "start": "2026-12-06T00:00:00Z",
-     "expected": 0.57,
+     "expected": 0.59,
      "actual": null,
      "p_start": null
     },
@@ -699,7 +739,7 @@
      "game_id": 2026020473,
      "opp": "PHI",
      "start": "2026-12-06T01:00:00Z",
-     "expected": 0.59,
+     "expected": 0.58,
      "actual": null,
      "p_start": null
     },
@@ -712,7 +752,7 @@
      "game_id": 2026020475,
      "opp": "DAL",
      "start": "2026-12-06T03:00:00Z",
-     "expected": 0.68,
+     "expected": 0.67,
      "actual": null,
      "p_start": null
     },
@@ -750,10 +790,10 @@
    "name": "NWA",
    "mine": false,
    "points": 398.0,
-   "p_first": 0.168,
-   "delta_p_first_per_point": -0.00216,
-   "final": 1112.7,
-   "sd": 41.38,
+   "p_first": 0.158,
+   "delta_p_first_per_point": -0.00215,
+   "final": 1113.2,
+   "sd": 41.22,
    "expected_tonight": 10.2,
    "actual_tonight": null,
    "playing_tonight": 12,
@@ -884,7 +924,7 @@
      "game_id": 2026020470,
      "opp": "@NYR",
      "start": "2026-12-06T00:00:00Z",
-     "expected": 0.75,
+     "expected": 0.78,
      "actual": null,
      "p_start": null
     },
@@ -923,10 +963,10 @@
    "mine": false,
    "points": 368.0,
    "p_first": 0.112,
-   "delta_p_first_per_point": -0.00155,
-   "final": 1102.0,
-   "sd": 41.13,
-   "expected_tonight": 11.3,
+   "delta_p_first_per_point": -0.00162,
+   "final": 1104.3,
+   "sd": 41.1,
+   "expected_tonight": 11.6,
    "actual_tonight": null,
    "playing_tonight": 13,
    "players": [
@@ -1017,20 +1057,7 @@
      "game_id": 2026020470,
      "opp": "@NYR",
      "start": "2026-12-06T00:00:00Z",
-     "expected": 1.07,
-     "actual": null,
-     "p_start": null
-    },
-    {
-     "espn_id": 3151187,
-     "nhl_id": 8478010,
-     "name": "Brayden Point",
-     "pos": "C",
-     "team": "TBL",
-     "game_id": 2026020469,
-     "opp": "@OTT",
-     "start": "2026-12-06T00:00:00Z",
-     "expected": 0.79,
+     "expected": 1.1,
      "actual": null,
      "p_start": null
     },
@@ -1043,9 +1070,22 @@
      "game_id": 2026020471,
      "opp": "TOR",
      "start": "2026-12-06T00:00:00Z",
-     "expected": 0.76,
+     "expected": 1.05,
      "actual": null,
      "p_start": 0.672
+    },
+    {
+     "espn_id": 3151187,
+     "nhl_id": 8478010,
+     "name": "Brayden Point",
+     "pos": "C",
+     "team": "TBL",
+     "game_id": 2026020469,
+     "opp": "@OTT",
+     "start": "2026-12-06T00:00:00Z",
+     "expected": 0.74,
+     "actual": null,
+     "p_start": null
     },
     {
      "espn_id": 3149843,
@@ -1069,7 +1109,7 @@
      "game_id": 2026020470,
      "opp": "@NYR",
      "start": "2026-12-06T00:00:00Z",
-     "expected": 0.44,
+     "expected": 0.45,
      "actual": null,
      "p_start": null
     },
@@ -1082,7 +1122,7 @@
      "game_id": 2026020473,
      "opp": "PHI",
      "start": "2026-12-06T01:00:00Z",
-     "expected": 1.5,
+     "expected": 1.49,
      "actual": null,
      "p_start": null
     },
@@ -1095,7 +1135,7 @@
      "game_id": 2026020475,
      "opp": "@VAN",
      "start": "2026-12-06T03:00:00Z",
-     "expected": 0.95,
+     "expected": 0.94,
      "actual": null,
      "p_start": null
     }
@@ -1107,10 +1147,10 @@
    "name": "Rico",
    "mine": false,
    "points": 359.0,
-   "p_first": 0.012,
-   "delta_p_first_per_point": -0.00024,
-   "final": 1059.1,
-   "sd": 38.63,
+   "p_first": 0.013,
+   "delta_p_first_per_point": -0.00026,
+   "final": 1062.6,
+   "sd": 38.5,
    "expected_tonight": 9.4,
    "actual_tonight": null,
    "playing_tonight": 12,
@@ -1137,7 +1177,7 @@
      "game_id": 2026020465,
      "opp": "@MTL",
      "start": "2026-12-05T18:00:00Z",
-     "expected": 0.64,
+     "expected": 0.62,
      "actual": null,
      "p_start": 0.566
     },
@@ -1168,19 +1208,6 @@
      "p_start": null
     },
     {
-     "espn_id": 4065019,
-     "nhl_id": 8479542,
-     "name": "Brandon Hagel",
-     "pos": "LW",
-     "team": "TBL",
-     "game_id": 2026020469,
-     "opp": "@OTT",
-     "start": "2026-12-06T00:00:00Z",
-     "expected": 0.94,
-     "actual": null,
-     "p_start": null
-    },
-    {
      "espn_id": 5103645,
      "nhl_id": 8482809,
      "name": "Jackson Blake",
@@ -1194,6 +1221,19 @@
      "p_start": null
     },
     {
+     "espn_id": 4065019,
+     "nhl_id": 8479542,
+     "name": "Brandon Hagel",
+     "pos": "LW",
+     "team": "TBL",
+     "game_id": 2026020469,
+     "opp": "@OTT",
+     "start": "2026-12-06T00:00:00Z",
+     "expected": 0.89,
+     "actual": null,
+     "p_start": null
+    },
+    {
      "espn_id": 2590852,
      "nhl_id": 8476468,
      "name": "J.T. Miller",
@@ -1202,7 +1242,7 @@
      "game_id": 2026020470,
      "opp": "COL",
      "start": "2026-12-06T00:00:00Z",
-     "expected": 0.86,
+     "expected": 0.89,
      "actual": null,
      "p_start": null
     },
@@ -1254,7 +1294,7 @@
      "game_id": 2026020475,
      "opp": "@VAN",
      "start": "2026-12-06T03:00:00Z",
-     "expected": 1.24,
+     "expected": 1.23,
      "actual": null,
      "p_start": null
     },
@@ -1267,7 +1307,179 @@
      "game_id": 2026020475,
      "opp": "@VAN",
      "start": "2026-12-06T03:00:00Z",
-     "expected": 0.88,
+     "expected": 0.87,
+     "actual": null,
+     "p_start": null
+    }
+   ]
+  },
+  {
+   "team_id": 1,
+   "abbrev": "GSP",
+   "name": "GSP",
+   "mine": false,
+   "points": 332.0,
+   "p_first": 0.003,
+   "delta_p_first_per_point": -6e-05,
+   "final": 1035.3,
+   "sd": 39.49,
+   "expected_tonight": 9.6,
+   "actual_tonight": null,
+   "playing_tonight": 12,
+   "players": [
+    {
+     "espn_id": 4697385,
+     "nhl_id": 8482078,
+     "name": "Lucas Raymond",
+     "pos": "LW",
+     "team": "DET",
+     "game_id": 2026020464,
+     "opp": "@BOS",
+     "start": "2026-12-05T18:00:00Z",
+     "expected": 0.94,
+     "actual": null,
+     "p_start": null
+    },
+    {
+     "espn_id": 4712036,
+     "nhl_id": 8480280,
+     "name": "Jeremy Swayman",
+     "pos": "G",
+     "team": "BOS",
+     "game_id": 2026020464,
+     "opp": "DET",
+     "start": "2026-12-05T18:00:00Z",
+     "expected": 0.94,
+     "actual": null,
+     "p_start": null
+    },
+    {
+     "espn_id": 4874919,
+     "nhl_id": 8482720,
+     "name": "Matthew Knies",
+     "pos": "LW",
+     "team": "CBJ",
+     "game_id": 2026020466,
+     "opp": "@NSH",
+     "start": "2026-12-05T19:00:00Z",
+     "expected": 0.72,
+     "actual": null,
+     "p_start": null
+    },
+    {
+     "espn_id": 5136617,
+     "nhl_id": 8484166,
+     "name": "Adam Fantilli",
+     "pos": "C",
+     "team": "CBJ",
+     "game_id": 2026020466,
+     "opp": "@NSH",
+     "start": "2026-12-05T19:00:00Z",
+     "expected": 0.65,
+     "actual": null,
+     "p_start": null
+    },
+    {
+     "espn_id": 4024950,
+     "nhl_id": 8479345,
+     "name": "Jakob Chychrun",
+     "pos": "D",
+     "team": "WSH",
+     "game_id": 2026020468,
+     "opp": "@CGY",
+     "start": "2026-12-05T20:30:00Z",
+     "expected": 0.74,
+     "actual": null,
+     "p_start": null
+    },
+    {
+     "espn_id": 3648002,
+     "nhl_id": 8478403,
+     "name": "Jack Eichel",
+     "pos": "C",
+     "team": "VGK",
+     "game_id": 2026020472,
+     "opp": "WPG",
+     "start": "2026-12-06T00:00:00Z",
+     "expected": 1.25,
+     "actual": null,
+     "p_start": null
+    },
+    {
+     "espn_id": 3042016,
+     "nhl_id": 8477504,
+     "name": "Josh Morrissey",
+     "pos": "D",
+     "team": "WPG",
+     "game_id": 2026020472,
+     "opp": "@VGK",
+     "start": "2026-12-06T00:00:00Z",
+     "expected": 0.72,
+     "actual": null,
+     "p_start": null
+    },
+    {
+     "espn_id": 5157,
+     "nhl_id": 8475167,
+     "name": "Victor Hedman",
+     "pos": "D",
+     "team": "TBL",
+     "game_id": 2026020469,
+     "opp": "@OTT",
+     "start": "2026-12-06T00:00:00Z",
+     "expected": 0.32,
+     "actual": null,
+     "p_start": null
+    },
+    {
+     "espn_id": 3900169,
+     "nhl_id": 8478439,
+     "name": "Travis Konecny",
+     "pos": "RW",
+     "team": "PHI",
+     "game_id": 2026020473,
+     "opp": "@MIN",
+     "start": "2026-12-06T01:00:00Z",
+     "expected": 0.79,
+     "actual": null,
+     "p_start": null
+    },
+    {
+     "espn_id": 3899938,
+     "nhl_id": 8478420,
+     "name": "Mikko Rantanen",
+     "pos": "RW",
+     "team": "DAL",
+     "game_id": 2026020475,
+     "opp": "@VAN",
+     "start": "2026-12-06T03:00:00Z",
+     "expected": 1.32,
+     "actual": null,
+     "p_start": null
+    },
+    {
+     "espn_id": 3114802,
+     "nhl_id": 8477960,
+     "name": "Adrian Kempe",
+     "pos": "RW",
+     "team": "LAK",
+     "game_id": 2026020474,
+     "opp": "UTA",
+     "start": "2026-12-06T03:00:00Z",
+     "expected": 0.89,
+     "actual": null,
+     "p_start": null
+    },
+    {
+     "espn_id": 5206642,
+     "nhl_id": 8484798,
+     "name": "Zeev Buium",
+     "pos": "D",
+     "team": "VAN",
+     "game_id": 2026020475,
+     "opp": "DAL",
+     "start": "2026-12-06T03:00:00Z",
+     "expected": 0.31,
      "actual": null,
      "p_start": null
     }
@@ -1279,11 +1491,11 @@
    "name": "Estrie Monsters",
    "mine": false,
    "points": 352.0,
-   "p_first": 0.002,
-   "delta_p_first_per_point": -4e-05,
-   "final": 1032.5,
-   "sd": 36.87,
-   "expected_tonight": 9.3,
+   "p_first": 0.001,
+   "delta_p_first_per_point": -3e-05,
+   "final": 1031.4,
+   "sd": 36.67,
+   "expected_tonight": 9.7,
    "actual_tonight": null,
    "playing_tonight": 11,
    "players": [
@@ -1413,7 +1625,7 @@
      "game_id": 2026020473,
      "opp": "PHI",
      "start": "2026-12-06T01:00:00Z",
-     "expected": 0.86,
+     "expected": 0.85,
      "actual": null,
      "p_start": null
     },
@@ -1426,181 +1638,9 @@
      "game_id": 2026020475,
      "opp": "@VAN",
      "start": "2026-12-06T03:00:00Z",
-     "expected": 0.99,
+     "expected": 1.48,
      "actual": null,
      "p_start": 0.882
-    }
-   ]
-  },
-  {
-   "team_id": 1,
-   "abbrev": "GSP",
-   "name": "GSP",
-   "mine": false,
-   "points": 332.0,
-   "p_first": 0.002,
-   "delta_p_first_per_point": -5e-05,
-   "final": 1028.7,
-   "sd": 39.55,
-   "expected_tonight": 9.6,
-   "actual_tonight": null,
-   "playing_tonight": 12,
-   "players": [
-    {
-     "espn_id": 4697385,
-     "nhl_id": 8482078,
-     "name": "Lucas Raymond",
-     "pos": "LW",
-     "team": "DET",
-     "game_id": 2026020464,
-     "opp": "@BOS",
-     "start": "2026-12-05T18:00:00Z",
-     "expected": 0.94,
-     "actual": null,
-     "p_start": null
-    },
-    {
-     "espn_id": 4712036,
-     "nhl_id": 8480280,
-     "name": "Jeremy Swayman",
-     "pos": "G",
-     "team": "BOS",
-     "game_id": 2026020464,
-     "opp": "DET",
-     "start": "2026-12-05T18:00:00Z",
-     "expected": 0.94,
-     "actual": null,
-     "p_start": null
-    },
-    {
-     "espn_id": 4874919,
-     "nhl_id": 8482720,
-     "name": "Matthew Knies",
-     "pos": "LW",
-     "team": "CBJ",
-     "game_id": 2026020466,
-     "opp": "@NSH",
-     "start": "2026-12-05T19:00:00Z",
-     "expected": 0.73,
-     "actual": null,
-     "p_start": null
-    },
-    {
-     "espn_id": 5136617,
-     "nhl_id": 8484166,
-     "name": "Adam Fantilli",
-     "pos": "C",
-     "team": "CBJ",
-     "game_id": 2026020466,
-     "opp": "@NSH",
-     "start": "2026-12-05T19:00:00Z",
-     "expected": 0.65,
-     "actual": null,
-     "p_start": null
-    },
-    {
-     "espn_id": 4024950,
-     "nhl_id": 8479345,
-     "name": "Jakob Chychrun",
-     "pos": "D",
-     "team": "WSH",
-     "game_id": 2026020468,
-     "opp": "@CGY",
-     "start": "2026-12-05T20:30:00Z",
-     "expected": 0.74,
-     "actual": null,
-     "p_start": null
-    },
-    {
-     "espn_id": 3648002,
-     "nhl_id": 8478403,
-     "name": "Jack Eichel",
-     "pos": "C",
-     "team": "VGK",
-     "game_id": 2026020472,
-     "opp": "WPG",
-     "start": "2026-12-06T00:00:00Z",
-     "expected": 1.25,
-     "actual": null,
-     "p_start": null
-    },
-    {
-     "espn_id": 3042016,
-     "nhl_id": 8477504,
-     "name": "Josh Morrissey",
-     "pos": "D",
-     "team": "WPG",
-     "game_id": 2026020472,
-     "opp": "@VGK",
-     "start": "2026-12-06T00:00:00Z",
-     "expected": 0.72,
-     "actual": null,
-     "p_start": null
-    },
-    {
-     "espn_id": 5157,
-     "nhl_id": 8475167,
-     "name": "Victor Hedman",
-     "pos": "D",
-     "team": "TBL",
-     "game_id": 2026020469,
-     "opp": "@OTT",
-     "start": "2026-12-06T00:00:00Z",
-     "expected": 0.34,
-     "actual": null,
-     "p_start": null
-    },
-    {
-     "espn_id": 3900169,
-     "nhl_id": 8478439,
-     "name": "Travis Konecny",
-     "pos": "RW",
-     "team": "PHI",
-     "game_id": 2026020473,
-     "opp": "@MIN",
-     "start": "2026-12-06T01:00:00Z",
-     "expected": 0.78,
-     "actual": null,
-     "p_start": null
-    },
-    {
-     "espn_id": 3899938,
-     "nhl_id": 8478420,
-     "name": "Mikko Rantanen",
-     "pos": "RW",
-     "team": "DAL",
-     "game_id": 2026020475,
-     "opp": "@VAN",
-     "start": "2026-12-06T03:00:00Z",
-     "expected": 1.33,
-     "actual": null,
-     "p_start": null
-    },
-    {
-     "espn_id": 3114802,
-     "nhl_id": 8477960,
-     "name": "Adrian Kempe",
-     "pos": "RW",
-     "team": "LAK",
-     "game_id": 2026020474,
-     "opp": "UTA",
-     "start": "2026-12-06T03:00:00Z",
-     "expected": 0.89,
-     "actual": null,
-     "p_start": null
-    },
-    {
-     "espn_id": 5206642,
-     "nhl_id": 8484798,
-     "name": "Zeev Buium",
-     "pos": "D",
-     "team": "VAN",
-     "game_id": 2026020475,
-     "opp": "DAL",
-     "start": "2026-12-06T03:00:00Z",
-     "expected": 0.31,
-     "actual": null,
-     "p_start": null
     }
    ]
   },
@@ -1611,10 +1651,10 @@
    "mine": false,
    "points": 338.0,
    "p_first": 0.001,
-   "delta_p_first_per_point": -3e-05,
-   "final": 1024.1,
-   "sd": 38.07,
-   "expected_tonight": 9.9,
+   "delta_p_first_per_point": -2e-05,
+   "final": 1021.8,
+   "sd": 37.8,
+   "expected_tonight": 10.1,
    "actual_tonight": null,
    "playing_tonight": 13,
    "players": [
@@ -1744,7 +1784,7 @@
      "game_id": 2026020473,
      "opp": "PHI",
      "start": "2026-12-06T01:00:00Z",
-     "expected": 0.64,
+     "expected": 0.81,
      "actual": null,
      "p_start": 0.567
     },
@@ -1770,7 +1810,7 @@
      "game_id": 2026020475,
      "opp": "@VAN",
      "start": "2026-12-06T03:00:00Z",
-     "expected": 0.67,
+     "expected": 0.66,
      "actual": null,
      "p_start": null
     },
@@ -1797,9 +1837,9 @@
    "points": 319.0,
    "p_first": 0.0,
    "delta_p_first_per_point": -0.0,
-   "final": 939.1,
-   "sd": 37.03,
-   "expected_tonight": 8.1,
+   "final": 936.0,
+   "sd": 36.76,
+   "expected_tonight": 8.3,
    "actual_tonight": null,
    "playing_tonight": 12,
    "players": [
@@ -1825,7 +1865,7 @@
      "game_id": 2026020466,
      "opp": "CBJ",
      "start": "2026-12-05T19:00:00Z",
-     "expected": 1.04,
+     "expected": 1.05,
      "actual": null,
      "p_start": null
     },
@@ -1864,7 +1904,7 @@
      "game_id": 2026020470,
      "opp": "COL",
      "start": "2026-12-06T00:00:00Z",
-     "expected": 0.82,
+     "expected": 0.85,
      "actual": null,
      "p_start": null
     },
@@ -1877,9 +1917,22 @@
      "game_id": 2026020469,
      "opp": "TBL",
      "start": "2026-12-06T00:00:00Z",
-     "expected": 0.77,
+     "expected": 0.78,
      "actual": null,
      "p_start": null
+    },
+    {
+     "espn_id": 4565259,
+     "nhl_id": 8481611,
+     "name": "Pyotr Kochetkov",
+     "pos": "G",
+     "team": "CAR",
+     "game_id": 2026020471,
+     "opp": "TOR",
+     "start": "2026-12-06T00:00:00Z",
+     "expected": 0.51,
+     "actual": null,
+     "p_start": 0.328
     },
     {
      "espn_id": 5149211,
@@ -1906,19 +1959,6 @@
      "expected": 0.42,
      "actual": null,
      "p_start": null
-    },
-    {
-     "espn_id": 4565259,
-     "nhl_id": 8481611,
-     "name": "Pyotr Kochetkov",
-     "pos": "G",
-     "team": "CAR",
-     "game_id": 2026020471,
-     "opp": "TOR",
-     "start": "2026-12-06T00:00:00Z",
-     "expected": 0.37,
-     "actual": null,
-     "p_start": 0.328
     },
     {
      "espn_id": 4588190,
@@ -1955,7 +1995,7 @@
      "game_id": 2026020473,
      "opp": "@MIN",
      "start": "2026-12-06T01:00:00Z",
-     "expected": 0.43,
+     "expected": 0.44,
      "actual": null,
      "p_start": null
     }
@@ -1969,9 +2009,9 @@
    "points": 290.0,
    "p_first": 0.0,
    "delta_p_first_per_point": -0.0,
-   "final": 941.9,
-   "sd": 37.17,
-   "expected_tonight": 9.8,
+   "final": 942.2,
+   "sd": 37.04,
+   "expected_tonight": 9.6,
    "actual_tonight": null,
    "playing_tonight": 14,
    "players": [
@@ -2049,7 +2089,7 @@
      "game_id": 2026020469,
      "opp": "@OTT",
      "start": "2026-12-06T00:00:00Z",
-     "expected": 0.97,
+     "expected": 0.92,
      "actual": null,
      "p_start": null
     },
@@ -2062,7 +2102,7 @@
      "game_id": 2026020469,
      "opp": "@OTT",
      "start": "2026-12-06T00:00:00Z",
-     "expected": 0.92,
+     "expected": 0.79,
      "actual": null,
      "p_start": 0.819
     },
@@ -2075,7 +2115,7 @@
      "game_id": 2026020470,
      "opp": "@NYR",
      "start": "2026-12-06T00:00:00Z",
-     "expected": 0.72,
+     "expected": 0.74,
      "actual": null,
      "p_start": null
     },
@@ -2088,7 +2128,7 @@
      "game_id": 2026020470,
      "opp": "COL",
      "start": "2026-12-06T00:00:00Z",
-     "expected": 0.69,
+     "expected": 0.72,
      "actual": null,
      "p_start": null
     },
@@ -2101,7 +2141,7 @@
      "game_id": 2026020469,
      "opp": "TBL",
      "start": "2026-12-06T00:00:00Z",
-     "expected": 0.51,
+     "expected": 0.52,
      "actual": null,
      "p_start": null
     },
@@ -2114,7 +2154,7 @@
      "game_id": 2026020473,
      "opp": "@MIN",
      "start": "2026-12-06T01:00:00Z",
-     "expected": 0.37,
+     "expected": 0.38,
      "actual": null,
      "p_start": null
     },
@@ -2167,8 +2207,8 @@
    "points": 286.0,
    "p_first": 0.0,
    "delta_p_first_per_point": -0.0,
-   "final": 909.1,
-   "sd": 35.02,
+   "final": 911.5,
+   "sd": 35.07,
    "expected_tonight": 8.4,
    "actual_tonight": null,
    "playing_tonight": 12,
@@ -2260,22 +2300,9 @@
      "game_id": 2026020470,
      "opp": "@NYR",
      "start": "2026-12-06T00:00:00Z",
-     "expected": 0.69,
+     "expected": 0.78,
      "actual": null,
      "p_start": 0.61
-    },
-    {
-     "espn_id": 5118,
-     "nhl_id": 8474590,
-     "name": "John Carlson",
-     "pos": "D",
-     "team": "TBL",
-     "game_id": 2026020469,
-     "opp": "@OTT",
-     "start": "2026-12-06T00:00:00Z",
-     "expected": 0.68,
-     "actual": null,
-     "p_start": null
     },
     {
      "espn_id": 5160,
@@ -2287,6 +2314,19 @@
      "opp": "@CAR",
      "start": "2026-12-06T00:00:00Z",
      "expected": 0.65,
+     "actual": null,
+     "p_start": null
+    },
+    {
+     "espn_id": 5118,
+     "nhl_id": 8474590,
+     "name": "John Carlson",
+     "pos": "D",
+     "team": "TBL",
+     "game_id": 2026020469,
+     "opp": "@OTT",
+     "start": "2026-12-06T00:00:00Z",
+     "expected": 0.64,
      "actual": null,
      "p_start": null
     },
@@ -2312,7 +2352,7 @@
      "game_id": 2026020469,
      "opp": "@OTT",
      "start": "2026-12-06T00:00:00Z",
-     "expected": 0.39,
+     "expected": 0.36,
      "actual": null,
      "p_start": null
     },
@@ -2339,9 +2379,9 @@
    "points": 281.0,
    "p_first": 0.0,
    "delta_p_first_per_point": -0.0,
-   "final": 938.3,
-   "sd": 38.06,
-   "expected_tonight": 10.6,
+   "final": 933.7,
+   "sd": 37.65,
+   "expected_tonight": 10.7,
    "actual_tonight": null,
    "playing_tonight": 14,
    "players": [
@@ -2406,7 +2446,7 @@
      "game_id": 2026020468,
      "opp": "@CGY",
      "start": "2026-12-05T20:30:00Z",
-     "expected": 0.73,
+     "expected": 0.85,
      "actual": null,
      "p_start": 0.65
     },
@@ -2419,7 +2459,7 @@
      "game_id": 2026020469,
      "opp": "@OTT",
      "start": "2026-12-06T00:00:00Z",
-     "expected": 1.26,
+     "expected": 1.19,
      "actual": null,
      "p_start": null
     },
@@ -2432,7 +2472,20 @@
      "game_id": 2026020470,
      "opp": "@NYR",
      "start": "2026-12-06T00:00:00Z",
-     "expected": 1.08,
+     "expected": 1.11,
+     "actual": null,
+     "p_start": null
+    },
+    {
+     "espn_id": 5349,
+     "nhl_id": 8475172,
+     "name": "Nazem Kadri",
+     "pos": "C",
+     "team": "COL",
+     "game_id": 2026020470,
+     "opp": "@NYR",
+     "start": "2026-12-06T00:00:00Z",
+     "expected": 0.76,
      "actual": null,
      "p_start": null
     },
@@ -2450,19 +2503,6 @@
      "p_start": null
     },
     {
-     "espn_id": 5349,
-     "nhl_id": 8475172,
-     "name": "Nazem Kadri",
-     "pos": "C",
-     "team": "COL",
-     "game_id": 2026020470,
-     "opp": "@NYR",
-     "start": "2026-12-06T00:00:00Z",
-     "expected": 0.73,
-     "actual": null,
-     "p_start": null
-    },
-    {
      "espn_id": 5149170,
      "nhl_id": 8484387,
      "name": "Matvei Michkov",
@@ -2471,7 +2511,7 @@
      "game_id": 2026020473,
      "opp": "@MIN",
      "start": "2026-12-06T01:00:00Z",
-     "expected": 0.69,
+     "expected": 0.7,
      "actual": null,
      "p_start": null
     },
@@ -2554,7 +2594,7 @@
    "game_id": 2026020466,
    "opp": "@NSH",
    "start": "2026-12-05T19:00:00Z",
-   "expected": 0.33,
+   "expected": 0.3,
    "actual": null,
    "p_start": 0.296,
    "injury": null
@@ -2574,6 +2614,20 @@
    "injury": "INJURY_RESERVE"
   },
   {
+   "espn_id": 4197146,
+   "nhl_id": 8479323,
+   "name": "Adam Fox",
+   "pos": "D",
+   "team": "NYR",
+   "game_id": 2026020470,
+   "opp": "COL",
+   "start": "2026-12-06T00:00:00Z",
+   "expected": 1.01,
+   "actual": null,
+   "p_start": null,
+   "injury": "DAY_TO_DAY"
+  },
+  {
    "espn_id": 4697396,
    "nhl_id": 8482093,
    "name": "Seth Jarvis",
@@ -2586,20 +2640,6 @@
    "actual": null,
    "p_start": null,
    "injury": null
-  },
-  {
-   "espn_id": 4197146,
-   "nhl_id": 8479323,
-   "name": "Adam Fox",
-   "pos": "D",
-   "team": "NYR",
-   "game_id": 2026020470,
-   "opp": "COL",
-   "start": "2026-12-06T00:00:00Z",
-   "expected": 0.98,
-   "actual": null,
-   "p_start": null,
-   "injury": "DAY_TO_DAY"
   },
   {
    "espn_id": 4233583,
@@ -2616,20 +2656,6 @@
    "injury": null
   },
   {
-   "espn_id": 3025662,
-   "nhl_id": 8476906,
-   "name": "Shayne Gostisbehere",
-   "pos": "D",
-   "team": "CAR",
-   "game_id": 2026020471,
-   "opp": "TOR",
-   "start": "2026-12-06T00:00:00Z",
-   "expected": 0.78,
-   "actual": null,
-   "p_start": null,
-   "injury": null
-  },
-  {
    "espn_id": 4697382,
    "nhl_id": 8482109,
    "name": "Alexis Lafreniere",
@@ -2637,6 +2663,20 @@
    "team": "NYR",
    "game_id": 2026020470,
    "opp": "COL",
+   "start": "2026-12-06T00:00:00Z",
+   "expected": 0.8,
+   "actual": null,
+   "p_start": null,
+   "injury": null
+  },
+  {
+   "espn_id": 3025662,
+   "nhl_id": 8476906,
+   "name": "Shayne Gostisbehere",
+   "pos": "D",
+   "team": "CAR",
+   "game_id": 2026020471,
+   "opp": "TOR",
    "start": "2026-12-06T00:00:00Z",
    "expected": 0.78,
    "actual": null,
@@ -2680,7 +2720,7 @@
    "game_id": 2026020473,
    "opp": "PHI",
    "start": "2026-12-06T01:00:00Z",
-   "expected": 1.33,
+   "expected": 1.32,
    "actual": null,
    "p_start": null,
    "injury": null
@@ -2732,8 +2772,8 @@
     "abbrev": "LLT",
     "name": "Laurent's Lucrative Team"
    },
-   "delta_p_first_per_point": -0.00338,
-   "threat": -0.0041
+   "delta_p_first_per_point": -0.00339,
+   "threat": -0.00411
   },
   {
    "espn_id": 2562632,
@@ -2752,8 +2792,8 @@
     "abbrev": "LLT",
     "name": "Laurent's Lucrative Team"
    },
-   "delta_p_first_per_point": -0.00338,
-   "threat": -0.00391
+   "delta_p_first_per_point": -0.00339,
+   "threat": -0.00392
   },
   {
    "espn_id": 4697384,
@@ -2772,8 +2812,8 @@
     "abbrev": "LLT",
     "name": "Laurent's Lucrative Team"
    },
-   "delta_p_first_per_point": -0.00338,
-   "threat": -0.0034
+   "delta_p_first_per_point": -0.00339,
+   "threat": -0.00344
   },
   {
    "espn_id": 5037,
@@ -2784,7 +2824,7 @@
    "game_id": 2026020466,
    "opp": "CBJ",
    "start": "2026-12-05T19:00:00Z",
-   "expected": 0.93,
+   "expected": 0.94,
    "actual": null,
    "p_start": null,
    "owner": {
@@ -2792,8 +2832,8 @@
     "abbrev": "LLT",
     "name": "Laurent's Lucrative Team"
    },
-   "delta_p_first_per_point": -0.00338,
-   "threat": -0.00315
+   "delta_p_first_per_point": -0.00339,
+   "threat": -0.00318
   },
   {
    "espn_id": 4233555,
@@ -2812,8 +2852,8 @@
     "abbrev": "LLT",
     "name": "Laurent's Lucrative Team"
    },
-   "delta_p_first_per_point": -0.00338,
-   "threat": -0.00294
+   "delta_p_first_per_point": -0.00339,
+   "threat": -0.00295
   },
   {
    "espn_id": 4565222,
@@ -2832,8 +2872,8 @@
     "abbrev": "NWA",
     "name": "NWA"
    },
-   "delta_p_first_per_point": -0.00216,
-   "threat": -0.00287
+   "delta_p_first_per_point": -0.00215,
+   "threat": -0.00286
   },
   {
    "espn_id": 3904173,
@@ -2852,8 +2892,8 @@
     "abbrev": "NWA",
     "name": "NWA"
    },
-   "delta_p_first_per_point": -0.00216,
-   "threat": -0.00274
+   "delta_p_first_per_point": -0.00215,
+   "threat": -0.00272
   },
   {
    "espn_id": 3899949,
@@ -2872,8 +2912,8 @@
     "abbrev": "LLT",
     "name": "Laurent's Lucrative Team"
    },
-   "delta_p_first_per_point": -0.00338,
-   "threat": -0.00246
+   "delta_p_first_per_point": -0.00339,
+   "threat": -0.00247
   }
  ]
 }
