@@ -548,7 +548,7 @@ espn_id,nhl_id,canonical_id,name,method
 3941546,8478434,keegan_kolesar,Keegan Kolesar,name
 3941946,8478840,william_borgen,Will Borgen,name
 3941965,8478472,mathieu_joseph,Mathieu Joseph,name
-3941970,,caleb_jones,Caleb Jones,unmatched
+3941970,8478452,caleb_jones,Caleb Jones,name
 3941973,8478519,anthony_cirelli,Anthony Cirelli,name
 3941974,8478507,john_marino,John Marino,name
 3942030,8478502,dennis_gilbert,Dennis Gilbert,name
@@ -1395,7 +1395,7 @@ espn_id,nhl_id,canonical_id,name,method
 5174160,8483710,dennis_hildeby,Dennis Hildeby,name
 5174232,8484321,nikolas_matinpalo,Nikolas Matinpalo,name
 5174951,,,Isaac Poulter,unmatched
-5188331,,,Aleksei Kolosov,unmatched
+5188331,8482783,,Aleksei Kolosov,name
 5188334,8483768,victor_mancini,Victor Mancini,name
 5188341,8483787,,Cole Knuble,name
 5188343,,zakhar_bardakov,Zakhar Bardakov,unmatched
