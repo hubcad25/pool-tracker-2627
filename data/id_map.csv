@@ -759,7 +759,7 @@ espn_id,nhl_id,canonical_id,name,method
 4319879,8480762,eric_robinson,Eric Robinson,name
 4319911,8482445,devin_cooley,Devin Cooley,name
 4319916,,ian_mitchell,Ian Mitchell,unmatched
-4319927,,connor_mackey,Connor Mackey,unmatched
+4319927,8482067,connor_mackey,Connor Mackey,name
 4319933,,,Daniel Brickley,unmatched
 4320548,8480800,quinn_hughes,Quinn Hughes,name
 4320549,,,Jack LaFontaine,unmatched
@@ -1282,7 +1282,7 @@ espn_id,nhl_id,canonical_id,name,method
 5103687,,georgii_merkulov,Georgii Merkulov,unmatched
 5103698,,,Michael Milne,unmatched
 5103702,8482731,tyson_hinds,Tyson Hinds,name
-5103714,,ivan_ivan,Ivan Ivan,unmatched
+5103714,8483930,ivan_ivan,Ivan Ivan,name
 5103725,8483760,hunter_mcdonald,Hunter McDonald,name
 5103787,,,Nick Cicek,unmatched
 5103808,8482806,,William Trudeau,name
