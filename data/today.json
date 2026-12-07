@@ -1,13 +1,13 @@
 {
  "date": "2026-12-07",
- "updated": "2026-12-07T12:02:27-05:00",
+ "updated": "2026-12-07T17:44:38-05:00",
  "games": [
   {
    "id": 2026020482,
    "start": "2026-12-07T18:00:00Z",
    "away": "COL",
    "home": "NYI",
-   "state": "FUT",
+   "state": "FINAL",
    "goals": {
     "away": 3.488,
     "home": 3.015
@@ -48,7 +48,7 @@
   }
  ],
  "p_first": {
-  "now": 0.395,
+  "now": 0.407,
   "yesterday": 0.401,
   "history": [
    {
@@ -329,7 +329,7 @@
    },
    {
     "day": "2026-12-07",
-    "p_first": 0.395
+    "p_first": 0.407
    }
   ]
  },
@@ -340,12 +340,12 @@
    "name": "hubcad25",
    "mine": true,
    "points": 404.0,
-   "p_first": 0.395,
-   "delta_p_first_per_point": 0.00743,
+   "p_first": 0.407,
+   "delta_p_first_per_point": 0.0075,
    "final": 1142.2,
    "sd": 42.81,
    "expected_tonight": 3.9,
-   "actual_tonight": null,
+   "actual_tonight": 0,
    "playing_tonight": 5,
    "players": [
     {
@@ -421,12 +421,12 @@
    "name": "Laurent's Lucrative Team",
    "mine": false,
    "points": 427.0,
-   "p_first": 0.277,
-   "delta_p_first_per_point": -0.00321,
-   "final": 1131.8,
-   "sd": 40.07,
+   "p_first": 0.252,
+   "delta_p_first_per_point": -0.00304,
+   "final": 1127.9,
+   "sd": 39.88,
    "expected_tonight": 3.1,
-   "actual_tonight": null,
+   "actual_tonight": 1,
    "playing_tonight": 4,
    "players": [
     {
@@ -439,7 +439,7 @@
      "opp": "COL",
      "start": "2026-12-07T18:00:00Z",
      "expected": 0.84,
-     "actual": null,
+     "actual": 1,
      "p_start": 0.869
     },
     {
@@ -452,7 +452,7 @@
      "opp": "@NYI",
      "start": "2026-12-07T18:00:00Z",
      "expected": 0.59,
-     "actual": null,
+     "actual": 0,
      "p_start": null
     },
     {
@@ -489,12 +489,12 @@
    "name": "NWA",
    "mine": false,
    "points": 418.0,
-   "p_first": 0.214,
-   "delta_p_first_per_point": -0.00258,
+   "p_first": 0.223,
+   "delta_p_first_per_point": -0.00272,
    "final": 1123.9,
    "sd": 40.67,
    "expected_tonight": 5.5,
-   "actual_tonight": null,
+   "actual_tonight": 0,
    "playing_tonight": 7,
    "players": [
     {
@@ -507,7 +507,7 @@
      "opp": "@NYI",
      "start": "2026-12-07T18:00:00Z",
      "expected": 0.79,
-     "actual": null,
+     "actual": 0,
      "p_start": null
     },
     {
@@ -596,12 +596,12 @@
    "name": "Vincenzo for the win",
    "mine": false,
    "points": 384.0,
-   "p_first": 0.095,
-   "delta_p_first_per_point": -0.00132,
+   "p_first": 0.099,
+   "delta_p_first_per_point": -0.0014,
    "final": 1102.8,
    "sd": 40.13,
    "expected_tonight": 2.4,
-   "actual_tonight": null,
+   "actual_tonight": 1,
    "playing_tonight": 3,
    "players": [
     {
@@ -614,7 +614,7 @@
      "opp": "@NYI",
      "start": "2026-12-07T18:00:00Z",
      "expected": 1.12,
-     "actual": null,
+     "actual": 1,
      "p_start": null
     },
     {
@@ -627,7 +627,7 @@
      "opp": "@NYI",
      "start": "2026-12-07T18:00:00Z",
      "expected": 0.45,
-     "actual": null,
+     "actual": 0,
      "p_start": null
     },
     {
@@ -651,12 +651,12 @@
    "name": "Rico",
    "mine": false,
    "points": 371.0,
-   "p_first": 0.011,
-   "delta_p_first_per_point": -0.00021,
+   "p_first": 0.012,
+   "delta_p_first_per_point": -0.00022,
    "final": 1062.5,
    "sd": 37.93,
    "expected_tonight": 3.2,
-   "actual_tonight": null,
+   "actual_tonight": 0,
    "playing_tonight": 4,
    "players": [
     {
@@ -669,7 +669,7 @@
      "opp": "COL",
      "start": "2026-12-07T18:00:00Z",
      "expected": 0.81,
-     "actual": null,
+     "actual": 0,
      "p_start": null
     },
     {
@@ -720,11 +720,11 @@
    "mine": false,
    "points": 378.0,
    "p_first": 0.005,
-   "delta_p_first_per_point": -0.0001,
+   "delta_p_first_per_point": -0.00011,
    "final": 1052.9,
    "sd": 36.41,
    "expected_tonight": 1.8,
-   "actual_tonight": null,
+   "actual_tonight": 0,
    "playing_tonight": 2,
    "players": [
     {
@@ -737,7 +737,7 @@
      "opp": "COL",
      "start": "2026-12-07T18:00:00Z",
      "expected": 0.86,
-     "actual": null,
+     "actual": 0,
      "p_start": null
     },
     {
@@ -762,11 +762,11 @@
    "mine": false,
    "points": 345.0,
    "p_first": 0.002,
-   "delta_p_first_per_point": -5e-05,
-   "final": 1034.6,
-   "sd": 39.0,
+   "delta_p_first_per_point": -4e-05,
+   "final": 1032.1,
+   "sd": 38.9,
    "expected_tonight": 2.8,
-   "actual_tonight": null,
+   "actual_tonight": 0,
    "playing_tonight": 5,
    "players": [
     {
@@ -842,12 +842,12 @@
    "name": "Gucci Flip Flops",
    "mine": false,
    "points": 350.0,
-   "p_first": 0.0,
+   "p_first": 0.001,
    "delta_p_first_per_point": -1e-05,
    "final": 1019.0,
    "sd": 37.08,
    "expected_tonight": 0.7,
-   "actual_tonight": null,
+   "actual_tonight": 0,
    "playing_tonight": 1,
    "players": [
     {
@@ -876,7 +876,7 @@
    "final": 942.6,
    "sd": 36.36,
    "expected_tonight": 1.6,
-   "actual_tonight": null,
+   "actual_tonight": 0,
    "playing_tonight": 2,
    "players": [
     {
@@ -918,7 +918,7 @@
    "final": 933.6,
    "sd": 36.15,
    "expected_tonight": 5.3,
-   "actual_tonight": null,
+   "actual_tonight": 0,
    "playing_tonight": 7,
    "players": [
     {
@@ -931,7 +931,7 @@
      "opp": "@NYI",
      "start": "2026-12-07T18:00:00Z",
      "expected": 0.77,
-     "actual": null,
+     "actual": 0,
      "p_start": null
     },
     {
@@ -1025,7 +1025,7 @@
    "final": 900.6,
    "sd": 34.99,
    "expected_tonight": 3.7,
-   "actual_tonight": null,
+   "actual_tonight": 0,
    "playing_tonight": 6,
    "players": [
     {
@@ -1038,7 +1038,7 @@
      "opp": "COL",
      "start": "2026-12-07T18:00:00Z",
      "expected": 0.83,
-     "actual": null,
+     "actual": 0,
      "p_start": null
     },
     {
@@ -1051,7 +1051,7 @@
      "opp": "@NYI",
      "start": "2026-12-07T18:00:00Z",
      "expected": 0.2,
-     "actual": null,
+     "actual": 0,
      "p_start": 0.161
     },
     {
@@ -1119,7 +1119,7 @@
    "final": 922.9,
    "sd": 37.11,
    "expected_tonight": 4.6,
-   "actual_tonight": null,
+   "actual_tonight": 1,
    "playing_tonight": 5,
    "players": [
     {
@@ -1132,7 +1132,7 @@
      "opp": "@NYI",
      "start": "2026-12-07T18:00:00Z",
      "expected": 1.13,
-     "actual": null,
+     "actual": 0,
      "p_start": null
     },
     {
@@ -1145,7 +1145,7 @@
      "opp": "@NYI",
      "start": "2026-12-07T18:00:00Z",
      "expected": 0.77,
-     "actual": null,
+     "actual": 1,
      "p_start": null
     },
     {
@@ -1203,7 +1203,7 @@
    "expected": 1.02,
    "actual": null,
    "p_start": null,
-   "injury": "DAY_TO_DAY"
+   "injury": null
   },
   {
    "espn_id": 4268771,
@@ -1280,8 +1280,8 @@
     "abbrev": "NWA",
     "name": "NWA"
    },
-   "delta_p_first_per_point": -0.00258,
-   "threat": -0.00343
+   "delta_p_first_per_point": -0.00272,
+   "threat": -0.00361
   },
   {
    "espn_id": 4233555,
@@ -1300,8 +1300,8 @@
     "abbrev": "LLT",
     "name": "Laurent's Lucrative Team"
    },
-   "delta_p_first_per_point": -0.00321,
-   "threat": -0.00275
+   "delta_p_first_per_point": -0.00304,
+   "threat": -0.00261
   },
   {
    "espn_id": 3151981,
@@ -1313,15 +1313,15 @@
    "opp": "COL",
    "start": "2026-12-07T18:00:00Z",
    "expected": 0.84,
-   "actual": null,
+   "actual": 1,
    "p_start": 0.869,
    "owner": {
     "team_id": 9,
     "abbrev": "LLT",
     "name": "Laurent's Lucrative Team"
    },
-   "delta_p_first_per_point": -0.00321,
-   "threat": -0.00269
+   "delta_p_first_per_point": -0.00304,
+   "threat": -0.00255
   },
   {
    "espn_id": 4233566,
@@ -1340,8 +1340,8 @@
     "abbrev": "LLT",
     "name": "Laurent's Lucrative Team"
    },
-   "delta_p_first_per_point": -0.00321,
-   "threat": -0.00247
+   "delta_p_first_per_point": -0.00304,
+   "threat": -0.00234
   },
   {
    "espn_id": 5149172,
@@ -1360,8 +1360,8 @@
     "abbrev": "NWA",
     "name": "NWA"
    },
-   "delta_p_first_per_point": -0.00258,
-   "threat": -0.00214
+   "delta_p_first_per_point": -0.00272,
+   "threat": -0.00225
   },
   {
    "espn_id": 5798,
@@ -1373,15 +1373,15 @@
    "opp": "@NYI",
    "start": "2026-12-07T18:00:00Z",
    "expected": 0.79,
-   "actual": null,
+   "actual": 0,
    "p_start": null,
    "owner": {
     "team_id": 4,
     "abbrev": "NWA",
     "name": "NWA"
    },
-   "delta_p_first_per_point": -0.00258,
-   "threat": -0.00203
+   "delta_p_first_per_point": -0.00272,
+   "threat": -0.00214
   },
   {
    "espn_id": 3899979,
@@ -1400,28 +1400,28 @@
     "abbrev": "NWA",
     "name": "NWA"
    },
-   "delta_p_first_per_point": -0.00258,
-   "threat": -0.00194
+   "delta_p_first_per_point": -0.00272,
+   "threat": -0.00204
   },
   {
-   "espn_id": 3096249,
-   "nhl_id": 8478038,
-   "name": "Devon Toews",
-   "pos": "D",
-   "team": "COL",
-   "game_id": 2026020482,
-   "opp": "@NYI",
-   "start": "2026-12-07T18:00:00Z",
-   "expected": 0.59,
+   "espn_id": 4697446,
+   "nhl_id": 8482146,
+   "name": "Luke Evangelista",
+   "pos": "RW",
+   "team": "NJD",
+   "game_id": 2026020484,
+   "opp": "@NYR",
+   "start": "2026-12-08T00:00:00Z",
+   "expected": 0.7,
    "actual": null,
    "p_start": null,
    "owner": {
-    "team_id": 9,
-    "abbrev": "LLT",
-    "name": "Laurent's Lucrative Team"
+    "team_id": 4,
+    "abbrev": "NWA",
+    "name": "NWA"
    },
-   "delta_p_first_per_point": -0.00321,
-   "threat": -0.0019
+   "delta_p_first_per_point": -0.00272,
+   "threat": -0.00189
   }
  ]
 }

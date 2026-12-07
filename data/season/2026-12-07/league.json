@@ -157,7 +157,7 @@
      "pro_team": "VAN",
      "injury_status": "INJURY_RESERVE",
      "injury_type": "Lower Body",
-     "expected_return": "2026-12-14",
+     "expected_return": "2027-01-02",
      "out_for_season": false,
      "slot": "D"
     },
@@ -785,9 +785,9 @@
      "name": "Adam Fox",
      "pos": "D",
      "pro_team": "NYR",
-     "injury_status": "DAY_TO_DAY",
-     "injury_type": "Upper Body",
-     "expected_return": "2026-12-07",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "expected_return": null,
      "out_for_season": false,
      "slot": "D"
     },
@@ -1582,7 +1582,7 @@
      "pro_team": "VAN",
      "injury_status": "INJURY_RESERVE",
      "injury_type": "Upper Body",
-     "expected_return": "2026-12-10",
+     "expected_return": "2026-12-26",
      "out_for_season": false,
      "slot": "F"
     },
