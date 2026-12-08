@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "updated": "2026-12-08T12:02:05-05:00",
+ "updated": "2026-12-08T12:02:32-05:00",
  "games": [
   {
    "id": 2026020486,
@@ -8,7 +8,10 @@
    "away": "VGK",
    "home": "MTL",
    "state": "FUT",
-   "goals": null
+   "goals": {
+    "away": 3.185,
+    "home": 3.157
+   }
   },
   {
    "id": 2026020487,
@@ -16,7 +19,10 @@
    "away": "ANA",
    "home": "OTT",
    "state": "FUT",
-   "goals": null
+   "goals": {
+    "away": 2.863,
+    "home": 3.737
+   }
   },
   {
    "id": 2026020488,
@@ -24,7 +30,10 @@
    "away": "BOS",
    "home": "FLA",
    "state": "FUT",
-   "goals": null
+   "goals": {
+    "away": 2.729,
+    "home": 3.253
+   }
   },
   {
    "id": 2026020490,
@@ -32,7 +41,10 @@
    "away": "NYR",
    "home": "CAR",
    "state": "FUT",
-   "goals": null
+   "goals": {
+    "away": 2.324,
+    "home": 4.139
+   }
   },
   {
    "id": 2026020492,
@@ -40,7 +52,10 @@
    "away": "PHI",
    "home": "WPG",
    "state": "FUT",
-   "goals": null
+   "goals": {
+    "away": 2.831,
+    "home": 3.098
+   }
   },
   {
    "id": 2026020489,
@@ -48,7 +63,10 @@
    "away": "CHI",
    "home": "PIT",
    "state": "FUT",
-   "goals": null
+   "goals": {
+    "away": 2.77,
+    "home": 3.83
+   }
   },
   {
    "id": 2026020491,
@@ -56,7 +74,10 @@
    "away": "COL",
    "home": "STL",
    "state": "FUT",
-   "goals": null
+   "goals": {
+    "away": 3.301,
+    "home": 3.23
+   }
   },
   {
    "id": 2026020493,
@@ -64,7 +85,10 @@
    "away": "NSH",
    "home": "CGY",
    "state": "FUT",
-   "goals": null
+   "goals": {
+    "away": 3.218,
+    "home": 2.764
+   }
   },
   {
    "id": 2026020494,
@@ -72,7 +96,10 @@
    "away": "EDM",
    "home": "MIN",
    "state": "FUT",
-   "goals": null
+   "goals": {
+    "away": 2.696,
+    "home": 3.286
+   }
   },
   {
    "id": 2026020495,
@@ -80,11 +107,14 @@
    "away": "SEA",
    "home": "SJS",
    "state": "FUT",
-   "goals": null
+   "goals": {
+    "away": 3.178,
+    "home": 3.519
+   }
   }
  ],
  "p_first": {
-  "now": 0.407,
+  "now": 0.363,
   "yesterday": 0.407,
   "history": [
    {
@@ -366,6 +396,10 @@
    {
     "day": "2026-12-07",
     "p_first": 0.407
+   },
+   {
+    "day": "2026-12-08",
+    "p_first": 0.363
    }
   ]
  },
@@ -376,10 +410,10 @@
    "name": "hubcad25",
    "mine": true,
    "points": 407.0,
-   "p_first": 0.407,
-   "delta_p_first_per_point": 0.0075,
-   "final": 1142.2,
-   "sd": 42.81,
+   "p_first": 0.363,
+   "delta_p_first_per_point": 0.00727,
+   "final": 1142.0,
+   "sd": 42.55,
    "expected_tonight": 7.6,
    "actual_tonight": null,
    "playing_tonight": 9,
@@ -445,7 +479,7 @@
      "game_id": 2026020490,
      "opp": "@CAR",
      "start": "2026-12-09T00:00:00Z",
-     "expected": 0.65,
+     "expected": 0.64,
      "actual": null,
      "p_start": null
     },
@@ -504,14 +538,160 @@
    ]
   },
   {
+   "team_id": 4,
+   "abbrev": "NWA",
+   "name": "NWA",
+   "mine": false,
+   "points": 430.0,
+   "p_first": 0.279,
+   "delta_p_first_per_point": -0.00304,
+   "final": 1134.7,
+   "sd": 39.98,
+   "expected_tonight": 8.4,
+   "actual_tonight": null,
+   "playing_tonight": 10,
+   "players": [
+    {
+     "espn_id": 3904173,
+     "nhl_id": 8478427,
+     "name": "Sebastian Aho",
+     "pos": "C",
+     "team": "CAR",
+     "game_id": 2026020490,
+     "opp": "NYR",
+     "start": "2026-12-09T00:00:00Z",
+     "expected": 1.3,
+     "actual": null,
+     "p_start": null
+    },
+    {
+     "espn_id": 4024854,
+     "nhl_id": 8479314,
+     "name": "Matthew Tkachuk",
+     "pos": "RW",
+     "team": "FLA",
+     "game_id": 2026020488,
+     "opp": "BOS",
+     "start": "2026-12-09T00:00:00Z",
+     "expected": 1.09,
+     "actual": null,
+     "p_start": null
+    },
+    {
+     "espn_id": 5080230,
+     "nhl_id": 8483457,
+     "name": "Lane Hutson",
+     "pos": "D",
+     "team": "MTL",
+     "game_id": 2026020486,
+     "opp": "VGK",
+     "start": "2026-12-09T00:00:00Z",
+     "expected": 0.97,
+     "actual": null,
+     "p_start": null
+    },
+    {
+     "espn_id": 5545,
+     "nhl_id": 8475913,
+     "name": "Mark Stone",
+     "pos": "RW",
+     "team": "VGK",
+     "game_id": 2026020486,
+     "opp": "@MTL",
+     "start": "2026-12-09T00:00:00Z",
+     "expected": 0.91,
+     "actual": null,
+     "p_start": null
+    },
+    {
+     "espn_id": 5216858,
+     "nhl_id": 8484762,
+     "name": "Beckett Sennecke",
+     "pos": "RW",
+     "team": "ANA",
+     "game_id": 2026020487,
+     "opp": "@OTT",
+     "start": "2026-12-09T00:00:00Z",
+     "expected": 0.82,
+     "actual": null,
+     "p_start": null
+    },
+    {
+     "espn_id": 5188437,
+     "nhl_id": 8484170,
+     "name": "Jacob Fowler",
+     "pos": "G",
+     "team": "MTL",
+     "game_id": 2026020486,
+     "opp": "VGK",
+     "start": "2026-12-09T00:00:00Z",
+     "expected": 0.64,
+     "actual": null,
+     "p_start": null
+    },
+    {
+     "espn_id": 4352722,
+     "nhl_id": 8480803,
+     "name": "Evan Bouchard",
+     "pos": "D",
+     "team": "EDM",
+     "game_id": 2026020494,
+     "opp": "@MIN",
+     "start": "2026-12-09T01:00:00Z",
+     "expected": 0.98,
+     "actual": null,
+     "p_start": null
+    },
+    {
+     "espn_id": 5798,
+     "nhl_id": 8475754,
+     "name": "Brock Nelson",
+     "pos": "C",
+     "team": "COL",
+     "game_id": 2026020491,
+     "opp": "@STL",
+     "start": "2026-12-09T01:00:00Z",
+     "expected": 0.71,
+     "actual": null,
+     "p_start": null
+    },
+    {
+     "espn_id": 3942033,
+     "nhl_id": 8478854,
+     "name": "Ryan Shea",
+     "pos": "D",
+     "team": "EDM",
+     "game_id": 2026020494,
+     "opp": "@MIN",
+     "start": "2026-12-09T01:00:00Z",
+     "expected": 0.26,
+     "actual": null,
+     "p_start": null
+    },
+    {
+     "espn_id": 5361709,
+     "nhl_id": 8486103,
+     "name": "Ivar Stenberg",
+     "pos": "LW",
+     "team": "SJS",
+     "game_id": 2026020495,
+     "opp": "SEA",
+     "start": "2026-12-09T03:00:00Z",
+     "expected": 0.69,
+     "actual": null,
+     "p_start": null
+    }
+   ]
+  },
+  {
    "team_id": 9,
    "abbrev": "LLT",
    "name": "Laurent's Lucrative Team",
    "mine": false,
    "points": 433.0,
-   "p_first": 0.252,
-   "delta_p_first_per_point": -0.00304,
-   "final": 1127.9,
+   "p_first": 0.264,
+   "delta_p_first_per_point": -0.0029,
+   "final": 1133.0,
    "sd": 39.88,
    "expected_tonight": 9.6,
    "actual_tonight": null,
@@ -663,162 +843,16 @@
    ]
   },
   {
-   "team_id": 4,
-   "abbrev": "NWA",
-   "name": "NWA",
-   "mine": false,
-   "points": 430.0,
-   "p_first": 0.223,
-   "delta_p_first_per_point": -0.00272,
-   "final": 1123.9,
-   "sd": 40.67,
-   "expected_tonight": 8.4,
-   "actual_tonight": null,
-   "playing_tonight": 10,
-   "players": [
-    {
-     "espn_id": 3904173,
-     "nhl_id": 8478427,
-     "name": "Sebastian Aho",
-     "pos": "C",
-     "team": "CAR",
-     "game_id": 2026020490,
-     "opp": "NYR",
-     "start": "2026-12-09T00:00:00Z",
-     "expected": 1.3,
-     "actual": null,
-     "p_start": null
-    },
-    {
-     "espn_id": 4024854,
-     "nhl_id": 8479314,
-     "name": "Matthew Tkachuk",
-     "pos": "RW",
-     "team": "FLA",
-     "game_id": 2026020488,
-     "opp": "BOS",
-     "start": "2026-12-09T00:00:00Z",
-     "expected": 1.09,
-     "actual": null,
-     "p_start": null
-    },
-    {
-     "espn_id": 5080230,
-     "nhl_id": 8483457,
-     "name": "Lane Hutson",
-     "pos": "D",
-     "team": "MTL",
-     "game_id": 2026020486,
-     "opp": "VGK",
-     "start": "2026-12-09T00:00:00Z",
-     "expected": 0.97,
-     "actual": null,
-     "p_start": null
-    },
-    {
-     "espn_id": 5545,
-     "nhl_id": 8475913,
-     "name": "Mark Stone",
-     "pos": "RW",
-     "team": "VGK",
-     "game_id": 2026020486,
-     "opp": "@MTL",
-     "start": "2026-12-09T00:00:00Z",
-     "expected": 0.91,
-     "actual": null,
-     "p_start": null
-    },
-    {
-     "espn_id": 5216858,
-     "nhl_id": 8484762,
-     "name": "Beckett Sennecke",
-     "pos": "RW",
-     "team": "ANA",
-     "game_id": 2026020487,
-     "opp": "@OTT",
-     "start": "2026-12-09T00:00:00Z",
-     "expected": 0.82,
-     "actual": null,
-     "p_start": null
-    },
-    {
-     "espn_id": 5188437,
-     "nhl_id": 8484170,
-     "name": "Jacob Fowler",
-     "pos": "G",
-     "team": "MTL",
-     "game_id": 2026020486,
-     "opp": "VGK",
-     "start": "2026-12-09T00:00:00Z",
-     "expected": 0.64,
-     "actual": null,
-     "p_start": null
-    },
-    {
-     "espn_id": 4352722,
-     "nhl_id": 8480803,
-     "name": "Evan Bouchard",
-     "pos": "D",
-     "team": "EDM",
-     "game_id": 2026020494,
-     "opp": "@MIN",
-     "start": "2026-12-09T01:00:00Z",
-     "expected": 0.98,
-     "actual": null,
-     "p_start": null
-    },
-    {
-     "espn_id": 5798,
-     "nhl_id": 8475754,
-     "name": "Brock Nelson",
-     "pos": "C",
-     "team": "COL",
-     "game_id": 2026020491,
-     "opp": "@STL",
-     "start": "2026-12-09T01:00:00Z",
-     "expected": 0.72,
-     "actual": null,
-     "p_start": null
-    },
-    {
-     "espn_id": 3942033,
-     "nhl_id": 8478854,
-     "name": "Ryan Shea",
-     "pos": "D",
-     "team": "EDM",
-     "game_id": 2026020494,
-     "opp": "@MIN",
-     "start": "2026-12-09T01:00:00Z",
-     "expected": 0.26,
-     "actual": null,
-     "p_start": null
-    },
-    {
-     "espn_id": 5361709,
-     "nhl_id": 8486103,
-     "name": "Ivar Stenberg",
-     "pos": "LW",
-     "team": "SJS",
-     "game_id": 2026020495,
-     "opp": "SEA",
-     "start": "2026-12-09T03:00:00Z",
-     "expected": 0.69,
-     "actual": null,
-     "p_start": null
-    }
-   ]
-  },
-  {
    "team_id": 7,
    "abbrev": "VFTH",
    "name": "Vincenzo for the win",
    "mine": false,
    "points": 385.0,
-   "p_first": 0.099,
-   "delta_p_first_per_point": -0.0014,
-   "final": 1102.8,
-   "sd": 40.13,
-   "expected_tonight": 11.0,
+   "p_first": 0.079,
+   "delta_p_first_per_point": -0.00108,
+   "final": 1101.3,
+   "sd": 40.0,
+   "expected_tonight": 11.2,
    "actual_tonight": null,
    "playing_tonight": 13,
    "players": [
@@ -849,6 +883,19 @@
      "p_start": null
     },
     {
+     "espn_id": 4996097,
+     "nhl_id": 8483548,
+     "name": "Brandon Bussi",
+     "pos": "G",
+     "team": "CAR",
+     "game_id": 2026020490,
+     "opp": "NYR",
+     "start": "2026-12-09T00:00:00Z",
+     "expected": 0.77,
+     "actual": null,
+     "p_start": 0.46
+    },
+    {
      "espn_id": 3114755,
      "nhl_id": 8477946,
      "name": "Dylan Larkin",
@@ -873,19 +920,6 @@
      "expected": 0.67,
      "actual": null,
      "p_start": null
-    },
-    {
-     "espn_id": 4996097,
-     "nhl_id": 8483548,
-     "name": "Brandon Bussi",
-     "pos": "G",
-     "team": "CAR",
-     "game_id": 2026020490,
-     "opp": "NYR",
-     "start": "2026-12-09T00:00:00Z",
-     "expected": 0.52,
-     "actual": null,
-     "p_start": 0.46
     },
     {
      "espn_id": 3124,
@@ -999,10 +1033,10 @@
    "name": "Rico",
    "mine": false,
    "points": 375.0,
-   "p_first": 0.012,
-   "delta_p_first_per_point": -0.00022,
-   "final": 1062.5,
-   "sd": 37.93,
+   "p_first": 0.01,
+   "delta_p_first_per_point": -0.00019,
+   "final": 1064.3,
+   "sd": 37.82,
    "expected_tonight": 7.4,
    "actual_tonight": null,
    "playing_tonight": 10,
@@ -1068,7 +1102,7 @@
      "game_id": 2026020490,
      "opp": "@CAR",
      "start": "2026-12-09T00:00:00Z",
-     "expected": 0.74,
+     "expected": 0.73,
      "actual": null,
      "p_start": null
     },
@@ -1145,10 +1179,10 @@
    "name": "Estrie Monsters",
    "mine": false,
    "points": 378.0,
-   "p_first": 0.005,
-   "delta_p_first_per_point": -0.00011,
-   "final": 1052.9,
-   "sd": 36.41,
+   "p_first": 0.003,
+   "delta_p_first_per_point": -7e-05,
+   "final": 1050.1,
+   "sd": 36.23,
    "expected_tonight": 8.4,
    "actual_tonight": null,
    "playing_tonight": 11,
@@ -1304,10 +1338,10 @@
    "name": "GSP",
    "mine": false,
    "points": 346.0,
-   "p_first": 0.002,
-   "delta_p_first_per_point": -4e-05,
-   "final": 1032.1,
-   "sd": 38.9,
+   "p_first": 0.001,
+   "delta_p_first_per_point": -3e-05,
+   "final": 1030.2,
+   "sd": 38.72,
    "expected_tonight": 6.2,
    "actual_tonight": null,
    "playing_tonight": 7,
@@ -1411,11 +1445,11 @@
    "name": "Gucci Flip Flops",
    "mine": false,
    "points": 351.0,
-   "p_first": 0.001,
+   "p_first": 0.0,
    "delta_p_first_per_point": -1e-05,
-   "final": 1019.0,
+   "final": 1019.9,
    "sd": 37.08,
-   "expected_tonight": 8.6,
+   "expected_tonight": 8.8,
    "actual_tonight": null,
    "playing_tonight": 11,
    "players": [
@@ -1558,7 +1592,7 @@
      "game_id": 2026020494,
      "opp": "EDM",
      "start": "2026-12-09T01:00:00Z",
-     "expected": 0.85,
+     "expected": 1.0,
      "actual": null,
      "p_start": 0.75
     }
@@ -1572,12 +1606,25 @@
    "points": 338.0,
    "p_first": 0.0,
    "delta_p_first_per_point": -0.0,
-   "final": 942.6,
-   "sd": 36.36,
-   "expected_tonight": 6.7,
+   "final": 944.7,
+   "sd": 36.29,
+   "expected_tonight": 7.0,
    "actual_tonight": null,
    "playing_tonight": 10,
    "players": [
+    {
+     "espn_id": 4565259,
+     "nhl_id": 8481611,
+     "name": "Pyotr Kochetkov",
+     "pos": "G",
+     "team": "CAR",
+     "game_id": 2026020490,
+     "opp": "NYR",
+     "start": "2026-12-09T00:00:00Z",
+     "expected": 0.91,
+     "actual": null,
+     "p_start": 0.54
+    },
     {
      "espn_id": 4271734,
      "nhl_id": 8480208,
@@ -1603,19 +1650,6 @@
      "expected": 0.7,
      "actual": null,
      "p_start": null
-    },
-    {
-     "espn_id": 4565259,
-     "nhl_id": 8481611,
-     "name": "Pyotr Kochetkov",
-     "pos": "G",
-     "team": "CAR",
-     "game_id": 2026020490,
-     "opp": "NYR",
-     "start": "2026-12-09T00:00:00Z",
-     "expected": 0.61,
-     "actual": null,
-     "p_start": 0.54
     },
     {
      "espn_id": 5291941,
@@ -1718,9 +1752,9 @@
    "points": 302.0,
    "p_first": 0.0,
    "delta_p_first_per_point": -0.0,
-   "final": 933.6,
-   "sd": 36.15,
-   "expected_tonight": 5.2,
+   "final": 932.4,
+   "sd": 35.91,
+   "expected_tonight": 5.1,
    "actual_tonight": null,
    "playing_tonight": 9,
    "players": [
@@ -1811,7 +1845,7 @@
      "game_id": 2026020491,
      "opp": "@STL",
      "start": "2026-12-09T01:00:00Z",
-     "expected": 0.71,
+     "expected": 0.7,
      "actual": null,
      "p_start": null
     },
@@ -1851,8 +1885,8 @@
    "points": 297.0,
    "p_first": 0.0,
    "delta_p_first_per_point": -0.0,
-   "final": 900.6,
-   "sd": 34.99,
+   "final": 900.7,
+   "sd": 34.84,
    "expected_tonight": 5.0,
    "actual_tonight": null,
    "playing_tonight": 8,
@@ -1971,8 +2005,8 @@
    "points": 290.0,
    "p_first": 0.0,
    "delta_p_first_per_point": -0.0,
-   "final": 922.9,
-   "sd": 37.11,
+   "final": 923.4,
+   "sd": 36.88,
    "expected_tonight": 5.3,
    "actual_tonight": null,
    "playing_tonight": 8,
@@ -2064,7 +2098,7 @@
      "game_id": 2026020491,
      "opp": "@STL",
      "start": "2026-12-09T01:00:00Z",
-     "expected": 1.04,
+     "expected": 1.03,
      "actual": null,
      "p_start": null
     },
@@ -2150,7 +2184,7 @@
    "game_id": 2026020490,
    "opp": "@CAR",
    "start": "2026-12-09T00:00:00Z",
-   "expected": 0.65,
+   "expected": 0.64,
    "actual": null,
    "p_start": null,
    "injury": null
@@ -2230,48 +2264,8 @@
     "abbrev": "LLT",
     "name": "Laurent's Lucrative Team"
    },
-   "delta_p_first_per_point": -0.00304,
-   "threat": -0.00463
-  },
-  {
-   "espn_id": 2562632,
-   "nhl_id": 8476460,
-   "name": "Mark Scheifele",
-   "pos": "C",
-   "team": "WPG",
-   "game_id": 2026020492,
-   "opp": "PHI",
-   "start": "2026-12-09T00:00:00Z",
-   "expected": 1.17,
-   "actual": null,
-   "p_start": null,
-   "owner": {
-    "team_id": 9,
-    "abbrev": "LLT",
-    "name": "Laurent's Lucrative Team"
-   },
-   "delta_p_first_per_point": -0.00304,
-   "threat": -0.00357
-  },
-  {
-   "espn_id": 4697384,
-   "nhl_id": 8482116,
-   "name": "Tim Stutzle",
-   "pos": "C",
-   "team": "OTT",
-   "game_id": 2026020487,
-   "opp": "ANA",
-   "start": "2026-12-09T00:00:00Z",
-   "expected": 1.17,
-   "actual": null,
-   "p_start": null,
-   "owner": {
-    "team_id": 9,
-    "abbrev": "LLT",
-    "name": "Laurent's Lucrative Team"
-   },
-   "delta_p_first_per_point": -0.00304,
-   "threat": -0.00355
+   "delta_p_first_per_point": -0.0029,
+   "threat": -0.00441
   },
   {
    "espn_id": 3904173,
@@ -2290,39 +2284,19 @@
     "abbrev": "NWA",
     "name": "NWA"
    },
-   "delta_p_first_per_point": -0.00272,
-   "threat": -0.00352
-  },
-  {
-   "espn_id": 3899937,
-   "nhl_id": 8478483,
-   "name": "Mitch Marner",
-   "pos": "RW",
-   "team": "VGK",
-   "game_id": 2026020486,
-   "opp": "@MTL",
-   "start": "2026-12-09T00:00:00Z",
-   "expected": 1.14,
-   "actual": null,
-   "p_start": null,
-   "owner": {
-    "team_id": 9,
-    "abbrev": "LLT",
-    "name": "Laurent's Lucrative Team"
-   },
    "delta_p_first_per_point": -0.00304,
-   "threat": -0.00347
+   "threat": -0.00394
   },
   {
-   "espn_id": 4233637,
-   "nhl_id": 8480023,
-   "name": "Robert Thomas",
+   "espn_id": 2562632,
+   "nhl_id": 8476460,
+   "name": "Mark Scheifele",
    "pos": "C",
-   "team": "STL",
-   "game_id": 2026020491,
-   "opp": "COL",
-   "start": "2026-12-09T01:00:00Z",
-   "expected": 1.02,
+   "team": "WPG",
+   "game_id": 2026020492,
+   "opp": "PHI",
+   "start": "2026-12-09T00:00:00Z",
+   "expected": 1.17,
    "actual": null,
    "p_start": null,
    "owner": {
@@ -2330,8 +2304,28 @@
     "abbrev": "LLT",
     "name": "Laurent's Lucrative Team"
    },
-   "delta_p_first_per_point": -0.00304,
-   "threat": -0.00309
+   "delta_p_first_per_point": -0.0029,
+   "threat": -0.0034
+  },
+  {
+   "espn_id": 4697384,
+   "nhl_id": 8482116,
+   "name": "Tim Stutzle",
+   "pos": "C",
+   "team": "OTT",
+   "game_id": 2026020487,
+   "opp": "ANA",
+   "start": "2026-12-09T00:00:00Z",
+   "expected": 1.17,
+   "actual": null,
+   "p_start": null,
+   "owner": {
+    "team_id": 9,
+    "abbrev": "LLT",
+    "name": "Laurent's Lucrative Team"
+   },
+   "delta_p_first_per_point": -0.0029,
+   "threat": -0.00339
   },
   {
    "espn_id": 4024854,
@@ -2350,19 +2344,19 @@
     "abbrev": "NWA",
     "name": "NWA"
    },
-   "delta_p_first_per_point": -0.00272,
-   "threat": -0.00298
+   "delta_p_first_per_point": -0.00304,
+   "threat": -0.00333
   },
   {
-   "espn_id": 5037,
-   "nhl_id": 8474564,
-   "name": "Steven Stamkos",
-   "pos": "C",
-   "team": "NSH",
-   "game_id": 2026020493,
-   "opp": "@CGY",
-   "start": "2026-12-09T01:00:00Z",
-   "expected": 0.91,
+   "espn_id": 3899937,
+   "nhl_id": 8478483,
+   "name": "Mitch Marner",
+   "pos": "RW",
+   "team": "VGK",
+   "game_id": 2026020486,
+   "opp": "@MTL",
+   "start": "2026-12-09T00:00:00Z",
+   "expected": 1.14,
    "actual": null,
    "p_start": null,
    "owner": {
@@ -2370,8 +2364,48 @@
     "abbrev": "LLT",
     "name": "Laurent's Lucrative Team"
    },
+   "delta_p_first_per_point": -0.0029,
+   "threat": -0.00331
+  },
+  {
+   "espn_id": 4352722,
+   "nhl_id": 8480803,
+   "name": "Evan Bouchard",
+   "pos": "D",
+   "team": "EDM",
+   "game_id": 2026020494,
+   "opp": "@MIN",
+   "start": "2026-12-09T01:00:00Z",
+   "expected": 0.98,
+   "actual": null,
+   "p_start": null,
+   "owner": {
+    "team_id": 4,
+    "abbrev": "NWA",
+    "name": "NWA"
+   },
    "delta_p_first_per_point": -0.00304,
-   "threat": -0.00277
+   "threat": -0.00298
+  },
+  {
+   "espn_id": 4233637,
+   "nhl_id": 8480023,
+   "name": "Robert Thomas",
+   "pos": "C",
+   "team": "STL",
+   "game_id": 2026020491,
+   "opp": "COL",
+   "start": "2026-12-09T01:00:00Z",
+   "expected": 1.02,
+   "actual": null,
+   "p_start": null,
+   "owner": {
+    "team_id": 9,
+    "abbrev": "LLT",
+    "name": "Laurent's Lucrative Team"
+   },
+   "delta_p_first_per_point": -0.0029,
+   "threat": -0.00295
   }
  ]
 }
