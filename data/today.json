@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "updated": "2026-12-08T12:02:32-05:00",
+ "updated": "2026-12-08T14:02:05-05:00",
  "games": [
   {
    "id": 2026020486,
@@ -2012,19 +2012,6 @@
    "playing_tonight": 8,
    "players": [
     {
-     "espn_id": 5216860,
-     "nhl_id": 8484984,
-     "name": "Ivan Demidov",
-     "pos": "RW",
-     "team": "MTL",
-     "game_id": 2026020486,
-     "opp": "VGK",
-     "start": "2026-12-09T00:00:00Z",
-     "expected": 0.72,
-     "actual": null,
-     "p_start": null
-    },
-    {
      "espn_id": 5149170,
      "nhl_id": 8484387,
      "name": "Matvei Michkov",
@@ -2032,6 +2019,19 @@
      "team": "PHI",
      "game_id": 2026020492,
      "opp": "@WPG",
+     "start": "2026-12-09T00:00:00Z",
+     "expected": 0.73,
+     "actual": null,
+     "p_start": null
+    },
+    {
+     "espn_id": 5216860,
+     "nhl_id": 8484984,
+     "name": "Ivan Demidov",
+     "pos": "RW",
+     "team": "MTL",
+     "game_id": 2026020486,
+     "opp": "VGK",
      "start": "2026-12-09T00:00:00Z",
      "expected": 0.72,
      "actual": null,
