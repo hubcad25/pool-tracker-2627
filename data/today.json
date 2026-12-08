@@ -1,6 +1,6 @@
 {
  "date": "2026-12-07",
- "updated": "2026-12-07T17:44:38-05:00",
+ "updated": "2026-12-07T23:02:05-05:00",
  "games": [
   {
    "id": 2026020482,
@@ -18,7 +18,7 @@
    "start": "2026-12-08T00:00:00Z",
    "away": "CBJ",
    "home": "TBL",
-   "state": "FUT",
+   "state": "FINAL",
    "goals": {
     "away": 2.64,
     "home": 3.03
@@ -29,7 +29,7 @@
    "start": "2026-12-08T00:00:00Z",
    "away": "NJD",
    "home": "NYR",
-   "state": "FUT",
+   "state": "FINAL",
    "goals": {
     "away": 3.433,
     "home": 2.964
@@ -40,7 +40,7 @@
    "start": "2026-12-08T02:00:00Z",
    "away": "WSH",
    "home": "VAN",
-   "state": "FUT",
+   "state": "LIVE",
    "goals": {
     "away": 4.151,
     "home": 2.688
@@ -345,7 +345,7 @@
    "final": 1142.2,
    "sd": 42.81,
    "expected_tonight": 3.9,
-   "actual_tonight": 0,
+   "actual_tonight": 3,
    "playing_tonight": 5,
    "players": [
     {
@@ -358,7 +358,7 @@
      "opp": "NJD",
      "start": "2026-12-08T00:00:00Z",
      "expected": 1.02,
-     "actual": null,
+     "actual": 1,
      "p_start": null
     },
     {
@@ -371,7 +371,7 @@
      "opp": "@NYR",
      "start": "2026-12-08T00:00:00Z",
      "expected": 0.96,
-     "actual": null,
+     "actual": 0,
      "p_start": null
     },
     {
@@ -384,7 +384,7 @@
      "opp": "NJD",
      "start": "2026-12-08T00:00:00Z",
      "expected": 0.79,
-     "actual": null,
+     "actual": 0,
      "p_start": null
     },
     {
@@ -397,7 +397,7 @@
      "opp": "@TBL",
      "start": "2026-12-08T00:00:00Z",
      "expected": 0.58,
-     "actual": null,
+     "actual": 0,
      "p_start": null
     },
     {
@@ -410,7 +410,7 @@
      "opp": "@TBL",
      "start": "2026-12-08T00:00:00Z",
      "expected": 0.55,
-     "actual": null,
+     "actual": 2,
      "p_start": 0.544
     }
    ]
@@ -426,7 +426,7 @@
    "final": 1127.9,
    "sd": 39.88,
    "expected_tonight": 3.1,
-   "actual_tonight": 1,
+   "actual_tonight": 6,
    "playing_tonight": 4,
    "players": [
     {
@@ -465,7 +465,7 @@
      "opp": "@NYR",
      "start": "2026-12-08T00:00:00Z",
      "expected": 0.86,
-     "actual": null,
+     "actual": 5,
      "p_start": null
     },
     {
@@ -494,7 +494,7 @@
    "final": 1123.9,
    "sd": 40.67,
    "expected_tonight": 5.5,
-   "actual_tonight": 0,
+   "actual_tonight": 8,
    "playing_tonight": 7,
    "players": [
     {
@@ -520,7 +520,7 @@
      "opp": "@NYR",
      "start": "2026-12-08T00:00:00Z",
      "expected": 1.33,
-     "actual": null,
+     "actual": 2,
      "p_start": null
     },
     {
@@ -533,7 +533,7 @@
      "opp": "@NYR",
      "start": "2026-12-08T00:00:00Z",
      "expected": 0.7,
-     "actual": null,
+     "actual": 6,
      "p_start": null
     },
     {
@@ -546,7 +546,7 @@
      "opp": "@NYR",
      "start": "2026-12-08T00:00:00Z",
      "expected": 0.57,
-     "actual": null,
+     "actual": 0,
      "p_start": null
     },
     {
@@ -640,7 +640,7 @@
      "opp": "CBJ",
      "start": "2026-12-08T00:00:00Z",
      "expected": 0.81,
-     "actual": null,
+     "actual": 0,
      "p_start": null
     }
    ]
@@ -656,7 +656,7 @@
    "final": 1062.5,
    "sd": 37.93,
    "expected_tonight": 3.2,
-   "actual_tonight": 0,
+   "actual_tonight": 4,
    "playing_tonight": 4,
    "players": [
     {
@@ -682,7 +682,7 @@
      "opp": "CBJ",
      "start": "2026-12-08T00:00:00Z",
      "expected": 0.99,
-     "actual": null,
+     "actual": 0,
      "p_start": null
     },
     {
@@ -695,7 +695,7 @@
      "opp": "NJD",
      "start": "2026-12-08T00:00:00Z",
      "expected": 0.89,
-     "actual": null,
+     "actual": 1,
      "p_start": null
     },
     {
@@ -708,7 +708,7 @@
      "opp": "@NYR",
      "start": "2026-12-08T00:00:00Z",
      "expected": 0.53,
-     "actual": null,
+     "actual": 3,
      "p_start": null
     }
    ]
@@ -766,7 +766,7 @@
    "final": 1032.1,
    "sd": 38.9,
    "expected_tonight": 2.8,
-   "actual_tonight": 0,
+   "actual_tonight": 1,
    "playing_tonight": 5,
    "players": [
     {
@@ -779,7 +779,7 @@
      "opp": "@TBL",
      "start": "2026-12-08T00:00:00Z",
      "expected": 0.66,
-     "actual": null,
+     "actual": 1,
      "p_start": null
     },
     {
@@ -792,7 +792,7 @@
      "opp": "@TBL",
      "start": "2026-12-08T00:00:00Z",
      "expected": 0.6,
-     "actual": null,
+     "actual": 0,
      "p_start": null
     },
     {
@@ -805,7 +805,7 @@
      "opp": "CBJ",
      "start": "2026-12-08T00:00:00Z",
      "expected": 0.36,
-     "actual": null,
+     "actual": 0,
      "p_start": null
     },
     {
@@ -876,7 +876,7 @@
    "final": 942.6,
    "sd": 36.36,
    "expected_tonight": 1.6,
-   "actual_tonight": 0,
+   "actual_tonight": 1,
    "playing_tonight": 2,
    "players": [
     {
@@ -889,7 +889,7 @@
      "opp": "NJD",
      "start": "2026-12-08T00:00:00Z",
      "expected": 0.85,
-     "actual": null,
+     "actual": 1,
      "p_start": null
     },
     {
@@ -918,7 +918,7 @@
    "final": 933.6,
    "sd": 36.15,
    "expected_tonight": 5.3,
-   "actual_tonight": 0,
+   "actual_tonight": 3,
    "playing_tonight": 7,
    "players": [
     {
@@ -944,7 +944,7 @@
      "opp": "CBJ",
      "start": "2026-12-08T00:00:00Z",
      "expected": 1.01,
-     "actual": null,
+     "actual": 1,
      "p_start": null
     },
     {
@@ -957,7 +957,7 @@
      "opp": "@TBL",
      "start": "2026-12-08T00:00:00Z",
      "expected": 0.9,
-     "actual": null,
+     "actual": 1,
      "p_start": null
     },
     {
@@ -970,7 +970,7 @@
      "opp": "CBJ",
      "start": "2026-12-08T00:00:00Z",
      "expected": 0.84,
-     "actual": null,
+     "actual": 1,
      "p_start": 0.653
     },
     {
@@ -983,7 +983,7 @@
      "opp": "NJD",
      "start": "2026-12-08T00:00:00Z",
      "expected": 0.72,
-     "actual": null,
+     "actual": 0,
      "p_start": null
     },
     {
@@ -1025,7 +1025,7 @@
    "final": 900.6,
    "sd": 34.99,
    "expected_tonight": 3.7,
-   "actual_tonight": 0,
+   "actual_tonight": 1,
    "playing_tonight": 6,
    "players": [
     {
@@ -1064,7 +1064,7 @@
      "opp": "CBJ",
      "start": "2026-12-08T00:00:00Z",
      "expected": 0.71,
-     "actual": null,
+     "actual": 0,
      "p_start": null
     },
     {
@@ -1077,7 +1077,7 @@
      "opp": "CBJ",
      "start": "2026-12-08T00:00:00Z",
      "expected": 0.4,
-     "actual": null,
+     "actual": 1,
      "p_start": null
     },
     {
@@ -1158,7 +1158,7 @@
      "opp": "CBJ",
      "start": "2026-12-08T00:00:00Z",
      "expected": 1.33,
-     "actual": null,
+     "actual": 0,
      "p_start": null
     },
     {
@@ -1171,7 +1171,7 @@
      "opp": "@TBL",
      "start": "2026-12-08T00:00:00Z",
      "expected": 0.34,
-     "actual": null,
+     "actual": 0,
      "p_start": null
     },
     {
@@ -1201,7 +1201,7 @@
    "opp": "NJD",
    "start": "2026-12-08T00:00:00Z",
    "expected": 1.02,
-   "actual": null,
+   "actual": 1,
    "p_start": null,
    "injury": null
   },
@@ -1215,7 +1215,7 @@
    "opp": "@NYR",
    "start": "2026-12-08T00:00:00Z",
    "expected": 0.96,
-   "actual": null,
+   "actual": 0,
    "p_start": null,
    "injury": "INJURY_RESERVE"
   },
@@ -1229,7 +1229,7 @@
    "opp": "NJD",
    "start": "2026-12-08T00:00:00Z",
    "expected": 0.79,
-   "actual": null,
+   "actual": 0,
    "p_start": null,
    "injury": null
   },
@@ -1243,7 +1243,7 @@
    "opp": "@TBL",
    "start": "2026-12-08T00:00:00Z",
    "expected": 0.58,
-   "actual": null,
+   "actual": 0,
    "p_start": null,
    "injury": null
   },
@@ -1257,7 +1257,7 @@
    "opp": "@TBL",
    "start": "2026-12-08T00:00:00Z",
    "expected": 0.55,
-   "actual": null,
+   "actual": 2,
    "p_start": 0.544,
    "injury": null
   }
@@ -1273,7 +1273,7 @@
    "opp": "@NYR",
    "start": "2026-12-08T00:00:00Z",
    "expected": 1.33,
-   "actual": null,
+   "actual": 2,
    "p_start": null,
    "owner": {
     "team_id": 4,
@@ -1293,7 +1293,7 @@
    "opp": "@NYR",
    "start": "2026-12-08T00:00:00Z",
    "expected": 0.86,
-   "actual": null,
+   "actual": 5,
    "p_start": null,
    "owner": {
     "team_id": 9,
@@ -1413,7 +1413,7 @@
    "opp": "@NYR",
    "start": "2026-12-08T00:00:00Z",
    "expected": 0.7,
-   "actual": null,
+   "actual": 6,
    "p_start": null,
    "owner": {
     "team_id": 4,
