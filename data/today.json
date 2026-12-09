@@ -1,6 +1,6 @@
 {
  "date": "2026-12-09",
- "updated": "2026-12-09T12:02:33-05:00",
+ "updated": "2026-12-09T14:02:04-05:00",
  "games": [
   {
    "id": 2026020496,
@@ -380,7 +380,7 @@
      "game_id": 2026020498,
      "opp": "SJS",
      "start": "2026-12-10T02:30:00Z",
-     "expected": 1.4,
+     "expected": 1.39,
      "actual": null,
      "p_start": null
     }
@@ -1004,7 +1004,7 @@
    "game_id": 2026020498,
    "opp": "SJS",
    "start": "2026-12-10T02:30:00Z",
-   "expected": 1.4,
+   "expected": 1.39,
    "actual": null,
    "p_start": null,
    "injury": null
