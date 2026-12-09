@@ -382,9 +382,9 @@
      "name": "Nikita Kucherov",
      "pos": "RW",
      "pro_team": "TB",
-     "injury_status": "DAY_TO_DAY",
+     "injury_status": "OUT",
      "injury_type": "Upper Body",
-     "expected_return": "2026-12-10",
+     "expected_return": "2026-12-12",
      "out_for_season": false,
      "slot": "F"
     },
@@ -1895,9 +1895,9 @@
      "name": "David Pastrnak",
      "pos": "RW",
      "pro_team": "BOS",
-     "injury_status": "ACTIVE",
-     "injury_type": null,
-     "expected_return": null,
+     "injury_status": "INJURY_RESERVE",
+     "injury_type": "Undisclosed",
+     "expected_return": "2026-12-17",
      "out_for_season": false,
      "slot": "F"
     },
@@ -2126,7 +2126,7 @@
      "pro_team": "TB",
      "injury_status": "INJURY_RESERVE",
      "injury_type": "Lower Body",
-     "expected_return": "2026-12-10",
+     "expected_return": "2026-12-12",
      "out_for_season": false,
      "slot": "F"
     },

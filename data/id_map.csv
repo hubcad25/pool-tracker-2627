@@ -855,7 +855,7 @@ espn_id,nhl_id,canonical_id,name,method
 4419766,,reilly_walsh,Reilly Walsh,unmatched
 4419767,,,Jack Rathbone,unmatched
 4419778,8483546,marshall_rifai,Marshall Rifai,name
-4419815,,alex_steeves,Alex Steeves,unmatched
+4419815,8482634,alex_steeves,Alex Steeves,name
 4422415,8481624,ilya_mikheyev,Ilya Mikheyev,name
 4423398,,emil_bemstrom,Emil Bemstrom,unmatched
 4425678,,jonas_rondbjerg,Jonas Rondbjerg,unmatched
@@ -1080,7 +1080,7 @@ espn_id,nhl_id,canonical_id,name,method
 4755695,8480855,jack_mcbain,Jack McBain,name
 4755696,8481754,nikita_nesterenko,Nikita Nesterenko,name
 4755703,,patrick_giles,Patrick Giles,unmatched
-4755704,,marc_mclaughlin,Marc McLaughlin,unmatched
+4755704,8483397,marc_mclaughlin,Marc McLaughlin,name
 4755729,8483570,ben_meyers,Ben Meyers,name
 4755752,,,Akito Hirose,unmatched
 4755753,8484821,sam_morton,Sam Morton,name
@@ -1356,7 +1356,7 @@ espn_id,nhl_id,canonical_id,name,method
 5149223,,,Kasper Halttunen,unmatched
 5149224,,,Ethan Gauthier,unmatched
 5149225,,,Michael Hrabal,unmatched
-5149226,,anton_wahlberg,Anton Wahlberg,unmatched
+5149226,8484238,anton_wahlberg,Anton Wahlberg,name
 5149227,,andrew_cristall,Andrew Cristall,unmatched
 5149228,,,Trey Augustine,unmatched
 5149229,,,Andrew Gibson,unmatched

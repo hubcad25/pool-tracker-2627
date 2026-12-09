@@ -3035,11 +3035,11 @@
     "team": "TB",
     "slot": "F",
     "injury": {
-     "status": "DAY_TO_DAY",
+     "status": "OUT",
      "type": "Upper Body",
-     "expected_return": "2026-12-10",
+     "expected_return": "2026-12-12",
      "out_for_season": false,
-     "games_missed": 0
+     "games_missed": 1
     },
     "gp": 26.0,
     "g": 10.0,
@@ -3047,25 +3047,25 @@
     "points": 33.0,
     "pace": 106.6,
     "prior": {
-     "p10": 120.4,
-     "p50": 126.8,
-     "p90": 133.3
+     "p10": 118.9,
+     "p50": 125.3,
+     "p90": 131.6
     },
     "ros_prior": {
-     "p10": 81.8,
-     "p50": 86.1,
-     "p90": 90.5
+     "p10": 80.3,
+     "p50": 84.5,
+     "p90": 88.9
     },
     "ros": {
-     "mean": 77.8,
-     "p10": 57.6,
-     "p90": 97.1,
-     "games_left": 55
+     "mean": 76.4,
+     "p10": 56.6,
+     "p90": 95.3,
+     "games_left": 54
     },
     "final": {
-     "mean": 110.8,
-     "p10": 90.6,
-     "p90": 130.1
+     "mean": 109.4,
+     "p10": 89.6,
+     "p90": 128.3
     },
     "luck": {
      "expected_points": 33.0,
@@ -11091,32 +11091,38 @@
     "group": "F",
     "team": "BOS",
     "slot": "F",
-    "injury": null,
+    "injury": {
+     "status": "INJURY_RESERVE",
+     "type": "Undisclosed",
+     "expected_return": "2026-12-17",
+     "out_for_season": false,
+     "games_missed": 4
+    },
     "gp": 27.0,
     "g": 11.0,
     "a": 22.0,
     "points": 33.0,
     "pace": 102.7,
     "prior": {
-     "p10": 99.4,
-     "p50": 104.8,
-     "p90": 110.1
+     "p10": 94.6,
+     "p50": 99.7,
+     "p90": 104.7
     },
     "ros_prior": {
-     "p10": 66.7,
-     "p50": 70.3,
-     "p90": 73.8
+     "p10": 61.8,
+     "p50": 65.2,
+     "p90": 68.4
     },
     "ros": {
-     "mean": 67.5,
-     "p10": 50.0,
-     "p90": 84.2,
-     "games_left": 55
+     "mean": 62.6,
+     "p10": 46.4,
+     "p90": 78.1,
+     "games_left": 51
     },
     "final": {
-     "mean": 100.5,
-     "p10": 83.0,
-     "p90": 117.2
+     "mean": 95.6,
+     "p10": 79.4,
+     "p90": 111.1
     },
     "luck": {
      "expected_points": 30.7,
@@ -12128,9 +12134,9 @@
     "injury": {
      "status": "INJURY_RESERVE",
      "type": "Lower Body",
-     "expected_return": "2026-12-10",
+     "expected_return": "2026-12-12",
      "out_for_season": false,
-     "games_missed": 0
+     "games_missed": 1
     },
     "gp": 22.0,
     "g": 13.0,
@@ -12138,25 +12144,25 @@
     "points": 25.0,
     "pace": 95.5,
     "prior": {
-     "p10": 71.6,
-     "p50": 76.9,
-     "p90": 81.9
+     "p10": 70.7,
+     "p50": 75.9,
+     "p90": 80.9
     },
     "ros_prior": {
-     "p10": 51.1,
-     "p50": 55.0,
-     "p90": 58.5
+     "p10": 50.2,
+     "p50": 54.0,
+     "p90": 57.5
     },
     "ros": {
-     "mean": 58.0,
-     "p10": 43.0,
-     "p90": 72.4,
-     "games_left": 55
+     "mean": 57.0,
+     "p10": 42.2,
+     "p90": 71.1,
+     "games_left": 54
     },
     "final": {
-     "mean": 83.0,
-     "p10": 68.0,
-     "p90": 97.4
+     "mean": 82.0,
+     "p10": 67.2,
+     "p90": 96.1
     },
     "luck": {
      "expected_points": 24.3,
@@ -13292,6 +13298,100 @@
    "verdict": "chanceux"
   },
   {
+   "espn_id": 2563060,
+   "name": "Nikita Kucherov",
+   "pos": "RW",
+   "team": "TB",
+   "owner": "AC",
+   "mine": false,
+   "status": "OUT",
+   "type": "Upper Body",
+   "expected_return": "2026-12-12",
+   "out_for_season": false,
+   "games_missed": 1,
+   "ros": {
+    "mean": 76.4,
+    "p10": 56.6,
+    "p90": 95.3
+   },
+   "gp": 26.0,
+   "points": 33.0,
+   "luck": {
+    "expected_points": 33.0,
+    "net_points": 0.0,
+    "goals": {
+     "obs": 10,
+     "expected": 10.7,
+     "shots": 77,
+     "sh_obs": 0.13,
+     "sh_expected": 0.139,
+     "percentile": 0.426
+    },
+    "assists": {
+     "shots": 226,
+     "sh_obs": 0.155,
+     "sh_expected": 0.15,
+     "percentile": 0.588,
+     "obs_goals": 35,
+     "expected_goals": 33.9
+    },
+    "sh": 0.13,
+    "sh_career": 0.148,
+    "g_minus_ixg": 1.2,
+    "oish": 0.155,
+    "oish_career": 0.129,
+    "toi": 20.6
+   },
+   "verdict": "conforme"
+  },
+  {
+   "espn_id": 3114778,
+   "name": "David Pastrnak",
+   "pos": "RW",
+   "team": "BOS",
+   "owner": "GFF",
+   "mine": false,
+   "status": "INJURY_RESERVE",
+   "type": "Undisclosed",
+   "expected_return": "2026-12-17",
+   "out_for_season": false,
+   "games_missed": 4,
+   "ros": {
+    "mean": 62.6,
+    "p10": 46.4,
+    "p90": 78.1
+   },
+   "gp": 27.0,
+   "points": 33.0,
+   "luck": {
+    "expected_points": 30.7,
+    "net_points": 2.3,
+    "goals": {
+     "obs": 11,
+     "expected": 12.1,
+     "shots": 89,
+     "sh_obs": 0.124,
+     "sh_expected": 0.136,
+     "percentile": 0.377
+    },
+    "assists": {
+     "shots": 193,
+     "sh_obs": 0.161,
+     "sh_expected": 0.136,
+     "percentile": 0.844,
+     "obs_goals": 31,
+     "expected_goals": 26.2
+    },
+    "sh": 0.124,
+    "sh_career": 0.136,
+    "g_minus_ixg": 1.0,
+    "oish": 0.161,
+    "oish_career": 0.118,
+    "toi": 19.6
+   },
+   "verdict": "conforme"
+  },
+  {
    "espn_id": 4065019,
    "name": "Brandon Hagel",
    "pos": "LW",
@@ -13300,13 +13400,13 @@
    "mine": false,
    "status": "INJURY_RESERVE",
    "type": "Lower Body",
-   "expected_return": "2026-12-10",
+   "expected_return": "2026-12-12",
    "out_for_season": false,
-   "games_missed": 0,
+   "games_missed": 1,
    "ros": {
-    "mean": 58.0,
-    "p10": 43.0,
-    "p90": 72.4
+    "mean": 57.0,
+    "p10": 42.2,
+    "p90": 71.1
    },
    "gp": 22.0,
    "points": 25.0,
@@ -14082,7 +14182,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 34.54,
+     "pct_owned": 34.99,
      "ros": {
       "mean": 40.8,
       "p10": 30.2,
@@ -14128,7 +14228,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 51.57,
+     "pct_owned": 51.55,
      "ros": {
       "mean": 40.5,
       "p10": 30.0,
@@ -14174,7 +14274,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 61.61,
+     "pct_owned": 61.49,
      "ros": {
       "mean": 40.2,
       "p10": 29.8,
@@ -14220,7 +14320,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 56.67,
+     "pct_owned": 56.45,
      "ros": {
       "mean": 39.5,
       "p10": 29.2,
@@ -14266,7 +14366,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 47.77,
+     "pct_owned": 48.26,
      "ros": {
       "mean": 38.9,
       "p10": 25.0,
@@ -14312,7 +14412,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 85.59,
+     "pct_owned": 85.55,
      "ros": {
       "mean": 38.3,
       "p10": 28.4,
@@ -14358,7 +14458,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 13.29,
+     "pct_owned": 13.24,
      "ros": {
       "mean": 37.7,
       "p10": 24.2,
@@ -14404,7 +14504,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 62.29,
+     "pct_owned": 61.99,
      "ros": {
       "mean": 36.6,
       "p10": 27.1,
@@ -14450,7 +14550,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 45.6,
+     "pct_owned": 45.64,
      "ros": {
       "mean": 36.4,
       "p10": 23.4,
@@ -14496,7 +14596,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 50.53,
+     "pct_owned": 50.44,
      "ros": {
       "mean": 36.3,
       "p10": 23.3,
@@ -14544,7 +14644,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 8.72,
+     "pct_owned": 8.73,
      "ros": {
       "mean": 26.9,
       "p10": 17.1,
@@ -14590,7 +14690,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 17.33,
+     "pct_owned": 17.15,
      "ros": {
       "mean": 24.6,
       "p10": 14.3,
@@ -14636,7 +14736,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 28.14,
+     "pct_owned": 28.22,
      "ros": {
       "mean": 24.5,
       "p10": 14.2,
@@ -14682,7 +14782,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 27.92,
+     "pct_owned": 27.67,
      "ros": {
       "mean": 24.4,
       "p10": 14.2,
@@ -14728,7 +14828,7 @@
      "status": "INJURY_RESERVE",
      "expected_return": "2026-12-27",
      "games_missed": 4,
-     "pct_owned": 50.01,
+     "pct_owned": 49.94,
      "ros": {
       "mean": 23.9,
       "p10": 13.8,
@@ -14776,7 +14876,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 94.94,
+     "pct_owned": 94.99,
      "ros": {
       "mean": 46.5,
       "p10": 34.5,
@@ -14797,7 +14897,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 94.46,
+     "pct_owned": 94.48,
      "ros": {
       "mean": 45.2,
       "p10": 33.5,
@@ -14818,7 +14918,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 79.2,
+     "pct_owned": 79.15,
      "ros": {
       "mean": 43.9,
       "p10": 31.9,
@@ -14839,7 +14939,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 87.69,
+     "pct_owned": 87.73,
      "ros": {
       "mean": 43.0,
       "p10": 30.9,
@@ -14860,7 +14960,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 70.9,
+     "pct_owned": 70.87,
      "ros": {
       "mean": 41.0,
       "p10": 29.1,
@@ -14908,7 +15008,7 @@
    "p90": 1196.6,
    "ros_p10": 673.8,
    "ros_p90": 781.6,
-   "p_first": 0.327,
+   "p_first": 0.328,
    "delta_p_first_per_point": 0.00705
   },
   {
@@ -14925,8 +15025,8 @@
    "p90": 1190.1,
    "ros_p10": 642.1,
    "ros_p90": 743.1,
-   "p_first": 0.286,
-   "delta_p_first_per_point": -0.00291
+   "p_first": 0.287,
+   "delta_p_first_per_point": -0.00292
   },
   {
    "team_id": 7,
@@ -14951,16 +15051,16 @@
    "name": "Rico",
    "mine": false,
    "points": 384.0,
-   "ros": 683.6,
-   "final": 1067.6,
-   "sd": 36.8,
+   "ros": 682.6,
+   "final": 1066.6,
+   "sd": 36.74,
    "luck_points": 14.8,
-   "p10": 1020.4,
-   "p90": 1114.8,
-   "ros_p10": 636.4,
-   "ros_p90": 730.8,
-   "p_first": 0.009,
-   "delta_p_first_per_point": -0.00016
+   "p10": 1019.5,
+   "p90": 1113.7,
+   "ros_p10": 635.5,
+   "ros_p90": 729.7,
+   "p_first": 0.008,
+   "delta_p_first_per_point": -0.00015
   },
   {
    "team_id": 2,
@@ -15002,14 +15102,14 @@
    "name": "Gucci Flip Flops",
    "mine": false,
    "points": 355.0,
-   "ros": 655.6,
-   "final": 1010.6,
-   "sd": 36.42,
+   "ros": 650.7,
+   "final": 1005.7,
+   "sd": 36.07,
    "luck_points": 7.1,
-   "p10": 963.9,
-   "p90": 1057.3,
-   "ros_p10": 608.9,
-   "ros_p90": 702.3,
+   "p10": 959.5,
+   "p90": 1051.9,
+   "ros_p10": 604.5,
+   "ros_p90": 696.9,
    "p_first": 0.0,
    "delta_p_first_per_point": -0.0
   },
@@ -15053,14 +15153,14 @@
    "name": "Cuzo",
    "mine": false,
    "points": 295.0,
-   "ros": 628.6,
-   "final": 923.6,
-   "sd": 36.6,
+   "ros": 627.2,
+   "final": 922.2,
+   "sd": 36.47,
    "luck_points": 0.3,
-   "p10": 876.7,
-   "p90": 970.5,
-   "ros_p10": 581.7,
-   "ros_p90": 675.5,
+   "p10": 875.5,
+   "p90": 968.9,
+   "ros_p10": 580.5,
+   "ros_p90": 673.9,
    "p_first": 0.0,
    "delta_p_first_per_point": -0.0
   },
@@ -15541,6 +15641,7 @@
   "4419682": 27,
   "4419696": 73,
   "4419778": 83,
+  "4419815": 21,
   "4422415": 95,
   "4565222": 86,
   "4565223": 84,
@@ -15667,6 +15768,7 @@
   "4755690": 29,
   "4755695": 22,
   "4755696": 13,
+  "4755704": 21,
   "4755729": 59,
   "4781550": 3,
   "4781552": 10,
@@ -15758,7 +15860,6 @@
   "5080173": 6,
   "5080176": 20,
   "5080177": 10,
-  "5080179": 53,
   "5080180": 49,
   "5080202": 62,
   "5080203": 46,
@@ -15812,10 +15913,9 @@
   "5149204": 94,
   "5149208": 28,
   "5149211": 53,
+  "5149226": 24,
   "5149231": 80,
   "5149245": 29,
-  "5149246": 62,
-  "5172806": 85,
   "5173105": 86,
   "5173500": 93,
   "5174160": 35,
