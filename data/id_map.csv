@@ -295,6 +295,7 @@ espn_id,nhl_id,canonical_id,name,method
 3025614,8477380,jonny_brodzinski,Jonny Brodzinski,name
 3025616,8475343,nic_dowd,Nic Dowd,name
 3025651,,,Troy Grosenick,unmatched
+3025657,,,Daniel Carr,unmatched
 3025662,8476906,shayne_gostisbehere,Shayne Gostisbehere,name
 3025991,,,Danny DeKeyser,unmatched
 3026438,,,Jared Coreau,unmatched
@@ -484,6 +485,7 @@ espn_id,nhl_id,canonical_id,name,method
 3151763,8478115,pierre_engvall,Pierre Engvall,name
 3151784,8478055,gustav_forsling,Gustav Forsling,name
 3151981,8478009,ilya_sorokin,Ilya Sorokin,name
+3490175,,,Danick Martel,unmatched
 3527554,8478366,frank_vatrano,Frank Vatrano,name
 3571762,8477018,ben_hutton,Ben Hutton,name
 3648002,8478403,jack_eichel,Jack Eichel,name
@@ -608,6 +610,7 @@ espn_id,nhl_id,canonical_id,name,method
 4024972,,dennis_cholowski,Dennis Cholowski,unmatched
 4024975,,julien_gauthier,Julien Gauthier,unmatched
 4024980,8479368,max_jones,Max Jones,name
+4024985,8479362,riley_tufte,Riley Tufte,name
 4024988,8479420,tage_thompson,Tage Thompson,name
 4024989,8479353,brett_howden,Brett Howden,name
 4024997,8479365,trent_frederic,Trent Frederic,name
@@ -1368,7 +1371,7 @@ espn_id,nhl_id,canonical_id,name,method
 5149236,,,Danny Nelson,unmatched
 5149237,,,Carson Rehkopf,unmatched
 5149238,,,Carson Bjarnason,unmatched
-5149239,,oscar_fisker_molgaard,Oscar Fisker Molgaard,unmatched
+5149239,8484168,oscar_fisker_molgaard,Oscar Fisker Molgaard,name
 5149240,,,Rasmus Kumpulainen,unmatched
 5149241,,,Jakub Dvorak,unmatched
 5149242,,,Martin Misiak,unmatched
