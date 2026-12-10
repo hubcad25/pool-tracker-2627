@@ -1,6 +1,6 @@
 {
  "date": "2026-12-09",
- "updated": "2026-12-09T23:02:09-05:00",
+ "updated": "2026-12-10T06:02:03-05:00",
  "games": [
   {
    "id": 2026020496,
@@ -29,7 +29,7 @@
    "start": "2026-12-10T02:30:00Z",
    "away": "SJS",
    "home": "LAK",
-   "state": "LIVE",
+   "state": "FINAL",
    "goals": {
     "away": 2.738,
     "home": 3.792
@@ -336,13 +336,13 @@
    "abbrev": "HC25",
    "name": "hubcad25",
    "mine": true,
-   "points": 415.0,
+   "points": 417.0,
    "p_first": 0.328,
    "delta_p_first_per_point": 0.00705,
    "final": 1142.7,
    "sd": 42.06,
    "expected_tonight": 2.9,
-   "actual_tonight": 0,
+   "actual_tonight": 2,
    "playing_tonight": 3,
    "players": [
     {
@@ -381,7 +381,7 @@
      "opp": "SJS",
      "start": "2026-12-10T02:30:00Z",
      "expected": 1.39,
-     "actual": null,
+     "actual": 2,
      "p_start": null
     }
    ]
@@ -391,13 +391,13 @@
    "abbrev": "NWA",
    "name": "NWA",
    "mine": false,
-   "points": 443.0,
+   "points": 447.0,
    "p_first": 0.32,
    "delta_p_first_per_point": -0.00319,
    "final": 1143.0,
    "sd": 39.3,
    "expected_tonight": 3.2,
-   "actual_tonight": 3,
+   "actual_tonight": 4,
    "playing_tonight": 4,
    "players": [
     {
@@ -449,7 +449,7 @@
      "opp": "@LAK",
      "start": "2026-12-10T02:30:00Z",
      "expected": 0.56,
-     "actual": null,
+     "actual": 1,
      "p_start": null
     }
    ]
@@ -459,7 +459,7 @@
    "abbrev": "LLT",
    "name": "Laurent's Lucrative Team",
    "mine": false,
-   "points": 447.0,
+   "points": 450.0,
    "p_first": 0.287,
    "delta_p_first_per_point": -0.00292,
    "final": 1139.6,
@@ -488,7 +488,7 @@
    "abbrev": "VFTH",
    "name": "Vincenzo for the win",
    "mine": false,
-   "points": 394.0,
+   "points": 395.0,
    "p_first": 0.054,
    "delta_p_first_per_point": -0.00074,
    "final": 1097.4,
@@ -530,13 +530,13 @@
    "abbrev": "RICo",
    "name": "Rico",
    "mine": false,
-   "points": 384.0,
+   "points": 389.0,
    "p_first": 0.008,
    "delta_p_first_per_point": -0.00015,
    "final": 1066.6,
    "sd": 36.74,
    "expected_tonight": 3.9,
-   "actual_tonight": 4,
+   "actual_tonight": 5,
    "playing_tonight": 5,
    "players": [
     {
@@ -601,7 +601,7 @@
      "opp": "@LAK",
      "start": "2026-12-10T02:30:00Z",
      "expected": 0.7,
-     "actual": null,
+     "actual": 1,
      "p_start": null
     }
    ]
@@ -611,7 +611,7 @@
    "abbrev": "EMs",
    "name": "Estrie Monsters",
    "mine": false,
-   "points": 387.0,
+   "points": 390.0,
    "p_first": 0.003,
    "delta_p_first_per_point": -6e-05,
    "final": 1052.5,
@@ -653,13 +653,13 @@
    "abbrev": "GSP",
    "name": "GSP",
    "mine": false,
-   "points": 354.0,
+   "points": 357.0,
    "p_first": 0.001,
    "delta_p_first_per_point": -2e-05,
    "final": 1032.1,
    "sd": 38.43,
    "expected_tonight": 4.3,
-   "actual_tonight": 1,
+   "actual_tonight": 3,
    "playing_tonight": 4,
    "players": [
     {
@@ -698,7 +698,7 @@
      "opp": "@LAK",
      "start": "2026-12-10T02:30:00Z",
      "expected": 1.2,
-     "actual": null,
+     "actual": 1,
      "p_start": null
     },
     {
@@ -711,7 +711,7 @@
      "opp": "SJS",
      "start": "2026-12-10T02:30:00Z",
      "expected": 0.96,
-     "actual": null,
+     "actual": 1,
      "p_start": null
     }
    ]
@@ -753,7 +753,7 @@
      "opp": "SJS",
      "start": "2026-12-10T02:30:00Z",
      "expected": 0.72,
-     "actual": null,
+     "actual": 0,
      "p_start": null
     }
    ]
@@ -763,13 +763,13 @@
    "abbrev": "POGo",
    "name": "POGO",
    "mine": false,
-   "points": 344.0,
+   "points": 345.0,
    "p_first": 0.0,
    "delta_p_first_per_point": -0.0,
    "final": 944.2,
    "sd": 35.79,
    "expected_tonight": 2.5,
-   "actual_tonight": 0,
+   "actual_tonight": 1,
    "playing_tonight": 4,
    "players": [
     {
@@ -821,7 +821,7 @@
      "opp": "@LAK",
      "start": "2026-12-10T02:30:00Z",
      "expected": 0.46,
-     "actual": null,
+     "actual": 1,
      "p_start": null
     }
    ]
@@ -831,7 +831,7 @@
    "abbrev": "IGm",
    "name": "Yan The Man",
    "mine": false,
-   "points": 306.0,
+   "points": 307.0,
    "p_first": 0.0,
    "delta_p_first_per_point": -0.0,
    "final": 933.8,
@@ -860,13 +860,13 @@
    "abbrev": "Nl",
    "name": "Nickla",
    "mine": false,
-   "points": 303.0,
+   "points": 306.0,
    "p_first": 0.0,
    "delta_p_first_per_point": -0.0,
    "final": 904.5,
    "sd": 34.76,
    "expected_tonight": 2.4,
-   "actual_tonight": 0,
+   "actual_tonight": 3,
    "playing_tonight": 4,
    "players": [
     {
@@ -905,7 +905,7 @@
      "opp": "SJS",
      "start": "2026-12-10T02:30:00Z",
      "expected": 0.79,
-     "actual": null,
+     "actual": 3,
      "p_start": null
     },
     {
@@ -918,7 +918,7 @@
      "opp": "@LAK",
      "start": "2026-12-10T02:30:00Z",
      "expected": 0.2,
-     "actual": null,
+     "actual": 0,
      "p_start": null
     }
    ]
@@ -928,13 +928,13 @@
    "abbrev": "AC",
    "name": "Cuzo",
    "mine": false,
-   "points": 295.0,
+   "points": 298.0,
    "p_first": 0.0,
    "delta_p_first_per_point": -0.0,
    "final": 922.2,
    "sd": 36.47,
    "expected_tonight": 1.4,
-   "actual_tonight": 0,
+   "actual_tonight": 3,
    "playing_tonight": 2,
    "players": [
     {
@@ -960,7 +960,7 @@
      "opp": "SJS",
      "start": "2026-12-10T02:30:00Z",
      "expected": 0.69,
-     "actual": null,
+     "actual": 3,
      "p_start": null
     }
    ]
@@ -1005,7 +1005,7 @@
    "opp": "SJS",
    "start": "2026-12-10T02:30:00Z",
    "expected": 1.39,
-   "actual": null,
+   "actual": 2,
    "p_start": null,
    "injury": null
   }
@@ -1081,7 +1081,7 @@
    "opp": "@LAK",
    "start": "2026-12-10T02:30:00Z",
    "expected": 0.56,
-   "actual": null,
+   "actual": 1,
    "p_start": null,
    "owner": {
     "team_id": 4,
