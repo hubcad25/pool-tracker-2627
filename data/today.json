@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "updated": "2026-12-10T12:02:36-05:00",
+ "updated": "2026-12-10T14:02:05-05:00",
  "games": [
   {
    "id": 2026020499,
@@ -751,7 +751,7 @@
      "game_id": 2026020501,
      "opp": "@OTT",
      "start": "2026-12-11T00:00:00Z",
-     "expected": 1.06,
+     "expected": 1.07,
      "actual": null,
      "p_start": null
     },
@@ -2531,7 +2531,7 @@
    "game_id": 2026020501,
    "opp": "@OTT",
    "start": "2026-12-11T00:00:00Z",
-   "expected": 1.06,
+   "expected": 1.07,
    "actual": null,
    "p_start": null,
    "owner": {
