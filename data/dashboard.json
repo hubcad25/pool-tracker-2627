@@ -3599,11 +3599,11 @@
     "team": "MTL",
     "slot": "F",
     "injury": {
-     "status": "DAY_TO_DAY",
+     "status": "OUT",
      "type": "Undisclosed",
-     "expected_return": "2026-12-10",
+     "expected_return": "2026-12-12",
      "out_for_season": false,
-     "games_missed": 0
+     "games_missed": 1
     },
     "gp": 5.0,
     "g": 1.0,
@@ -3611,25 +3611,25 @@
     "points": 2.0,
     "pace": 33.6,
     "prior": {
-     "p10": 38.7,
-     "p50": 44.1,
-     "p90": 49.7
+     "p10": 38.0,
+     "p50": 43.4,
+     "p90": 48.8
     },
     "ros_prior": {
-     "p10": 35.3,
-     "p50": 40.3,
-     "p90": 45.4
+     "p10": 34.6,
+     "p50": 39.5,
+     "p90": 44.5
     },
     "ros": {
-     "mean": 37.6,
-     "p10": 27.9,
-     "p90": 46.9,
-     "games_left": 52
+     "mean": 36.9,
+     "p10": 27.3,
+     "p90": 46.0,
+     "games_left": 51
     },
     "final": {
-     "mean": 39.6,
-     "p10": 29.9,
-     "p90": 48.9
+     "mean": 38.9,
+     "p10": 29.3,
+     "p90": 48.0
     },
     "luck": {
      "expected_points": 2.7,
@@ -6302,13 +6302,7 @@
     "group": "F",
     "team": "NYR",
     "slot": "F",
-    "injury": {
-     "status": "INJURY_RESERVE",
-     "type": "Personal",
-     "expected_return": "2026-12-11",
-     "out_for_season": false,
-     "games_missed": 0
-    },
+    "injury": null,
     "gp": 30.0,
     "g": 9.0,
     "a": 17.0,
@@ -10226,13 +10220,7 @@
     "group": "F",
     "team": "UTA",
     "slot": "F",
-    "injury": {
-     "status": "INJURY_RESERVE",
-     "type": "Lower Body",
-     "expected_return": "2026-12-10",
-     "out_for_season": false,
-     "games_missed": 0
-    },
+    "injury": null,
     "gp": 19.0,
     "g": 9.0,
     "a": 11.0,
@@ -13439,100 +13427,6 @@
    "verdict": "conforme"
   },
   {
-   "espn_id": 2562637,
-   "name": "Mika Zibanejad",
-   "pos": "C",
-   "team": "NYR",
-   "owner": "POGo",
-   "mine": false,
-   "status": "INJURY_RESERVE",
-   "type": "Personal",
-   "expected_return": "2026-12-11",
-   "out_for_season": false,
-   "games_missed": 0,
-   "ros": {
-    "mean": 47.1,
-    "p10": 34.9,
-    "p90": 58.8
-   },
-   "gp": 30.0,
-   "points": 26.0,
-   "luck": {
-    "expected_points": 29.4,
-    "net_points": -3.4,
-    "goals": {
-     "obs": 9,
-     "expected": 8.4,
-     "shots": 56,
-     "sh_obs": 0.161,
-     "sh_expected": 0.15,
-     "percentile": 0.602
-    },
-    "assists": {
-     "shots": 227,
-     "sh_obs": 0.11,
-     "sh_expected": 0.136,
-     "percentile": 0.129,
-     "obs_goals": 25,
-     "expected_goals": 30.8
-    },
-    "sh": 0.161,
-    "sh_career": 0.132,
-    "g_minus_ixg": 1.4,
-    "oish": 0.11,
-    "oish_career": 0.108,
-    "toi": 20.4
-   },
-   "verdict": "malchanceux"
-  },
-  {
-   "espn_id": 3114770,
-   "name": "Nick Schmaltz",
-   "pos": "C",
-   "team": "UTA",
-   "owner": "IGm",
-   "mine": false,
-   "status": "INJURY_RESERVE",
-   "type": "Lower Body",
-   "expected_return": "2026-12-10",
-   "out_for_season": false,
-   "games_missed": 0,
-   "ros": {
-    "mean": 44.4,
-    "p10": 32.9,
-    "p90": 55.4
-   },
-   "gp": 19.0,
-   "points": 20.0,
-   "luck": {
-    "expected_points": 16.3,
-    "net_points": 3.7,
-    "goals": {
-     "obs": 9,
-     "expected": 7.0,
-     "shots": 48,
-     "sh_obs": 0.188,
-     "sh_expected": 0.146,
-     "percentile": 0.793
-    },
-    "assists": {
-     "shots": 135,
-     "sh_obs": 0.156,
-     "sh_expected": 0.131,
-     "percentile": 0.798,
-     "obs_goals": 21,
-     "expected_goals": 17.7
-    },
-    "sh": 0.188,
-    "sh_career": 0.14,
-    "g_minus_ixg": 2.4,
-    "oish": 0.156,
-    "oish_career": 0.111,
-    "toi": 17.1
-   },
-   "verdict": "chanceux"
-  },
-  {
    "espn_id": 3904177,
    "name": "Mackenzie Blackwood",
    "pos": "G",
@@ -13741,6 +13635,53 @@
     "toi": 14.4
    },
    "verdict": "conforme"
+  },
+  {
+   "espn_id": 5216860,
+   "name": "Ivan Demidov",
+   "pos": "RW",
+   "team": "MTL",
+   "owner": "AC",
+   "mine": false,
+   "status": "OUT",
+   "type": "Undisclosed",
+   "expected_return": "2026-12-12",
+   "out_for_season": false,
+   "games_missed": 1,
+   "ros": {
+    "mean": 36.9,
+    "p10": 27.3,
+    "p90": 46.0
+   },
+   "gp": 5.0,
+   "points": 2.0,
+   "luck": {
+    "expected_points": 2.7,
+    "net_points": -0.7,
+    "goals": {
+     "obs": 1,
+     "expected": 1.5,
+     "shots": 12,
+     "sh_obs": 0.083,
+     "sh_expected": 0.126,
+     "percentile": 0.37
+    },
+    "assists": {
+     "shots": 28,
+     "sh_obs": 0.107,
+     "sh_expected": 0.125,
+     "percentile": 0.418,
+     "obs_goals": 3,
+     "expected_goals": 3.5
+    },
+    "sh": 0.083,
+    "sh_career": 0.152,
+    "g_minus_ixg": -0.5,
+    "oish": 0.107,
+    "oish_career": 0.169,
+    "toi": 17.0
+   },
+   "verdict": "petit_echantillon"
   },
   {
    "espn_id": 4233566,
@@ -14182,7 +14123,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 51.67,
+     "pct_owned": 51.63,
      "ros": {
       "mean": 40.5,
       "p10": 30.0,
@@ -14228,7 +14169,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 61.37,
+     "pct_owned": 61.27,
      "ros": {
       "mean": 40.2,
       "p10": 29.8,
@@ -14274,7 +14215,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 56.27,
+     "pct_owned": 56.13,
      "ros": {
       "mean": 39.5,
       "p10": 29.2,
@@ -14320,7 +14261,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 34.29,
+     "pct_owned": 33.93,
      "ros": {
       "mean": 39.4,
       "p10": 29.2,
@@ -14366,7 +14307,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 85.54,
+     "pct_owned": 85.51,
      "ros": {
       "mean": 38.3,
       "p10": 28.4,
@@ -14412,7 +14353,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 13.16,
+     "pct_owned": 13.17,
      "ros": {
       "mean": 37.7,
       "p10": 24.2,
@@ -14458,7 +14399,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 48.01,
+     "pct_owned": 47.79,
      "ros": {
       "mean": 37.4,
       "p10": 24.0,
@@ -14504,7 +14445,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 61.59,
+     "pct_owned": 61.3,
      "ros": {
       "mean": 36.6,
       "p10": 27.1,
@@ -14550,7 +14491,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 45.96,
+     "pct_owned": 46.33,
      "ros": {
       "mean": 36.4,
       "p10": 23.4,
@@ -14596,7 +14537,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 50.56,
+     "pct_owned": 50.6,
      "ros": {
       "mean": 36.3,
       "p10": 23.3,
@@ -14644,7 +14585,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 9.12,
+     "pct_owned": 9.39,
      "ros": {
       "mean": 26.9,
       "p10": 17.1,
@@ -14690,7 +14631,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 16.93,
+     "pct_owned": 16.79,
      "ros": {
       "mean": 24.6,
       "p10": 14.3,
@@ -14736,7 +14677,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 27.73,
+     "pct_owned": 27.5,
      "ros": {
       "mean": 24.5,
       "p10": 14.2,
@@ -14782,7 +14723,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 27.58,
+     "pct_owned": 27.53,
      "ros": {
       "mean": 24.4,
       "p10": 14.2,
@@ -14828,7 +14769,7 @@
      "status": "INJURY_RESERVE",
      "expected_return": "2026-12-27",
      "games_missed": 4,
-     "pct_owned": 49.78,
+     "pct_owned": 49.65,
      "ros": {
       "mean": 23.9,
       "p10": 13.8,
@@ -14876,7 +14817,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 95.03,
+     "pct_owned": 95.05,
      "ros": {
       "mean": 46.6,
       "p10": 34.7,
@@ -14897,7 +14838,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 94.55,
+     "pct_owned": 94.6,
      "ros": {
       "mean": 45.2,
       "p10": 33.5,
@@ -14918,7 +14859,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 79.16,
+     "pct_owned": 79.2,
      "ros": {
       "mean": 43.9,
       "p10": 31.9,
@@ -14939,7 +14880,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 87.85,
+     "pct_owned": 87.95,
      "ros": {
       "mean": 43.0,
       "p10": 30.9,
@@ -14960,7 +14901,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 71.05,
+     "pct_owned": 71.26,
      "ros": {
       "mean": 41.0,
       "p10": 29.1,
@@ -15153,14 +15094,14 @@
    "name": "Cuzo",
    "mine": false,
    "points": 298.0,
-   "ros": 626.9,
-   "final": 924.9,
-   "sd": 36.47,
+   "ros": 626.2,
+   "final": 924.2,
+   "sd": 36.45,
    "luck_points": 1.1,
-   "p10": 878.2,
-   "p90": 971.6,
-   "ros_p10": 580.2,
-   "ros_p90": 673.6,
+   "p10": 877.5,
+   "p90": 970.9,
+   "ros_p10": 579.5,
+   "ros_p90": 672.9,
    "p_first": 0.0,
    "delta_p_first_per_point": -0.0
   },
@@ -15517,7 +15458,6 @@
   "4024959": 15,
   "4024968": 8,
   "4024980": 46,
-  "4024985": 10,
   "4024988": 72,
   "4024989": 21,
   "4024997": 10,
