@@ -1,5 +1,5 @@
 {
- "day": "2026-12-11",
+ "day": "2026-12-12",
  "team": {
   "id": 5,
   "name": "hubcad25"
@@ -76,55 +76,55 @@
    "team": "LA",
    "slot": "F",
    "injury": null,
-   "gp": 24.0,
-   "g": 12.0,
-   "a": 18.0,
-   "points": 30.0,
-   "pace": 105.0,
+   "gp": 25.0,
+   "g": 13.0,
+   "a": 19.0,
+   "points": 32.0,
+   "pace": 107.5,
    "prior": {
     "p10": 85.4,
     "p50": 90.3,
     "p90": 95.0
    },
    "ros_prior": {
-    "p10": 59.8,
-    "p50": 63.2,
-    "p90": 66.5
+    "p10": 58.7,
+    "p50": 62.1,
+    "p90": 65.3
    },
    "ros": {
-    "mean": 68.7,
-    "p10": 50.9,
-    "p90": 85.7,
-    "games_left": 56
+    "mean": 68.0,
+    "p10": 50.4,
+    "p90": 84.8,
+    "games_left": 55
    },
    "final": {
-    "mean": 98.7,
-    "p10": 80.9,
-    "p90": 115.7
+    "mean": 100.0,
+    "p10": 82.4,
+    "p90": 116.8
    },
    "luck": {
-    "expected_points": 33.8,
-    "net_points": -3.8,
+    "expected_points": 35.2,
+    "net_points": -3.2,
     "goals": {
-     "obs": 12,
-     "expected": 10.0,
-     "shots": 71,
+     "obs": 13,
+     "expected": 10.7,
+     "shots": 77,
      "sh_obs": 0.169,
-     "sh_expected": 0.141,
-     "percentile": 0.756
+     "sh_expected": 0.139,
+     "percentile": 0.776
     },
     "assists": {
-     "shots": 245,
-     "sh_obs": 0.098,
-     "sh_expected": 0.13,
-     "percentile": 0.066,
-     "obs_goals": 24,
-     "expected_goals": 31.8
+     "shots": 251,
+     "sh_obs": 0.1,
+     "sh_expected": 0.128,
+     "percentile": 0.085,
+     "obs_goals": 25,
+     "expected_goals": 32.2
     },
     "sh": 0.169,
     "sh_career": 0.145,
-    "g_minus_ixg": 4.3,
-    "oish": 0.098,
+    "g_minus_ixg": 4.8,
+    "oish": 0.1,
     "oish_career": 0.114,
     "toi": 20.7
    },
@@ -268,57 +268,57 @@
    "team": "NYR",
    "slot": "F",
    "injury": null,
-   "gp": 31.0,
+   "gp": 32.0,
    "g": 11.0,
-   "a": 16.0,
-   "points": 27.0,
-   "pace": 73.2,
+   "a": 18.0,
+   "points": 29.0,
+   "pace": 76.1,
    "prior": {
     "p10": 55.7,
     "p50": 60.5,
     "p90": 65.4
    },
    "ros_prior": {
-    "p10": 35.1,
-    "p50": 38.2,
-    "p90": 41.3
+    "p10": 34.5,
+    "p50": 37.5,
+    "p90": 40.5
    },
    "ros": {
-    "mean": 42.1,
-    "p10": 31.2,
-    "p90": 52.5,
-    "games_left": 53
+    "mean": 42.2,
+    "p10": 31.3,
+    "p90": 52.7,
+    "games_left": 52
    },
    "final": {
-    "mean": 69.1,
-    "p10": 58.2,
-    "p90": 79.5
+    "mean": 71.2,
+    "p10": 60.3,
+    "p90": 81.7
    },
    "luck": {
-    "expected_points": 25.9,
-    "net_points": 1.1,
+    "expected_points": 27.5,
+    "net_points": 1.5,
     "goals": {
      "obs": 11,
-     "expected": 11.1,
-     "shots": 68,
-     "sh_obs": 0.162,
-     "sh_expected": 0.164,
-     "percentile": 0.495
+     "expected": 11.3,
+     "shots": 71,
+     "sh_obs": 0.155,
+     "sh_expected": 0.159,
+     "percentile": 0.474
     },
     "assists": {
-     "shots": 218,
-     "sh_obs": 0.138,
-     "sh_expected": 0.127,
-     "percentile": 0.69,
-     "obs_goals": 30,
-     "expected_goals": 27.6
+     "shots": 223,
+     "sh_obs": 0.143,
+     "sh_expected": 0.129,
+     "percentile": 0.746,
+     "obs_goals": 32,
+     "expected_goals": 28.7
     },
-    "sh": 0.162,
+    "sh": 0.155,
     "sh_career": 0.137,
-    "g_minus_ixg": 0.6,
-    "oish": 0.138,
+    "g_minus_ixg": 0.4,
+    "oish": 0.143,
     "oish_career": 0.097,
-    "toi": 18.4
+    "toi": 18.5
    },
    "verdict": "conforme"
   },
@@ -330,55 +330,55 @@
    "team": "CAR",
    "slot": "F",
    "injury": null,
-   "gp": 19.0,
-   "g": 3.0,
-   "a": 14.0,
-   "points": 17.0,
-   "pace": 75.2,
+   "gp": 20.0,
+   "g": 4.0,
+   "a": 15.0,
+   "points": 19.0,
+   "pace": 79.8,
    "prior": {
     "p10": 45.6,
     "p50": 67.8,
     "p90": 89.2
    },
    "ros_prior": {
-    "p10": 33.7,
-    "p50": 50.1,
-    "p90": 66.0
+    "p10": 33.1,
+    "p50": 49.2,
+    "p90": 64.7
    },
    "ros": {
-    "mean": 50.6,
-    "p10": 37.5,
-    "p90": 63.1,
-    "games_left": 54
+    "mean": 50.0,
+    "p10": 37.1,
+    "p90": 62.4,
+    "games_left": 53
    },
    "final": {
-    "mean": 67.6,
-    "p10": 54.5,
-    "p90": 80.1
+    "mean": 69.0,
+    "p10": 56.1,
+    "p90": 81.4
    },
    "luck": {
-    "expected_points": 19.4,
-    "net_points": -2.4,
+    "expected_points": 19.9,
+    "net_points": -0.9,
     "goals": {
-     "obs": 3,
-     "expected": 5.9,
-     "shots": 47,
-     "sh_obs": 0.064,
+     "obs": 4,
+     "expected": 6.2,
+     "shots": 50,
+     "sh_obs": 0.08,
      "sh_expected": 0.125,
-     "percentile": 0.102
+     "percentile": 0.177
     },
     "assists": {
-     "shots": 153,
-     "sh_obs": 0.124,
-     "sh_expected": 0.12,
-     "percentile": 0.578,
-     "obs_goals": 19,
-     "expected_goals": 18.3
+     "shots": 162,
+     "sh_obs": 0.13,
+     "sh_expected": 0.118,
+     "percentile": 0.679,
+     "obs_goals": 21,
+     "expected_goals": 19.2
     },
-    "sh": 0.064,
+    "sh": 0.08,
     "sh_career": 0.142,
-    "g_minus_ixg": -3.1,
-    "oish": 0.124,
+    "g_minus_ixg": -2.4,
+    "oish": 0.13,
     "oish_career": 0.107,
     "toi": 17.3
    },
@@ -702,59 +702,121 @@
    "team": "NYR",
    "slot": "D",
    "injury": null,
-   "gp": 30.0,
-   "g": 2.0,
-   "a": 29.0,
-   "points": 31.0,
-   "pace": 86.8,
+   "gp": 31.0,
+   "g": 3.0,
+   "a": 30.0,
+   "points": 33.0,
+   "pace": 89.4,
    "prior": {
     "p10": 69.6,
     "p50": 75.5,
     "p90": 81.2
    },
    "ros_prior": {
-    "p10": 44.4,
-    "p50": 48.2,
-    "p90": 51.8
+    "p10": 43.6,
+    "p50": 47.3,
+    "p90": 50.8
    },
    "ros": {
-    "mean": 55.5,
-    "p10": 40.0,
-    "p90": 72.6,
-    "games_left": 53
+    "mean": 54.2,
+    "p10": 39.0,
+    "p90": 70.8,
+    "games_left": 52
    },
    "final": {
-    "mean": 86.5,
-    "p10": 71.0,
-    "p90": 103.6
+    "mean": 87.2,
+    "p10": 72.0,
+    "p90": 103.8
    },
    "luck": {
-    "expected_points": 35.6,
-    "net_points": -4.6,
+    "expected_points": 35.8,
+    "net_points": -2.8,
     "goals": {
-     "obs": 2,
+     "obs": 3,
      "expected": 5.4,
-     "shots": 45,
-     "sh_obs": 0.044,
-     "sh_expected": 0.12,
-     "percentile": 0.053
+     "shots": 46,
+     "sh_obs": 0.065,
+     "sh_expected": 0.118,
+     "percentile": 0.136
     },
     "assists": {
-     "shots": 330,
-     "sh_obs": 0.139,
-     "sh_expected": 0.145,
-     "percentile": 0.389,
-     "obs_goals": 46,
-     "expected_goals": 47.9
+     "shots": 339,
+     "sh_obs": 0.145,
+     "sh_expected": 0.146,
+     "percentile": 0.472,
+     "obs_goals": 49,
+     "expected_goals": 49.6
     },
-    "sh": 0.044,
+    "sh": 0.065,
     "sh_career": 0.079,
-    "g_minus_ixg": -3.2,
-    "oish": 0.139,
+    "g_minus_ixg": -2.2,
+    "oish": 0.145,
     "oish_career": 0.125,
     "toi": 22.7
    },
-   "verdict": "malchanceux"
+   "verdict": "conforme"
+  },
+  {
+   "espn_id": 3025662,
+   "name": "Shayne Gostisbehere",
+   "pos": "D",
+   "group": "D",
+   "team": "CAR",
+   "slot": "D",
+   "injury": null,
+   "gp": 31.0,
+   "g": 4.0,
+   "a": 22.0,
+   "points": 26.0,
+   "pace": 70.5,
+   "prior": {
+    "p10": 52.0,
+    "p50": 61.2,
+    "p90": 70.3
+   },
+   "ros_prior": {
+    "p10": 32.8,
+    "p50": 38.6,
+    "p90": 44.4
+   },
+   "ros": {
+    "mean": 40.2,
+    "p10": 29.0,
+    "p90": 52.6,
+    "games_left": 53
+   },
+   "final": {
+    "mean": 66.2,
+    "p10": 55.0,
+    "p90": 78.6
+   },
+   "luck": {
+    "expected_points": 23.4,
+    "net_points": 2.6,
+    "goals": {
+     "obs": 4,
+     "expected": 4.6,
+     "shots": 55,
+     "sh_obs": 0.073,
+     "sh_expected": 0.083,
+     "percentile": 0.416
+    },
+    "assists": {
+     "shots": 320,
+     "sh_obs": 0.163,
+     "sh_expected": 0.139,
+     "percentile": 0.888,
+     "obs_goals": 52,
+     "expected_goals": 44.4
+    },
+    "sh": 0.073,
+    "sh_career": 0.073,
+    "g_minus_ixg": -0.4,
+    "oish": 0.163,
+    "oish_career": 0.11,
+    "toi": 17.8
+   },
+   "verdict": "conforme"
   },
   {
    "espn_id": 4024868,
@@ -823,68 +885,6 @@
     "toi": 24.2
    },
    "verdict": "chanceux"
-  },
-  {
-   "espn_id": 3025662,
-   "name": "Shayne Gostisbehere",
-   "pos": "D",
-   "group": "D",
-   "team": "CAR",
-   "slot": "D",
-   "injury": null,
-   "gp": 30.0,
-   "g": 4.0,
-   "a": 20.0,
-   "points": 24.0,
-   "pace": 67.2,
-   "prior": {
-    "p10": 52.0,
-    "p50": 61.2,
-    "p90": 70.3
-   },
-   "ros_prior": {
-    "p10": 33.4,
-    "p50": 39.4,
-    "p90": 45.2
-   },
-   "ros": {
-    "mean": 40.0,
-    "p10": 28.8,
-    "p90": 52.3,
-    "games_left": 54
-   },
-   "final": {
-    "mean": 64.0,
-    "p10": 52.8,
-    "p90": 76.3
-   },
-   "luck": {
-    "expected_points": 21.8,
-    "net_points": 2.2,
-    "goals": {
-     "obs": 4,
-     "expected": 4.6,
-     "shots": 55,
-     "sh_obs": 0.073,
-     "sh_expected": 0.083,
-     "percentile": 0.416
-    },
-    "assists": {
-     "shots": 310,
-     "sh_obs": 0.161,
-     "sh_expected": 0.139,
-     "percentile": 0.869,
-     "obs_goals": 50,
-     "expected_goals": 43.1
-    },
-    "sh": 0.073,
-    "sh_career": 0.073,
-    "g_minus_ixg": -0.4,
-    "oish": 0.161,
-    "oish_career": 0.11,
-    "toi": 17.9
-   },
-   "verdict": "conforme"
   },
   {
    "espn_id": 3904189,
@@ -1067,57 +1067,57 @@
     "team": "SJ",
     "slot": "F",
     "injury": null,
-    "gp": 33.0,
+    "gp": 34.0,
     "g": 15.0,
-    "a": 30.0,
-    "points": 45.0,
-    "pace": 114.5,
+    "a": 33.0,
+    "points": 48.0,
+    "pace": 118.6,
     "prior": {
      "p10": 97.7,
      "p50": 105.3,
      "p90": 113.2
     },
     "ros_prior": {
-     "p10": 58.4,
-     "p50": 62.9,
-     "p90": 67.6
+     "p10": 57.2,
+     "p50": 61.6,
+     "p90": 66.2
     },
     "ros": {
-     "mean": 65.9,
-     "p10": 48.8,
-     "p90": 82.2,
-     "games_left": 49
+     "mean": 65.5,
+     "p10": 48.5,
+     "p90": 81.8,
+     "games_left": 48
     },
     "final": {
-     "mean": 110.9,
-     "p10": 93.8,
-     "p90": 127.2
+     "mean": 113.5,
+     "p10": 96.5,
+     "p90": 129.8
     },
     "luck": {
-     "expected_points": 46.7,
-     "net_points": -1.7,
+     "expected_points": 48.8,
+     "net_points": -0.8,
      "goals": {
       "obs": 15,
-      "expected": 17.0,
-      "shots": 126,
-      "sh_obs": 0.119,
-      "sh_expected": 0.135,
-      "percentile": 0.312
+      "expected": 17.1,
+      "shots": 128,
+      "sh_obs": 0.117,
+      "sh_expected": 0.134,
+      "percentile": 0.301
      },
      "assists": {
-      "shots": 307,
-      "sh_obs": 0.13,
-      "sh_expected": 0.129,
-      "percentile": 0.537,
-      "obs_goals": 40,
-      "expected_goals": 39.6
+      "shots": 324,
+      "sh_obs": 0.133,
+      "sh_expected": 0.128,
+      "percentile": 0.617,
+      "obs_goals": 43,
+      "expected_goals": 41.3
      },
-     "sh": 0.119,
+     "sh": 0.117,
      "sh_career": 0.134,
-     "g_minus_ixg": -1.0,
-     "oish": 0.13,
+     "g_minus_ixg": -1.1,
+     "oish": 0.133,
      "oish_career": 0.122,
-     "toi": 22.4
+     "toi": 22.3
     },
     "verdict": "conforme"
    },
@@ -1253,57 +1253,57 @@
     "team": "DET",
     "slot": "F",
     "injury": null,
-    "gp": 30.0,
-    "g": 11.0,
-    "a": 16.0,
-    "points": 27.0,
-    "pace": 75.6,
+    "gp": 31.0,
+    "g": 12.0,
+    "a": 18.0,
+    "points": 30.0,
+    "pace": 81.3,
     "prior": {
      "p10": 75.3,
      "p50": 82.9,
      "p90": 90.3
     },
     "ros_prior": {
-     "p10": 48.4,
-     "p50": 53.3,
-     "p90": 58.0
+     "p10": 47.5,
+     "p50": 52.3,
+     "p90": 57.0
     },
     "ros": {
-     "mean": 54.0,
-     "p10": 40.0,
-     "p90": 67.3,
-     "games_left": 54
+     "mean": 54.5,
+     "p10": 40.4,
+     "p90": 68.1,
+     "games_left": 53
     },
     "final": {
-     "mean": 81.0,
-     "p10": 67.0,
-     "p90": 94.3
+     "mean": 84.5,
+     "p10": 70.4,
+     "p90": 98.1
     },
     "luck": {
-     "expected_points": 33.6,
-     "net_points": -6.6,
+     "expected_points": 35.9,
+     "net_points": -5.9,
      "goals": {
-      "obs": 11,
-      "expected": 10.4,
-      "shots": 75,
-      "sh_obs": 0.147,
-      "sh_expected": 0.138,
-      "percentile": 0.596
+      "obs": 12,
+      "expected": 11.0,
+      "shots": 77,
+      "sh_obs": 0.156,
+      "sh_expected": 0.143,
+      "percentile": 0.634
      },
      "assists": {
-      "shots": 265,
-      "sh_obs": 0.079,
-      "sh_expected": 0.115,
-      "percentile": 0.03,
-      "obs_goals": 21,
-      "expected_goals": 30.5
+      "shots": 275,
+      "sh_obs": 0.084,
+      "sh_expected": 0.116,
+      "percentile": 0.045,
+      "obs_goals": 23,
+      "expected_goals": 31.8
      },
-     "sh": 0.147,
+     "sh": 0.156,
      "sh_career": 0.145,
-     "g_minus_ixg": 1.6,
-     "oish": 0.079,
+     "g_minus_ixg": 2.0,
+     "oish": 0.084,
      "oish_career": 0.112,
-     "toi": 19.6
+     "toi": 19.7
     },
     "verdict": "malchanceux"
    },
@@ -1315,59 +1315,59 @@
     "team": "LA",
     "slot": "F",
     "injury": null,
-    "gp": 27.0,
+    "gp": 28.0,
     "g": 8.0,
-    "a": 12.0,
-    "points": 20.0,
-    "pace": 62.2,
+    "a": 14.0,
+    "points": 22.0,
+    "pace": 66.0,
     "prior": {
      "p10": 70.4,
      "p50": 74.0,
      "p90": 77.9
     },
     "ros_prior": {
-     "p10": 47.5,
-     "p50": 50.0,
-     "p90": 52.5
+     "p10": 46.7,
+     "p50": 49.1,
+     "p90": 51.6
     },
     "ros": {
      "mean": 47.4,
      "p10": 35.1,
      "p90": 59.2,
-     "games_left": 56
+     "games_left": 55
     },
     "final": {
-     "mean": 67.4,
-     "p10": 55.1,
-     "p90": 79.2
+     "mean": 69.4,
+     "p10": 57.1,
+     "p90": 81.2
     },
     "luck": {
-     "expected_points": 23.4,
-     "net_points": -3.4,
+     "expected_points": 24.8,
+     "net_points": -2.8,
      "goals": {
       "obs": 8,
-      "expected": 13.5,
-      "shots": 79,
-      "sh_obs": 0.101,
-      "sh_expected": 0.171,
-      "percentile": 0.045
+      "expected": 13.6,
+      "shots": 81,
+      "sh_obs": 0.099,
+      "sh_expected": 0.168,
+      "percentile": 0.044
      },
      "assists": {
-      "shots": 248,
-      "sh_obs": 0.137,
-      "sh_expected": 0.113,
-      "percentile": 0.88,
-      "obs_goals": 34,
-      "expected_goals": 28.1
+      "shots": 259,
+      "sh_obs": 0.139,
+      "sh_expected": 0.111,
+      "percentile": 0.917,
+      "obs_goals": 36,
+      "expected_goals": 28.8
      },
-     "sh": 0.101,
+     "sh": 0.099,
      "sh_career": 0.132,
-     "g_minus_ixg": -4.1,
-     "oish": 0.137,
+     "g_minus_ixg": -4.2,
+     "oish": 0.139,
      "oish_career": 0.095,
      "toi": 19.5
     },
-    "verdict": "malchanceux"
+    "verdict": "conforme"
    },
    {
     "espn_id": 5080171,
@@ -1439,57 +1439,57 @@
     "team": "PHI",
     "slot": "F",
     "injury": null,
-    "gp": 23.0,
+    "gp": 24.0,
     "g": 7.0,
     "a": 10.0,
     "points": 17.0,
-    "pace": 62.1,
+    "pace": 59.5,
     "prior": {
      "p10": 60.3,
      "p50": 64.2,
      "p90": 68.0
     },
     "ros_prior": {
-     "p10": 41.6,
-     "p50": 44.2,
-     "p90": 46.9
+     "p10": 40.8,
+     "p50": 43.4,
+     "p90": 46.0
     },
     "ros": {
-     "mean": 42.1,
-     "p10": 31.2,
-     "p90": 52.6,
-     "games_left": 51
+     "mean": 40.7,
+     "p10": 30.1,
+     "p90": 50.8,
+     "games_left": 50
     },
     "final": {
-     "mean": 59.1,
-     "p10": 48.2,
-     "p90": 69.6
+     "mean": 57.7,
+     "p10": 47.1,
+     "p90": 67.8
     },
     "luck": {
-     "expected_points": 19.0,
-     "net_points": -2.0,
+     "expected_points": 19.4,
+     "net_points": -2.4,
      "goals": {
       "obs": 7,
-      "expected": 7.5,
-      "shots": 51,
-      "sh_obs": 0.137,
-      "sh_expected": 0.147,
-      "percentile": 0.439
+      "expected": 7.6,
+      "shots": 54,
+      "sh_obs": 0.13,
+      "sh_expected": 0.141,
+      "percentile": 0.421
      },
      "assists": {
-      "shots": 160,
-      "sh_obs": 0.106,
-      "sh_expected": 0.122,
-      "percentile": 0.283,
+      "shots": 165,
+      "sh_obs": 0.103,
+      "sh_expected": 0.121,
+      "percentile": 0.247,
       "obs_goals": 17,
-      "expected_goals": 19.5
+      "expected_goals": 20.0
      },
-     "sh": 0.137,
+     "sh": 0.13,
      "sh_career": 0.129,
-     "g_minus_ixg": 0.1,
-     "oish": 0.106,
+     "g_minus_ixg": -0.0,
+     "oish": 0.103,
      "oish_career": 0.092,
-     "toi": 17.5
+     "toi": 17.4
     },
     "verdict": "conforme"
    },
@@ -2361,11 +2361,11 @@
     "team": "CAR",
     "slot": "F",
     "injury": {
-     "status": "OUT",
+     "status": "DAY_TO_DAY",
      "type": "Lower Body",
      "expected_return": "2026-12-13",
      "out_for_season": false,
-     "games_missed": 1
+     "games_missed": 0
     },
     "gp": 23.0,
     "g": 6.0,
@@ -2677,54 +2677,54 @@
     "team": "NYI",
     "slot": "D",
     "injury": null,
-    "gp": 31.0,
+    "gp": 32.0,
     "g": 9.0,
     "a": 17.0,
     "points": 26.0,
-    "pace": 70.5,
+    "pace": 68.2,
     "prior": {
      "p10": 53.0,
      "p50": 62.0,
      "p90": 71.2
     },
     "ros_prior": {
-     "p10": 33.4,
-     "p50": 39.1,
-     "p90": 44.9
+     "p10": 32.8,
+     "p50": 38.4,
+     "p90": 44.1
     },
     "ros": {
-     "mean": 45.9,
-     "p10": 33.1,
-     "p90": 60.0,
-     "games_left": 53
+     "mean": 44.2,
+     "p10": 31.9,
+     "p90": 57.8,
+     "games_left": 52
     },
     "final": {
-     "mean": 71.9,
-     "p10": 59.1,
-     "p90": 86.0
+     "mean": 70.2,
+     "p10": 57.9,
+     "p90": 83.8
     },
     "luck": {
-     "expected_points": 30.9,
-     "net_points": -4.9,
+     "expected_points": 31.0,
+     "net_points": -5.0,
      "goals": {
       "obs": 9,
-      "expected": 8.4,
-      "shots": 105,
-      "sh_obs": 0.086,
-      "sh_expected": 0.08,
-      "percentile": 0.6
+      "expected": 8.7,
+      "shots": 110,
+      "sh_obs": 0.082,
+      "sh_expected": 0.079,
+      "percentile": 0.561
      },
      "assists": {
-      "shots": 321,
+      "shots": 330,
       "sh_obs": 0.097,
-      "sh_expected": 0.128,
-      "percentile": 0.044,
-      "obs_goals": 31,
-      "expected_goals": 41.0
+      "sh_expected": 0.127,
+      "percentile": 0.047,
+      "obs_goals": 32,
+      "expected_goals": 41.9
      },
-     "sh": 0.086,
+     "sh": 0.082,
      "sh_career": 0.104,
-     "g_minus_ixg": 0.7,
+     "g_minus_ixg": 0.5,
      "oish": 0.097,
      "oish_career": 0.112,
      "toi": 27.0
@@ -3276,68 +3276,6 @@
     "verdict": "conforme"
    },
    {
-    "espn_id": 5149170,
-    "name": "Matvei Michkov",
-    "pos": "RW",
-    "group": "F",
-    "team": "PHI",
-    "slot": "F",
-    "injury": null,
-    "gp": 31.0,
-    "g": 14.0,
-    "a": 10.0,
-    "points": 24.0,
-    "pace": 65.0,
-    "prior": {
-     "p10": 54.0,
-     "p50": 57.9,
-     "p90": 61.8
-    },
-    "ros_prior": {
-     "p10": 33.6,
-     "p50": 36.0,
-     "p90": 38.4
-    },
-    "ros": {
-     "mean": 38.3,
-     "p10": 28.4,
-     "p90": 47.9,
-     "games_left": 51
-    },
-    "final": {
-     "mean": 62.3,
-     "p10": 52.4,
-     "p90": 71.9
-    },
-    "luck": {
-     "expected_points": 24.9,
-     "net_points": -0.9,
-     "goals": {
-      "obs": 14,
-      "expected": 8.3,
-      "shots": 48,
-      "sh_obs": 0.292,
-      "sh_expected": 0.173,
-      "percentile": 0.979
-     },
-     "assists": {
-      "shots": 201,
-      "sh_obs": 0.075,
-      "sh_expected": 0.124,
-      "percentile": 0.013,
-      "obs_goals": 15,
-      "expected_goals": 24.9
-     },
-     "sh": 0.292,
-     "sh_career": 0.127,
-     "g_minus_ixg": 6.3,
-     "oish": 0.075,
-     "oish_career": 0.109,
-     "toi": 16.3
-    },
-    "verdict": "conforme"
-   },
-   {
     "espn_id": 4874723,
     "name": "Dylan Guenther",
     "pos": "RW",
@@ -3396,6 +3334,68 @@
      "oish": 0.163,
      "oish_career": 0.117,
      "toi": 17.5
+    },
+    "verdict": "conforme"
+   },
+   {
+    "espn_id": 5149170,
+    "name": "Matvei Michkov",
+    "pos": "RW",
+    "group": "F",
+    "team": "PHI",
+    "slot": "F",
+    "injury": null,
+    "gp": 32.0,
+    "g": 14.0,
+    "a": 10.0,
+    "points": 24.0,
+    "pace": 63.0,
+    "prior": {
+     "p10": 54.0,
+     "p50": 57.9,
+     "p90": 61.8
+    },
+    "ros_prior": {
+     "p10": 32.9,
+     "p50": 35.3,
+     "p90": 37.7
+    },
+    "ros": {
+     "mean": 37.1,
+     "p10": 27.5,
+     "p90": 46.3,
+     "games_left": 50
+    },
+    "final": {
+     "mean": 61.1,
+     "p10": 51.5,
+     "p90": 70.3
+    },
+    "luck": {
+     "expected_points": 25.3,
+     "net_points": -1.3,
+     "goals": {
+      "obs": 14,
+      "expected": 8.5,
+      "shots": 51,
+      "sh_obs": 0.275,
+      "sh_expected": 0.167,
+      "percentile": 0.973
+     },
+     "assists": {
+      "shots": 206,
+      "sh_obs": 0.073,
+      "sh_expected": 0.122,
+      "percentile": 0.011,
+      "obs_goals": 15,
+      "expected_goals": 25.2
+     },
+     "sh": 0.275,
+     "sh_career": 0.127,
+     "g_minus_ixg": 6.0,
+     "oish": 0.073,
+     "oish_career": 0.109,
+     "toi": 16.3
     },
     "verdict": "conforme"
    },
@@ -3468,32 +3468,38 @@
     "group": "F",
     "team": "LA",
     "slot": "F",
-    "injury": null,
+    "injury": {
+     "status": "DAY_TO_DAY",
+     "type": "Undisclosed",
+     "expected_return": "2026-12-12",
+     "out_for_season": false,
+     "games_missed": 0
+    },
     "gp": 26.0,
     "g": 9.0,
     "a": 5.0,
     "points": 14.0,
     "pace": 45.2,
     "prior": {
-     "p10": 53.5,
-     "p50": 59.5,
-     "p90": 65.6
+     "p10": 52.8,
+     "p50": 58.7,
+     "p90": 64.8
     },
     "ros_prior": {
-     "p10": 36.5,
-     "p50": 40.6,
-     "p90": 44.8
+     "p10": 35.9,
+     "p50": 39.9,
+     "p90": 44.0
     },
     "ros": {
-     "mean": 36.1,
-     "p10": 23.2,
-     "p90": 48.5,
-     "games_left": 56
+     "mean": 35.4,
+     "p10": 22.8,
+     "p90": 47.7,
+     "games_left": 55
     },
     "final": {
-     "mean": 50.1,
-     "p10": 37.2,
-     "p90": 62.5
+     "mean": 49.4,
+     "p10": 36.8,
+     "p90": 61.7
     },
     "luck": {
      "expected_points": 15.5,
@@ -3531,57 +3537,57 @@
     "team": "PHI",
     "slot": "F",
     "injury": null,
-    "gp": 33.0,
+    "gp": 34.0,
     "g": 5.0,
     "a": 11.0,
     "points": 16.0,
-    "pace": 40.7,
+    "pace": 39.5,
     "prior": {
      "p10": 57.0,
      "p50": 63.5,
      "p90": 70.0
     },
     "ros_prior": {
-     "p10": 34.6,
-     "p50": 38.6,
-     "p90": 42.5
+     "p10": 33.9,
+     "p50": 37.8,
+     "p90": 41.7
     },
     "ros": {
-     "mean": 33.9,
-     "p10": 21.8,
-     "p90": 45.6,
-     "games_left": 51
+     "mean": 32.7,
+     "p10": 21.0,
+     "p90": 44.0,
+     "games_left": 50
     },
     "final": {
-     "mean": 49.9,
-     "p10": 37.8,
-     "p90": 61.6
+     "mean": 48.7,
+     "p10": 37.0,
+     "p90": 60.0
     },
     "luck": {
-     "expected_points": 23.3,
-     "net_points": -7.3,
+     "expected_points": 23.4,
+     "net_points": -7.4,
      "goals": {
       "obs": 5,
-      "expected": 8.8,
-      "shots": 60,
-      "sh_obs": 0.083,
-      "sh_expected": 0.147,
-      "percentile": 0.077
+      "expected": 9.2,
+      "shots": 62,
+      "sh_obs": 0.081,
+      "sh_expected": 0.149,
+      "percentile": 0.061
      },
      "assists": {
-      "shots": 211,
+      "shots": 220,
       "sh_obs": 0.095,
-      "sh_expected": 0.124,
-      "percentile": 0.095,
-      "obs_goals": 20,
-      "expected_goals": 26.2
+      "sh_expected": 0.123,
+      "percentile": 0.104,
+      "obs_goals": 21,
+      "expected_goals": 27.1
      },
-     "sh": 0.083,
+     "sh": 0.081,
      "sh_career": 0.123,
-     "g_minus_ixg": -3.2,
+     "g_minus_ixg": -3.5,
      "oish": 0.095,
      "oish_career": 0.102,
-     "toi": 17.9
+     "toi": 17.8
     },
     "verdict": "malchanceux"
    },
@@ -4081,55 +4087,55 @@
     "team": "CAR",
     "slot": "F",
     "injury": null,
-    "gp": 30.0,
-    "g": 16.0,
-    "a": 25.0,
-    "points": 41.0,
-    "pace": 114.8,
+    "gp": 31.0,
+    "g": 17.0,
+    "a": 26.0,
+    "points": 43.0,
+    "pace": 116.5,
     "prior": {
      "p10": 78.5,
      "p50": 85.8,
      "p90": 93.1
     },
     "ros_prior": {
-     "p10": 50.5,
-     "p50": 55.2,
-     "p90": 59.8
+     "p10": 49.5,
+     "p50": 54.1,
+     "p90": 58.7
     },
     "ros": {
-     "mean": 65.9,
-     "p10": 48.8,
-     "p90": 82.2,
-     "games_left": 54
+     "mean": 64.7,
+     "p10": 47.9,
+     "p90": 80.7,
+     "games_left": 53
     },
     "final": {
-     "mean": 106.9,
-     "p10": 89.8,
-     "p90": 123.2
+     "mean": 107.7,
+     "p10": 90.9,
+     "p90": 123.7
     },
     "luck": {
-     "expected_points": 42.1,
-     "net_points": -1.1,
+     "expected_points": 42.6,
+     "net_points": 0.4,
      "goals": {
-      "obs": 16,
-      "expected": 14.9,
-      "shots": 83,
-      "sh_obs": 0.193,
-      "sh_expected": 0.18,
-      "percentile": 0.631
+      "obs": 17,
+      "expected": 15.4,
+      "shots": 85,
+      "sh_obs": 0.2,
+      "sh_expected": 0.181,
+      "percentile": 0.684
      },
      "assists": {
-      "shots": 294,
-      "sh_obs": 0.119,
-      "sh_expected": 0.129,
-      "percentile": 0.304,
-      "obs_goals": 35,
-      "expected_goals": 38.1
+      "shots": 303,
+      "sh_obs": 0.122,
+      "sh_expected": 0.128,
+      "percentile": 0.389,
+      "obs_goals": 37,
+      "expected_goals": 38.8
      },
-     "sh": 0.193,
+     "sh": 0.2,
      "sh_career": 0.15,
-     "g_minus_ixg": 2.0,
-     "oish": 0.119,
+     "g_minus_ixg": 2.6,
+     "oish": 0.122,
      "oish_career": 0.104,
      "toi": 19.8
     },
@@ -4577,57 +4583,57 @@
     "team": "SJ",
     "slot": "F",
     "injury": null,
-    "gp": 35.0,
-    "g": 12.0,
-    "a": 13.0,
-    "points": 25.0,
-    "pace": 60.0,
+    "gp": 36.0,
+    "g": 13.0,
+    "a": 14.0,
+    "points": 27.0,
+    "pace": 63.0,
     "prior": {
      "p10": 34.7,
      "p50": 44.9,
      "p90": 55.5
     },
     "ros_prior": {
-     "p10": 20.3,
-     "p50": 26.2,
-     "p90": 32.4
+     "p10": 19.8,
+     "p50": 25.7,
+     "p90": 31.7
     },
     "ros": {
-     "mean": 31.4,
-     "p10": 20.2,
-     "p90": 42.2,
-     "games_left": 49
+     "mean": 31.7,
+     "p10": 20.4,
+     "p90": 42.7,
+     "games_left": 48
     },
     "final": {
-     "mean": 56.4,
-     "p10": 45.2,
-     "p90": 67.2
+     "mean": 58.7,
+     "p10": 47.4,
+     "p90": 69.7
     },
     "luck": {
-     "expected_points": 25.2,
-     "net_points": -0.2,
+     "expected_points": 26.9,
+     "net_points": 0.1,
      "goals": {
-      "obs": 12,
-      "expected": 9.9,
-      "shots": 59,
+      "obs": 13,
+      "expected": 11.2,
+      "shots": 64,
       "sh_obs": 0.203,
-      "sh_expected": 0.167,
-      "percentile": 0.773
+      "sh_expected": 0.175,
+      "percentile": 0.728
      },
      "assists": {
-      "shots": 262,
-      "sh_obs": 0.095,
-      "sh_expected": 0.112,
-      "percentile": 0.198,
-      "obs_goals": 25,
-      "expected_goals": 29.4
+      "shots": 272,
+      "sh_obs": 0.099,
+      "sh_expected": 0.111,
+      "percentile": 0.271,
+      "obs_goals": 27,
+      "expected_goals": 30.3
      },
      "sh": 0.203,
      "sh_career": null,
-     "g_minus_ixg": 2.3,
-     "oish": 0.095,
+     "g_minus_ixg": 2.0,
+     "oish": 0.099,
      "oish_career": null,
-     "toi": 17.0
+     "toi": 17.1
     },
     "verdict": "conforme"
    },
@@ -5053,55 +5059,55 @@
     "team": "LA",
     "slot": "F",
     "injury": null,
-    "gp": 24.0,
-    "g": 12.0,
-    "a": 18.0,
-    "points": 30.0,
-    "pace": 105.0,
+    "gp": 25.0,
+    "g": 13.0,
+    "a": 19.0,
+    "points": 32.0,
+    "pace": 107.5,
     "prior": {
      "p10": 85.4,
      "p50": 90.3,
      "p90": 95.0
     },
     "ros_prior": {
-     "p10": 59.8,
-     "p50": 63.2,
-     "p90": 66.5
+     "p10": 58.7,
+     "p50": 62.1,
+     "p90": 65.3
     },
     "ros": {
-     "mean": 68.7,
-     "p10": 50.9,
-     "p90": 85.7,
-     "games_left": 56
+     "mean": 68.0,
+     "p10": 50.4,
+     "p90": 84.8,
+     "games_left": 55
     },
     "final": {
-     "mean": 98.7,
-     "p10": 80.9,
-     "p90": 115.7
+     "mean": 100.0,
+     "p10": 82.4,
+     "p90": 116.8
     },
     "luck": {
-     "expected_points": 33.8,
-     "net_points": -3.8,
+     "expected_points": 35.2,
+     "net_points": -3.2,
      "goals": {
-      "obs": 12,
-      "expected": 10.0,
-      "shots": 71,
+      "obs": 13,
+      "expected": 10.7,
+      "shots": 77,
       "sh_obs": 0.169,
-      "sh_expected": 0.141,
-      "percentile": 0.756
+      "sh_expected": 0.139,
+      "percentile": 0.776
      },
      "assists": {
-      "shots": 245,
-      "sh_obs": 0.098,
-      "sh_expected": 0.13,
-      "percentile": 0.066,
-      "obs_goals": 24,
-      "expected_goals": 31.8
+      "shots": 251,
+      "sh_obs": 0.1,
+      "sh_expected": 0.128,
+      "percentile": 0.085,
+      "obs_goals": 25,
+      "expected_goals": 32.2
      },
      "sh": 0.169,
      "sh_career": 0.145,
-     "g_minus_ixg": 4.3,
-     "oish": 0.098,
+     "g_minus_ixg": 4.8,
+     "oish": 0.1,
      "oish_career": 0.114,
      "toi": 20.7
     },
@@ -5245,57 +5251,57 @@
     "team": "NYR",
     "slot": "F",
     "injury": null,
-    "gp": 31.0,
+    "gp": 32.0,
     "g": 11.0,
-    "a": 16.0,
-    "points": 27.0,
-    "pace": 73.2,
+    "a": 18.0,
+    "points": 29.0,
+    "pace": 76.1,
     "prior": {
      "p10": 55.7,
      "p50": 60.5,
      "p90": 65.4
     },
     "ros_prior": {
-     "p10": 35.1,
-     "p50": 38.2,
-     "p90": 41.3
+     "p10": 34.5,
+     "p50": 37.5,
+     "p90": 40.5
     },
     "ros": {
-     "mean": 42.1,
-     "p10": 31.2,
-     "p90": 52.5,
-     "games_left": 53
+     "mean": 42.2,
+     "p10": 31.3,
+     "p90": 52.7,
+     "games_left": 52
     },
     "final": {
-     "mean": 69.1,
-     "p10": 58.2,
-     "p90": 79.5
+     "mean": 71.2,
+     "p10": 60.3,
+     "p90": 81.7
     },
     "luck": {
-     "expected_points": 25.9,
-     "net_points": 1.1,
+     "expected_points": 27.5,
+     "net_points": 1.5,
      "goals": {
       "obs": 11,
-      "expected": 11.1,
-      "shots": 68,
-      "sh_obs": 0.162,
-      "sh_expected": 0.164,
-      "percentile": 0.495
+      "expected": 11.3,
+      "shots": 71,
+      "sh_obs": 0.155,
+      "sh_expected": 0.159,
+      "percentile": 0.474
      },
      "assists": {
-      "shots": 218,
-      "sh_obs": 0.138,
-      "sh_expected": 0.127,
-      "percentile": 0.69,
-      "obs_goals": 30,
-      "expected_goals": 27.6
+      "shots": 223,
+      "sh_obs": 0.143,
+      "sh_expected": 0.129,
+      "percentile": 0.746,
+      "obs_goals": 32,
+      "expected_goals": 28.7
      },
-     "sh": 0.162,
+     "sh": 0.155,
      "sh_career": 0.137,
-     "g_minus_ixg": 0.6,
-     "oish": 0.138,
+     "g_minus_ixg": 0.4,
+     "oish": 0.143,
      "oish_career": 0.097,
-     "toi": 18.4
+     "toi": 18.5
     },
     "verdict": "conforme"
    },
@@ -5307,55 +5313,55 @@
     "team": "CAR",
     "slot": "F",
     "injury": null,
-    "gp": 19.0,
-    "g": 3.0,
-    "a": 14.0,
-    "points": 17.0,
-    "pace": 75.2,
+    "gp": 20.0,
+    "g": 4.0,
+    "a": 15.0,
+    "points": 19.0,
+    "pace": 79.8,
     "prior": {
      "p10": 45.6,
      "p50": 67.8,
      "p90": 89.2
     },
     "ros_prior": {
-     "p10": 33.7,
-     "p50": 50.1,
-     "p90": 66.0
+     "p10": 33.1,
+     "p50": 49.2,
+     "p90": 64.7
     },
     "ros": {
-     "mean": 50.6,
-     "p10": 37.5,
-     "p90": 63.1,
-     "games_left": 54
+     "mean": 50.0,
+     "p10": 37.1,
+     "p90": 62.4,
+     "games_left": 53
     },
     "final": {
-     "mean": 67.6,
-     "p10": 54.5,
-     "p90": 80.1
+     "mean": 69.0,
+     "p10": 56.1,
+     "p90": 81.4
     },
     "luck": {
-     "expected_points": 19.4,
-     "net_points": -2.4,
+     "expected_points": 19.9,
+     "net_points": -0.9,
      "goals": {
-      "obs": 3,
-      "expected": 5.9,
-      "shots": 47,
-      "sh_obs": 0.064,
+      "obs": 4,
+      "expected": 6.2,
+      "shots": 50,
+      "sh_obs": 0.08,
       "sh_expected": 0.125,
-      "percentile": 0.102
+      "percentile": 0.177
      },
      "assists": {
-      "shots": 153,
-      "sh_obs": 0.124,
-      "sh_expected": 0.12,
-      "percentile": 0.578,
-      "obs_goals": 19,
-      "expected_goals": 18.3
+      "shots": 162,
+      "sh_obs": 0.13,
+      "sh_expected": 0.118,
+      "percentile": 0.679,
+      "obs_goals": 21,
+      "expected_goals": 19.2
      },
-     "sh": 0.064,
+     "sh": 0.08,
      "sh_career": 0.142,
-     "g_minus_ixg": -3.1,
-     "oish": 0.124,
+     "g_minus_ixg": -2.4,
+     "oish": 0.13,
      "oish_career": 0.107,
      "toi": 17.3
     },
@@ -5679,59 +5685,121 @@
     "team": "NYR",
     "slot": "D",
     "injury": null,
-    "gp": 30.0,
-    "g": 2.0,
-    "a": 29.0,
-    "points": 31.0,
-    "pace": 86.8,
+    "gp": 31.0,
+    "g": 3.0,
+    "a": 30.0,
+    "points": 33.0,
+    "pace": 89.4,
     "prior": {
      "p10": 69.6,
      "p50": 75.5,
      "p90": 81.2
     },
     "ros_prior": {
-     "p10": 44.4,
-     "p50": 48.2,
-     "p90": 51.8
+     "p10": 43.6,
+     "p50": 47.3,
+     "p90": 50.8
     },
     "ros": {
-     "mean": 55.5,
-     "p10": 40.0,
-     "p90": 72.6,
-     "games_left": 53
+     "mean": 54.2,
+     "p10": 39.0,
+     "p90": 70.8,
+     "games_left": 52
     },
     "final": {
-     "mean": 86.5,
-     "p10": 71.0,
-     "p90": 103.6
+     "mean": 87.2,
+     "p10": 72.0,
+     "p90": 103.8
     },
     "luck": {
-     "expected_points": 35.6,
-     "net_points": -4.6,
+     "expected_points": 35.8,
+     "net_points": -2.8,
      "goals": {
-      "obs": 2,
+      "obs": 3,
       "expected": 5.4,
-      "shots": 45,
-      "sh_obs": 0.044,
-      "sh_expected": 0.12,
-      "percentile": 0.053
+      "shots": 46,
+      "sh_obs": 0.065,
+      "sh_expected": 0.118,
+      "percentile": 0.136
      },
      "assists": {
-      "shots": 330,
-      "sh_obs": 0.139,
-      "sh_expected": 0.145,
-      "percentile": 0.389,
-      "obs_goals": 46,
-      "expected_goals": 47.9
+      "shots": 339,
+      "sh_obs": 0.145,
+      "sh_expected": 0.146,
+      "percentile": 0.472,
+      "obs_goals": 49,
+      "expected_goals": 49.6
      },
-     "sh": 0.044,
+     "sh": 0.065,
      "sh_career": 0.079,
-     "g_minus_ixg": -3.2,
-     "oish": 0.139,
+     "g_minus_ixg": -2.2,
+     "oish": 0.145,
      "oish_career": 0.125,
      "toi": 22.7
     },
-    "verdict": "malchanceux"
+    "verdict": "conforme"
+   },
+   {
+    "espn_id": 3025662,
+    "name": "Shayne Gostisbehere",
+    "pos": "D",
+    "group": "D",
+    "team": "CAR",
+    "slot": "D",
+    "injury": null,
+    "gp": 31.0,
+    "g": 4.0,
+    "a": 22.0,
+    "points": 26.0,
+    "pace": 70.5,
+    "prior": {
+     "p10": 52.0,
+     "p50": 61.2,
+     "p90": 70.3
+    },
+    "ros_prior": {
+     "p10": 32.8,
+     "p50": 38.6,
+     "p90": 44.4
+    },
+    "ros": {
+     "mean": 40.2,
+     "p10": 29.0,
+     "p90": 52.6,
+     "games_left": 53
+    },
+    "final": {
+     "mean": 66.2,
+     "p10": 55.0,
+     "p90": 78.6
+    },
+    "luck": {
+     "expected_points": 23.4,
+     "net_points": 2.6,
+     "goals": {
+      "obs": 4,
+      "expected": 4.6,
+      "shots": 55,
+      "sh_obs": 0.073,
+      "sh_expected": 0.083,
+      "percentile": 0.416
+     },
+     "assists": {
+      "shots": 320,
+      "sh_obs": 0.163,
+      "sh_expected": 0.139,
+      "percentile": 0.888,
+      "obs_goals": 52,
+      "expected_goals": 44.4
+     },
+     "sh": 0.073,
+     "sh_career": 0.073,
+     "g_minus_ixg": -0.4,
+     "oish": 0.163,
+     "oish_career": 0.11,
+     "toi": 17.8
+    },
+    "verdict": "conforme"
    },
    {
     "espn_id": 4024868,
@@ -5800,68 +5868,6 @@
      "toi": 24.2
     },
     "verdict": "chanceux"
-   },
-   {
-    "espn_id": 3025662,
-    "name": "Shayne Gostisbehere",
-    "pos": "D",
-    "group": "D",
-    "team": "CAR",
-    "slot": "D",
-    "injury": null,
-    "gp": 30.0,
-    "g": 4.0,
-    "a": 20.0,
-    "points": 24.0,
-    "pace": 67.2,
-    "prior": {
-     "p10": 52.0,
-     "p50": 61.2,
-     "p90": 70.3
-    },
-    "ros_prior": {
-     "p10": 33.4,
-     "p50": 39.4,
-     "p90": 45.2
-    },
-    "ros": {
-     "mean": 40.0,
-     "p10": 28.8,
-     "p90": 52.3,
-     "games_left": 54
-    },
-    "final": {
-     "mean": 64.0,
-     "p10": 52.8,
-     "p90": 76.3
-    },
-    "luck": {
-     "expected_points": 21.8,
-     "net_points": 2.2,
-     "goals": {
-      "obs": 4,
-      "expected": 4.6,
-      "shots": 55,
-      "sh_obs": 0.073,
-      "sh_expected": 0.083,
-      "percentile": 0.416
-     },
-     "assists": {
-      "shots": 310,
-      "sh_obs": 0.161,
-      "sh_expected": 0.139,
-      "percentile": 0.869,
-      "obs_goals": 50,
-      "expected_goals": 43.1
-     },
-     "sh": 0.073,
-     "sh_career": 0.073,
-     "g_minus_ixg": -0.4,
-     "oish": 0.161,
-     "oish_career": 0.11,
-     "toi": 17.9
-    },
-    "verdict": "conforme"
    },
    {
     "espn_id": 3904189,
@@ -6291,59 +6297,59 @@
     "team": "NYR",
     "slot": "F",
     "injury": null,
-    "gp": 30.0,
-    "g": 9.0,
+    "gp": 31.0,
+    "g": 10.0,
     "a": 17.0,
-    "points": 26.0,
-    "pace": 72.8,
+    "points": 27.0,
+    "pace": 73.2,
     "prior": {
      "p10": 64.5,
      "p50": 70.4,
      "p90": 76.1
     },
     "ros_prior": {
-     "p10": 41.2,
-     "p50": 45.0,
-     "p90": 48.6
+     "p10": 40.4,
+     "p50": 44.1,
+     "p90": 47.7
     },
     "ros": {
-     "mean": 47.1,
-     "p10": 34.9,
-     "p90": 58.8,
-     "games_left": 53
+     "mean": 46.0,
+     "p10": 34.1,
+     "p90": 57.4,
+     "games_left": 52
     },
     "final": {
-     "mean": 73.1,
-     "p10": 60.9,
-     "p90": 84.8
+     "mean": 73.0,
+     "p10": 61.1,
+     "p90": 84.4
     },
     "luck": {
-     "expected_points": 29.4,
-     "net_points": -3.4,
+     "expected_points": 29.6,
+     "net_points": -2.6,
      "goals": {
-      "obs": 9,
-      "expected": 8.4,
-      "shots": 56,
-      "sh_obs": 0.161,
-      "sh_expected": 0.15,
-      "percentile": 0.602
+      "obs": 10,
+      "expected": 8.9,
+      "shots": 57,
+      "sh_obs": 0.175,
+      "sh_expected": 0.157,
+      "percentile": 0.66
      },
      "assists": {
-      "shots": 227,
-      "sh_obs": 0.11,
-      "sh_expected": 0.136,
-      "percentile": 0.129,
-      "obs_goals": 25,
-      "expected_goals": 30.8
+      "shots": 234,
+      "sh_obs": 0.111,
+      "sh_expected": 0.135,
+      "percentile": 0.141,
+      "obs_goals": 26,
+      "expected_goals": 31.6
      },
-     "sh": 0.161,
+     "sh": 0.175,
      "sh_career": 0.132,
-     "g_minus_ixg": 1.4,
-     "oish": 0.11,
+     "g_minus_ixg": 1.9,
+     "oish": 0.111,
      "oish_career": 0.108,
-     "toi": 20.4
+     "toi": 20.3
     },
-    "verdict": "malchanceux"
+    "verdict": "conforme"
    },
    {
     "espn_id": 4271734,
@@ -6539,57 +6545,57 @@
     "team": "SJ",
     "slot": "F",
     "injury": null,
-    "gp": 35.0,
-    "g": 6.0,
+    "gp": 36.0,
+    "g": 7.0,
     "a": 11.0,
-    "points": 17.0,
-    "pace": 40.8,
+    "points": 18.0,
+    "pace": 42.0,
     "prior": {
      "p10": 33.1,
      "p50": 48.4,
      "p90": 64.3
     },
     "ros_prior": {
-     "p10": 19.3,
-     "p50": 28.2,
-     "p90": 37.5
+     "p10": 18.9,
+     "p50": 27.6,
+     "p90": 36.7
     },
     "ros": {
-     "mean": 25.7,
-     "p10": 16.5,
-     "p90": 34.5,
-     "games_left": 49
+     "mean": 25.3,
+     "p10": 16.3,
+     "p90": 34.0,
+     "games_left": 48
     },
     "final": {
-     "mean": 42.7,
-     "p10": 33.5,
-     "p90": 51.5
+     "mean": 43.3,
+     "p10": 34.3,
+     "p90": 52.0
     },
     "luck": {
-     "expected_points": 16.9,
-     "net_points": 0.1,
+     "expected_points": 17.4,
+     "net_points": 0.6,
      "goals": {
-      "obs": 6,
-      "expected": 7.4,
-      "shots": 55,
-      "sh_obs": 0.109,
-      "sh_expected": 0.135,
-      "percentile": 0.301
+      "obs": 7,
+      "expected": 7.8,
+      "shots": 60,
+      "sh_obs": 0.117,
+      "sh_expected": 0.129,
+      "percentile": 0.403
      },
      "assists": {
-      "shots": 222,
-      "sh_obs": 0.104,
-      "sh_expected": 0.09,
-      "percentile": 0.771,
+      "shots": 228,
+      "sh_obs": 0.101,
+      "sh_expected": 0.088,
+      "percentile": 0.756,
       "obs_goals": 23,
-      "expected_goals": 19.9
+      "expected_goals": 20.1
      },
-     "sh": 0.109,
+     "sh": 0.117,
      "sh_career": 0.155,
-     "g_minus_ixg": -1.6,
-     "oish": 0.104,
+     "g_minus_ixg": -0.9,
+     "oish": 0.101,
      "oish_career": 0.103,
-     "toi": 15.2
+     "toi": 15.3
     },
     "verdict": "conforme"
    },
@@ -6601,11 +6607,11 @@
     "team": "PHI",
     "slot": "F",
     "injury": {
-     "status": "OUT",
+     "status": "DAY_TO_DAY",
      "type": "Illness",
      "expected_return": "2026-12-14",
      "out_for_season": false,
-     "games_missed": 1
+     "games_missed": 0
     },
     "gp": 32.0,
     "g": 4.0,
@@ -6731,55 +6737,55 @@
     "team": "DET",
     "slot": "D",
     "injury": null,
-    "gp": 30.0,
+    "gp": 31.0,
     "g": 1.0,
-    "a": 16.0,
-    "points": 17.0,
-    "pace": 47.6,
+    "a": 18.0,
+    "points": 19.0,
+    "pace": 51.5,
     "prior": {
      "p10": 53.1,
      "p50": 57.8,
      "p90": 62.5
     },
     "ros_prior": {
-     "p10": 34.1,
-     "p50": 37.1,
-     "p90": 40.2
+     "p10": 33.5,
+     "p50": 36.5,
+     "p90": 39.4
     },
     "ros": {
-     "mean": 35.9,
-     "p10": 22.8,
-     "p90": 47.2,
-     "games_left": 54
+     "mean": 36.5,
+     "p10": 23.1,
+     "p90": 47.9,
+     "games_left": 53
     },
     "final": {
-     "mean": 52.9,
-     "p10": 39.8,
-     "p90": 64.2
+     "mean": 55.5,
+     "p10": 42.1,
+     "p90": 66.9
     },
     "luck": {
-     "expected_points": 20.5,
-     "net_points": -3.5,
+     "expected_points": 22.4,
+     "net_points": -3.4,
      "goals": {
       "obs": 1,
-      "expected": 2.9,
-      "shots": 58,
-      "sh_obs": 0.017,
-      "sh_expected": 0.051,
-      "percentile": 0.125
+      "expected": 3.0,
+      "shots": 63,
+      "sh_obs": 0.016,
+      "sh_expected": 0.047,
+      "percentile": 0.121
      },
      "assists": {
-      "shots": 344,
-      "sh_obs": 0.108,
-      "sh_expected": 0.118,
-      "percentile": 0.272,
-      "obs_goals": 37,
-      "expected_goals": 40.7
+      "shots": 361,
+      "sh_obs": 0.111,
+      "sh_expected": 0.119,
+      "percentile": 0.317,
+      "obs_goals": 40,
+      "expected_goals": 43.0
      },
-     "sh": 0.017,
+     "sh": 0.016,
      "sh_career": 0.048,
      "g_minus_ixg": -2.0,
-     "oish": 0.108,
+     "oish": 0.111,
      "oish_career": 0.129,
      "toi": 25.8
     },
@@ -6793,54 +6799,54 @@
     "team": "CAR",
     "slot": "D",
     "injury": null,
-    "gp": 29.0,
+    "gp": 30.0,
     "g": 1.0,
     "a": 9.0,
     "points": 10.0,
-    "pace": 29.0,
+    "pace": 28.0,
     "prior": {
      "p10": 32.5,
      "p50": 36.5,
      "p90": 40.3
     },
     "ros_prior": {
-     "p10": 21.2,
-     "p50": 23.8,
-     "p90": 26.2
+     "p10": 20.8,
+     "p50": 23.3,
+     "p90": 25.7
     },
     "ros": {
-     "mean": 21.5,
-     "p10": 12.5,
-     "p90": 29.3,
-     "games_left": 54
+     "mean": 20.7,
+     "p10": 12.0,
+     "p90": 28.2,
+     "games_left": 53
     },
     "final": {
-     "mean": 31.5,
-     "p10": 22.5,
-     "p90": 39.3
+     "mean": 30.7,
+     "p10": 22.0,
+     "p90": 38.2
     },
     "luck": {
-     "expected_points": 11.0,
-     "net_points": -1.0,
+     "expected_points": 11.1,
+     "net_points": -1.1,
      "goals": {
       "obs": 1,
-      "expected": 3.0,
-      "shots": 47,
-      "sh_obs": 0.021,
-      "sh_expected": 0.063,
-      "percentile": 0.122
+      "expected": 3.1,
+      "shots": 50,
+      "sh_obs": 0.02,
+      "sh_expected": 0.062,
+      "percentile": 0.11
      },
      "assists": {
-      "shots": 295,
+      "shots": 303,
       "sh_obs": 0.132,
-      "sh_expected": 0.119,
-      "percentile": 0.769,
-      "obs_goals": 39,
-      "expected_goals": 35.0
+      "sh_expected": 0.117,
+      "percentile": 0.792,
+      "obs_goals": 40,
+      "expected_goals": 35.5
      },
-     "sh": 0.021,
+     "sh": 0.02,
      "sh_career": 0.073,
-     "g_minus_ixg": -1.8,
+     "g_minus_ixg": -1.9,
      "oish": 0.132,
      "oish_career": 0.108,
      "toi": 21.2
@@ -6986,27 +6992,27 @@
     "w": 15,
     "otl": 1,
     "so": 3,
-    "pace": 95.2,
+    "pace": 92.1,
     "prior": {
      "p10": 45.6,
      "p50": 54.1,
      "p90": 62.7
     },
     "ros_prior": {
-     "p10": 29.3,
-     "p50": 34.8,
-     "p90": 40.3
+     "p10": 28.7,
+     "p50": 34.2,
+     "p90": 39.6
     },
     "ros": {
-     "mean": 48.0,
-     "p10": 35.8,
-     "p90": 60.2,
-     "games_left": 54
+     "mean": 46.3,
+     "p10": 34.3,
+     "p90": 58.4,
+     "games_left": 53
     },
     "final": {
-     "mean": 82.0,
-     "p10": 69.8,
-     "p90": 94.2
+     "mean": 80.3,
+     "p10": 68.3,
+     "p90": 92.4
     },
     "luck": null,
     "verdict": null
@@ -7951,34 +7957,34 @@
     "team": "CAR",
     "slot": "G",
     "injury": null,
-    "gp": 12,
+    "gp": 13,
     "g": 0,
     "a": 0,
-    "points": 19,
-    "w": 8,
+    "points": 21,
+    "w": 9,
     "otl": 2,
     "so": 1,
-    "pace": 53.2,
+    "pace": 56.9,
     "prior": {
      "p10": 45.3,
      "p50": 53.9,
      "p90": 62.5
     },
     "ros_prior": {
-     "p10": 29.1,
-     "p50": 34.6,
-     "p90": 40.1
+     "p10": 28.6,
+     "p50": 34.0,
+     "p90": 39.4
     },
     "ros": {
-     "mean": 34.4,
-     "p10": 22.2,
-     "p90": 46.6,
-     "games_left": 54
+     "mean": 35.0,
+     "p10": 22.9,
+     "p90": 47.0,
+     "games_left": 53
     },
     "final": {
-     "mean": 53.4,
-     "p10": 41.2,
-     "p90": 65.6
+     "mean": 56.0,
+     "p10": 43.9,
+     "p90": 68.0
     },
     "luck": null,
     "verdict": null
@@ -8055,55 +8061,55 @@
     "team": "NYI",
     "slot": "F",
     "injury": null,
-    "gp": 31.0,
-    "g": 10.0,
+    "gp": 32.0,
+    "g": 11.0,
     "a": 16.0,
-    "points": 26.0,
-    "pace": 70.5,
+    "points": 27.0,
+    "pace": 70.9,
     "prior": {
      "p10": 59.4,
      "p50": 65.3,
      "p90": 71.2
     },
     "ros_prior": {
-     "p10": 37.5,
-     "p50": 41.2,
-     "p90": 44.9
+     "p10": 36.8,
+     "p50": 40.5,
+     "p90": 44.1
     },
     "ros": {
-     "mean": 45.6,
-     "p10": 33.8,
-     "p90": 56.9,
-     "games_left": 53
+     "mean": 44.8,
+     "p10": 33.2,
+     "p90": 55.9,
+     "games_left": 52
     },
     "final": {
-     "mean": 71.6,
-     "p10": 59.8,
+     "mean": 71.8,
+     "p10": 60.2,
      "p90": 82.9
     },
     "luck": {
-     "expected_points": 31.4,
-     "net_points": -5.4,
+     "expected_points": 32.2,
+     "net_points": -5.2,
      "goals": {
-      "obs": 10,
-      "expected": 13.8,
-      "shots": 93,
-      "sh_obs": 0.108,
-      "sh_expected": 0.148,
-      "percentile": 0.135
+      "obs": 11,
+      "expected": 14.1,
+      "shots": 96,
+      "sh_obs": 0.115,
+      "sh_expected": 0.147,
+      "percentile": 0.189
      },
      "assists": {
-      "shots": 225,
-      "sh_obs": 0.111,
-      "sh_expected": 0.122,
-      "percentile": 0.317,
+      "shots": 235,
+      "sh_obs": 0.106,
+      "sh_expected": 0.12,
+      "percentile": 0.262,
       "obs_goals": 25,
-      "expected_goals": 27.5
+      "expected_goals": 28.3
      },
-     "sh": 0.108,
+     "sh": 0.115,
      "sh_career": 0.134,
-     "g_minus_ixg": -2.9,
-     "oish": 0.111,
+     "g_minus_ixg": -2.2,
+     "oish": 0.106,
      "oish_career": 0.096,
      "toi": 20.8
     },
@@ -8172,6 +8178,68 @@
     "verdict": "chanceux"
    },
    {
+    "espn_id": 4697725,
+    "name": "Alex Laferriere",
+    "pos": "RW",
+    "group": "F",
+    "team": "LA",
+    "slot": "F",
+    "injury": null,
+    "gp": 29.0,
+    "g": 10.0,
+    "a": 16.0,
+    "points": 26.0,
+    "pace": 75.3,
+    "prior": {
+     "p10": 41.4,
+     "p50": 45.3,
+     "p90": 49.3
+    },
+    "ros_prior": {
+     "p10": 27.1,
+     "p50": 29.7,
+     "p90": 32.3
+    },
+    "ros": {
+     "mean": 40.3,
+     "p10": 29.9,
+     "p90": 50.3,
+     "games_left": 55
+    },
+    "final": {
+     "mean": 66.3,
+     "p10": 55.9,
+     "p90": 76.3
+    },
+    "luck": {
+     "expected_points": 26.2,
+     "net_points": -0.2,
+     "goals": {
+      "obs": 10,
+      "expected": 11.9,
+      "shots": 93,
+      "sh_obs": 0.108,
+      "sh_expected": 0.128,
+      "percentile": 0.29
+     },
+     "assists": {
+      "shots": 226,
+      "sh_obs": 0.142,
+      "sh_expected": 0.127,
+      "percentile": 0.756,
+      "obs_goals": 32,
+      "expected_goals": 28.6
+     },
+     "sh": 0.108,
+     "sh_career": 0.095,
+     "g_minus_ixg": -2.8,
+     "oish": 0.142,
+     "oish_career": 0.091,
+     "toi": 19.7
+    },
+    "verdict": "conforme"
+   },
+   {
     "espn_id": 4565236,
     "name": "Cole Caufield",
     "pos": "LW",
@@ -8234,68 +8302,6 @@
     "verdict": "malchanceux"
    },
    {
-    "espn_id": 4697725,
-    "name": "Alex Laferriere",
-    "pos": "RW",
-    "group": "F",
-    "team": "LA",
-    "slot": "F",
-    "injury": null,
-    "gp": 28.0,
-    "g": 9.0,
-    "a": 15.0,
-    "points": 24.0,
-    "pace": 72.0,
-    "prior": {
-     "p10": 41.4,
-     "p50": 45.3,
-     "p90": 49.3
-    },
-    "ros_prior": {
-     "p10": 27.6,
-     "p50": 30.2,
-     "p90": 32.9
-    },
-    "ros": {
-     "mean": 40.2,
-     "p10": 29.8,
-     "p90": 50.2,
-     "games_left": 56
-    },
-    "final": {
-     "mean": 64.2,
-     "p10": 53.8,
-     "p90": 74.2
-    },
-    "luck": {
-     "expected_points": 25.2,
-     "net_points": -1.2,
-     "goals": {
-      "obs": 9,
-      "expected": 11.6,
-      "shots": 90,
-      "sh_obs": 0.1,
-      "sh_expected": 0.129,
-      "percentile": 0.214
-     },
-     "assists": {
-      "shots": 219,
-      "sh_obs": 0.142,
-      "sh_expected": 0.128,
-      "percentile": 0.726,
-      "obs_goals": 31,
-      "expected_goals": 28.1
-     },
-     "sh": 0.1,
-     "sh_career": 0.095,
-     "g_minus_ixg": -3.5,
-     "oish": 0.142,
-     "oish_career": 0.091,
-     "toi": 19.7
-    },
-    "verdict": "conforme"
-   },
-   {
     "espn_id": 4063433,
     "name": "Alex DeBrincat",
     "pos": "LW",
@@ -8303,57 +8309,57 @@
     "team": "DET",
     "slot": "F",
     "injury": null,
-    "gp": 30.0,
-    "g": 9.0,
+    "gp": 31.0,
+    "g": 10.0,
     "a": 10.0,
-    "points": 19.0,
-    "pace": 53.2,
+    "points": 20.0,
+    "pace": 54.2,
     "prior": {
      "p10": 73.0,
      "p50": 77.8,
      "p90": 82.4
     },
     "ros_prior": {
-     "p10": 46.9,
-     "p50": 50.0,
-     "p90": 52.9
+     "p10": 46.1,
+     "p50": 49.1,
+     "p90": 52.0
     },
     "ros": {
-     "mean": 43.5,
-     "p10": 32.2,
-     "p90": 54.3,
-     "games_left": 54
+     "mean": 43.0,
+     "p10": 31.9,
+     "p90": 53.7,
+     "games_left": 53
     },
     "final": {
-     "mean": 62.5,
-     "p10": 51.2,
-     "p90": 73.3
+     "mean": 63.0,
+     "p10": 51.9,
+     "p90": 73.7
     },
     "luck": {
-     "expected_points": 23.4,
-     "net_points": -4.4,
+     "expected_points": 24.7,
+     "net_points": -4.7,
      "goals": {
-      "obs": 9,
-      "expected": 12.7,
-      "shots": 102,
-      "sh_obs": 0.088,
-      "sh_expected": 0.125,
-      "percentile": 0.132
+      "obs": 10,
+      "expected": 14.0,
+      "shots": 110,
+      "sh_obs": 0.091,
+      "sh_expected": 0.128,
+      "percentile": 0.124
      },
      "assists": {
-      "shots": 240,
-      "sh_obs": 0.121,
-      "sh_expected": 0.129,
-      "percentile": 0.366,
-      "obs_goals": 29,
-      "expected_goals": 30.9
+      "shots": 252,
+      "sh_obs": 0.119,
+      "sh_expected": 0.127,
+      "percentile": 0.36,
+      "obs_goals": 30,
+      "expected_goals": 32.0
      },
-     "sh": 0.088,
+     "sh": 0.091,
      "sh_career": 0.142,
-     "g_minus_ixg": -2.2,
-     "oish": 0.121,
+     "g_minus_ixg": -2.3,
+     "oish": 0.119,
      "oish_career": 0.105,
-     "toi": 19.5
+     "toi": 19.6
     },
     "verdict": "malchanceux"
    },
@@ -8367,9 +8373,9 @@
     "injury": {
      "status": "INJURY_RESERVE",
      "type": "Lower Body",
-     "expected_return": "2026-12-12",
+     "expected_return": "2026-12-18",
      "out_for_season": false,
-     "games_missed": 0
+     "games_missed": 1
     },
     "gp": 22.0,
     "g": 2.0,
@@ -8377,25 +8383,25 @@
     "points": 18.0,
     "pace": 68.7,
     "prior": {
-     "p10": 45.0,
-     "p50": 54.5,
-     "p90": 64.6
+     "p10": 44.4,
+     "p50": 53.7,
+     "p90": 63.7
     },
     "ros_prior": {
-     "p10": 31.4,
-     "p50": 38.1,
-     "p90": 45.1
+     "p10": 30.8,
+     "p50": 37.3,
+     "p90": 44.2
     },
     "ros": {
-     "mean": 40.0,
-     "p10": 29.6,
-     "p90": 49.9,
-     "games_left": 51
+     "mean": 39.2,
+     "p10": 29.1,
+     "p90": 49.0,
+     "games_left": 50
     },
     "final": {
-     "mean": 58.0,
-     "p10": 47.6,
-     "p90": 67.9
+     "mean": 57.2,
+     "p10": 47.1,
+     "p90": 67.0
     },
     "luck": {
      "expected_points": 18.3,
@@ -8873,57 +8879,57 @@
     "team": "SJ",
     "slot": "D",
     "injury": null,
-    "gp": 34.0,
+    "gp": 35.0,
     "g": 1.0,
-    "a": 3.0,
-    "points": 4.0,
-    "pace": 9.9,
+    "a": 4.0,
+    "points": 5.0,
+    "pace": 12.0,
     "prior": {
      "p10": 24.0,
      "p50": 27.0,
      "p90": 29.9
     },
     "ros_prior": {
-     "p10": 14.2,
-     "p50": 15.9,
-     "p90": 17.6
+     "p10": 13.9,
+     "p50": 15.6,
+     "p90": 17.3
     },
     "ros": {
-     "mean": 10.9,
-     "p10": 5.7,
-     "p90": 19.4,
-     "games_left": 49
+     "mean": 11.5,
+     "p10": 6.1,
+     "p90": 20.5,
+     "games_left": 48
     },
     "final": {
-     "mean": 14.9,
-     "p10": 9.7,
-     "p90": 23.4
+     "mean": 16.5,
+     "p10": 11.1,
+     "p90": 25.5
     },
     "luck": {
-     "expected_points": 6.2,
-     "net_points": -2.2,
+     "expected_points": 7.5,
+     "net_points": -2.5,
      "goals": {
       "obs": 1,
-      "expected": 2.4,
-      "shots": 55,
+      "expected": 2.5,
+      "shots": 56,
       "sh_obs": 0.018,
-      "sh_expected": 0.044,
-      "percentile": 0.192
+      "sh_expected": 0.046,
+      "percentile": 0.172
      },
      "assists": {
-      "shots": 216,
-      "sh_obs": 0.088,
-      "sh_expected": 0.111,
-      "percentile": 0.141,
-      "obs_goals": 19,
-      "expected_goals": 24.0
+      "shots": 236,
+      "sh_obs": 0.089,
+      "sh_expected": 0.109,
+      "percentile": 0.158,
+      "obs_goals": 21,
+      "expected_goals": 25.8
      },
      "sh": 0.018,
      "sh_career": 0.047,
-     "g_minus_ixg": -1.4,
-     "oish": 0.088,
+     "g_minus_ixg": -1.5,
+     "oish": 0.089,
      "oish_career": 0.109,
-     "toi": 21.2
+     "toi": 21.3
     },
     "verdict": "conforme"
    },
@@ -9932,27 +9938,27 @@
     "w": 12,
     "otl": 3,
     "so": 1,
-    "pace": 75.9,
+    "pace": 73.5,
     "prior": {
      "p10": 49.6,
      "p50": 59.8,
      "p90": 70.1
     },
     "ros_prior": {
-     "p10": 31.3,
-     "p50": 37.8,
-     "p90": 44.2
+     "p10": 30.7,
+     "p50": 37.0,
+     "p90": 43.4
     },
     "ros": {
-     "mean": 42.9,
-     "p10": 30.9,
-     "p90": 54.9,
-     "games_left": 53
+     "mean": 41.4,
+     "p10": 29.5,
+     "p90": 53.3,
+     "games_left": 52
     },
     "final": {
-     "mean": 70.9,
-     "p10": 58.9,
-     "p90": 82.9
+     "mean": 69.4,
+     "p10": 57.5,
+     "p90": 81.3
     },
     "luck": null,
     "verdict": null
@@ -10349,7 +10355,7 @@
      "type": "Lower Body",
      "expected_return": "2026-12-27",
      "out_for_season": false,
-     "games_missed": 7
+     "games_missed": 6
     },
     "gp": 22.0,
     "g": 6.0,
@@ -10415,9 +10421,9 @@
     "injury": {
      "status": "INJURY_RESERVE",
      "type": "Impaired Vision",
-     "expected_return": "2026-12-12",
+     "expected_return": "2026-12-27",
      "out_for_season": false,
-     "games_missed": 0
+     "games_missed": 5
     },
     "gp": 14.0,
     "g": 4.0,
@@ -10425,25 +10431,25 @@
     "points": 6.0,
     "pace": 36.0,
     "prior": {
-     "p10": 43.4,
-     "p50": 48.8,
-     "p90": 54.4
+     "p10": 40.0,
+     "p50": 45.0,
+     "p90": 50.1
     },
     "ros_prior": {
-     "p10": 33.9,
-     "p50": 38.2,
-     "p90": 42.5
+     "p10": 30.5,
+     "p50": 34.3,
+     "p90": 38.2
     },
     "ros": {
-     "mean": 31.9,
-     "p10": 20.5,
-     "p90": 42.9,
-     "games_left": 50
+     "mean": 28.7,
+     "p10": 18.5,
+     "p90": 38.6,
+     "games_left": 45
     },
     "final": {
-     "mean": 37.9,
-     "p10": 26.5,
-     "p90": 48.9
+     "mean": 34.7,
+     "p10": 24.5,
+     "p90": 44.6
     },
     "luck": {
      "expected_points": 5.6,
@@ -10797,57 +10803,57 @@
     "team": "CGY",
     "slot": "D",
     "injury": null,
-    "gp": 33.0,
+    "gp": 34.0,
     "g": 2.0,
     "a": 11.0,
     "points": 13.0,
-    "pace": 33.1,
+    "pace": 32.1,
     "prior": {
      "p10": 17.5,
      "p50": 24.0,
      "p90": 31.3
     },
     "ros_prior": {
-     "p10": 10.6,
-     "p50": 14.5,
-     "p90": 19.0
+     "p10": 10.4,
+     "p50": 14.3,
+     "p90": 18.6
     },
     "ros": {
-     "mean": 20.6,
-     "p10": 11.9,
-     "p90": 28.1,
-     "games_left": 51
+     "mean": 20.1,
+     "p10": 11.7,
+     "p90": 27.4,
+     "games_left": 50
     },
     "final": {
-     "mean": 33.6,
-     "p10": 24.9,
-     "p90": 41.1
+     "mean": 33.1,
+     "p10": 24.7,
+     "p90": 40.4
     },
     "luck": {
-     "expected_points": 16.8,
-     "net_points": -3.8,
+     "expected_points": 17.3,
+     "net_points": -4.3,
      "goals": {
       "obs": 2,
-      "expected": 4.7,
-      "shots": 56,
-      "sh_obs": 0.036,
-      "sh_expected": 0.084,
-      "percentile": 0.091
+      "expected": 4.8,
+      "shots": 58,
+      "sh_obs": 0.034,
+      "sh_expected": 0.083,
+      "percentile": 0.085
      },
      "assists": {
-      "shots": 272,
-      "sh_obs": 0.103,
-      "sh_expected": 0.113,
-      "percentile": 0.31,
+      "shots": 283,
+      "sh_obs": 0.099,
+      "sh_expected": 0.112,
+      "percentile": 0.248,
       "obs_goals": 28,
-      "expected_goals": 30.7
+      "expected_goals": 31.7
      },
-     "sh": 0.036,
+     "sh": 0.034,
      "sh_career": 0.098,
-     "g_minus_ixg": -2.8,
-     "oish": 0.103,
+     "g_minus_ixg": -2.9,
+     "oish": 0.099,
      "oish_career": 0.086,
-     "toi": 18.6
+     "toi": 18.7
     },
     "verdict": "malchanceux"
    },
@@ -10859,55 +10865,55 @@
     "team": "PHI",
     "slot": "D",
     "injury": null,
-    "gp": 33.0,
+    "gp": 34.0,
     "g": 4.0,
     "a": 8.0,
     "points": 12.0,
-    "pace": 30.5,
+    "pace": 29.6,
     "prior": {
      "p10": 31.8,
      "p50": 36.9,
      "p90": 42.2
     },
     "ros_prior": {
-     "p10": 19.3,
-     "p50": 22.4,
-     "p90": 25.6
+     "p10": 18.9,
+     "p50": 22.0,
+     "p90": 25.1
     },
     "ros": {
-     "mean": 20.6,
-     "p10": 11.9,
-     "p90": 28.1,
-     "games_left": 51
+     "mean": 20.0,
+     "p10": 11.6,
+     "p90": 27.3,
+     "games_left": 50
     },
     "final": {
-     "mean": 32.6,
-     "p10": 23.9,
-     "p90": 40.1
+     "mean": 32.0,
+     "p10": 23.6,
+     "p90": 39.3
     },
     "luck": {
-     "expected_points": 12.9,
-     "net_points": -0.9,
+     "expected_points": 13.2,
+     "net_points": -1.2,
      "goals": {
       "obs": 4,
       "expected": 5.0,
       "shots": 56,
       "sh_obs": 0.071,
       "sh_expected": 0.089,
-      "percentile": 0.348
+      "percentile": 0.343
      },
      "assists": {
-      "shots": 254,
-      "sh_obs": 0.122,
-      "sh_expected": 0.12,
-      "percentile": 0.54,
-      "obs_goals": 31,
-      "expected_goals": 30.6
+      "shots": 269,
+      "sh_obs": 0.119,
+      "sh_expected": 0.121,
+      "percentile": 0.463,
+      "obs_goals": 32,
+      "expected_goals": 32.6
      },
      "sh": 0.071,
      "sh_career": 0.063,
-     "g_minus_ixg": -1.0,
-     "oish": 0.122,
+     "g_minus_ixg": -1.1,
+     "oish": 0.119,
      "oish_career": 0.099,
      "toi": 24.2
     },
@@ -11266,55 +11272,55 @@
     "team": "CAR",
     "slot": "F",
     "injury": null,
-    "gp": 28.0,
-    "g": 14.0,
+    "gp": 29.0,
+    "g": 15.0,
     "a": 11.0,
-    "points": 25.0,
-    "pace": 75.0,
+    "points": 26.0,
+    "pace": 75.3,
     "prior": {
      "p10": 63.1,
      "p50": 68.3,
      "p90": 73.4
     },
     "ros_prior": {
-     "p10": 41.6,
-     "p50": 45.0,
-     "p90": 48.3
+     "p10": 40.8,
+     "p50": 44.1,
+     "p90": 47.4
     },
     "ros": {
-     "mean": 46.1,
-     "p10": 34.1,
-     "p90": 57.5,
-     "games_left": 54
+     "mean": 45.1,
+     "p10": 33.4,
+     "p90": 56.3,
+     "games_left": 53
     },
     "final": {
      "mean": 71.1,
-     "p10": 59.1,
-     "p90": 82.5
+     "p10": 59.4,
+     "p90": 82.3
     },
     "luck": {
-     "expected_points": 23.8,
-     "net_points": 1.2,
+     "expected_points": 24.3,
+     "net_points": 1.7,
      "goals": {
-      "obs": 14,
-      "expected": 11.5,
-      "shots": 81,
-      "sh_obs": 0.173,
+      "obs": 15,
+      "expected": 11.9,
+      "shots": 84,
+      "sh_obs": 0.179,
       "sh_expected": 0.142,
-      "percentile": 0.787
+      "percentile": 0.831
      },
      "assists": {
-      "shots": 243,
-      "sh_obs": 0.123,
-      "sh_expected": 0.138,
-      "percentile": 0.266,
+      "shots": 249,
+      "sh_obs": 0.12,
+      "sh_expected": 0.136,
+      "percentile": 0.247,
       "obs_goals": 30,
-      "expected_goals": 33.4
+      "expected_goals": 33.8
      },
-     "sh": 0.173,
+     "sh": 0.179,
      "sh_career": 0.121,
-     "g_minus_ixg": 2.1,
-     "oish": 0.123,
+     "g_minus_ixg": 2.7,
+     "oish": 0.12,
      "oish_career": 0.105,
      "toi": 17.3
     },
@@ -11452,55 +11458,55 @@
     "team": "CAR",
     "slot": "F",
     "injury": null,
-    "gp": 29.0,
+    "gp": 30.0,
     "g": 11.0,
     "a": 13.0,
     "points": 24.0,
-    "pace": 69.5,
+    "pace": 67.2,
     "prior": {
      "p10": 46.4,
      "p50": 51.0,
      "p90": 55.6
     },
     "ros_prior": {
-     "p10": 30.2,
-     "p50": 33.2,
-     "p90": 36.2
+     "p10": 29.6,
+     "p50": 32.6,
+     "p90": 35.5
     },
     "ros": {
-     "mean": 39.5,
-     "p10": 29.2,
-     "p90": 49.2,
-     "games_left": 54
+     "mean": 38.5,
+     "p10": 28.5,
+     "p90": 48.0,
+     "games_left": 53
     },
     "final": {
-     "mean": 63.5,
-     "p10": 53.2,
-     "p90": 73.2
+     "mean": 62.5,
+     "p10": 52.5,
+     "p90": 72.0
     },
     "luck": {
-     "expected_points": 24.2,
-     "net_points": -0.2,
+     "expected_points": 25.1,
+     "net_points": -1.1,
      "goals": {
       "obs": 11,
-      "expected": 11.8,
-      "shots": 91,
-      "sh_obs": 0.121,
-      "sh_expected": 0.13,
-      "percentile": 0.413
+      "expected": 12.4,
+      "shots": 92,
+      "sh_obs": 0.12,
+      "sh_expected": 0.134,
+      "percentile": 0.351
      },
      "assists": {
-      "shots": 218,
-      "sh_obs": 0.119,
-      "sh_expected": 0.113,
-      "percentile": 0.619,
+      "shots": 221,
+      "sh_obs": 0.118,
+      "sh_expected": 0.115,
+      "percentile": 0.551,
       "obs_goals": 26,
-      "expected_goals": 24.7
+      "expected_goals": 25.5
      },
-     "sh": 0.121,
+     "sh": 0.12,
      "sh_career": 0.1,
-     "g_minus_ixg": -1.8,
-     "oish": 0.119,
+     "g_minus_ixg": -2.4,
+     "oish": 0.118,
      "oish_career": 0.103,
      "toi": 16.7
     },
@@ -11824,57 +11830,57 @@
     "team": "LA",
     "slot": "D",
     "injury": null,
-    "gp": 28.0,
+    "gp": 29.0,
     "g": 3.0,
     "a": 14.0,
     "points": 17.0,
-    "pace": 51.0,
+    "pace": 49.2,
     "prior": {
      "p10": 40.9,
      "p50": 46.5,
      "p90": 52.2
     },
     "ros_prior": {
-     "p10": 27.3,
-     "p50": 31.0,
-     "p90": 34.8
+     "p10": 26.8,
+     "p50": 30.5,
+     "p90": 34.2
     },
     "ros": {
-     "mean": 33.5,
-     "p10": 21.2,
-     "p90": 44.0,
-     "games_left": 56
+     "mean": 31.7,
+     "p10": 20.1,
+     "p90": 41.7,
+     "games_left": 55
     },
     "final": {
-     "mean": 50.5,
-     "p10": 38.2,
-     "p90": 61.0
+     "mean": 48.7,
+     "p10": 37.1,
+     "p90": 58.7
     },
     "luck": {
-     "expected_points": 17.9,
-     "net_points": -0.9,
+     "expected_points": 17.3,
+     "net_points": -0.3,
      "goals": {
       "obs": 3,
       "expected": 2.8,
-      "shots": 48,
-      "sh_obs": 0.062,
-      "sh_expected": 0.057,
-      "percentile": 0.589
+      "shots": 49,
+      "sh_obs": 0.061,
+      "sh_expected": 0.056,
+      "percentile": 0.587
      },
      "assists": {
-      "shots": 257,
-      "sh_obs": 0.109,
-      "sh_expected": 0.118,
-      "percentile": 0.334,
-      "obs_goals": 28,
-      "expected_goals": 30.3
+      "shots": 270,
+      "sh_obs": 0.111,
+      "sh_expected": 0.115,
+      "percentile": 0.423,
+      "obs_goals": 30,
+      "expected_goals": 31.2
      },
-     "sh": 0.062,
+     "sh": 0.061,
      "sh_career": 0.045,
      "g_minus_ixg": 0.2,
-     "oish": 0.109,
+     "oish": 0.111,
      "oish_career": 0.117,
-     "toi": 20.1
+     "toi": 20.2
     },
     "verdict": "conforme"
    },
@@ -12237,68 +12243,6 @@
     "verdict": "chanceux"
    },
    {
-    "espn_id": 5103645,
-    "name": "Jackson Blake",
-    "pos": "RW",
-    "group": "F",
-    "team": "CAR",
-    "slot": "F",
-    "injury": null,
-    "gp": 30.0,
-    "g": 11.0,
-    "a": 19.0,
-    "points": 30.0,
-    "pace": 84.0,
-    "prior": {
-     "p10": 49.8,
-     "p50": 54.3,
-     "p90": 59.0
-    },
-    "ros_prior": {
-     "p10": 32.0,
-     "p50": 34.9,
-     "p90": 38.0
-    },
-    "ros": {
-     "mean": 46.0,
-     "p10": 34.1,
-     "p90": 57.4,
-     "games_left": 54
-    },
-    "final": {
-     "mean": 76.0,
-     "p10": 64.1,
-     "p90": 87.4
-    },
-    "luck": {
-     "expected_points": 31.4,
-     "net_points": -1.4,
-     "goals": {
-      "obs": 11,
-      "expected": 12.9,
-      "shots": 79,
-      "sh_obs": 0.139,
-      "sh_expected": 0.163,
-      "percentile": 0.296
-     },
-     "assists": {
-      "shots": 325,
-      "sh_obs": 0.129,
-      "sh_expected": 0.126,
-      "percentile": 0.576,
-      "obs_goals": 42,
-      "expected_goals": 41.0
-     },
-     "sh": 0.139,
-     "sh_career": 0.122,
-     "g_minus_ixg": -2.9,
-     "oish": 0.129,
-     "oish_career": 0.091,
-     "toi": 18.1
-    },
-    "verdict": "conforme"
-   },
-   {
     "espn_id": 2590852,
     "name": "J.T. Miller",
     "pos": "C",
@@ -12306,35 +12250,35 @@
     "team": "NYR",
     "slot": "F",
     "injury": null,
-    "gp": 31.0,
+    "gp": 32.0,
     "g": 9.0,
-    "a": 18.0,
-    "points": 27.0,
-    "pace": 73.2,
+    "a": 21.0,
+    "points": 30.0,
+    "pace": 78.8,
     "prior": {
      "p10": 67.4,
      "p50": 73.0,
      "p90": 78.4
     },
     "ros_prior": {
-     "p10": 42.5,
-     "p50": 46.0,
-     "p90": 49.5
+     "p10": 41.7,
+     "p50": 45.2,
+     "p90": 48.5
     },
     "ros": {
-     "mean": 48.3,
-     "p10": 35.8,
-     "p90": 60.3,
-     "games_left": 53
+     "mean": 48.4,
+     "p10": 35.9,
+     "p90": 60.4,
+     "games_left": 52
     },
     "final": {
-     "mean": 75.3,
-     "p10": 62.8,
-     "p90": 87.3
+     "mean": 78.4,
+     "p10": 65.9,
+     "p90": 90.4
     },
     "luck": {
-     "expected_points": 31.6,
-     "net_points": -4.6,
+     "expected_points": 32.7,
+     "net_points": -2.7,
      "goals": {
       "obs": 9,
       "expected": 12.3,
@@ -12344,21 +12288,83 @@
       "percentile": 0.152
      },
      "assists": {
-      "shots": 270,
-      "sh_obs": 0.133,
+      "shots": 277,
+      "sh_obs": 0.148,
       "sh_expected": 0.144,
-      "percentile": 0.322,
-      "obs_goals": 36,
-      "expected_goals": 38.8
+      "percentile": 0.577,
+      "obs_goals": 41,
+      "expected_goals": 40.0
      },
      "sh": 0.143,
      "sh_career": 0.148,
      "g_minus_ixg": -2.2,
-     "oish": 0.133,
+     "oish": 0.148,
      "oish_career": 0.114,
      "toi": 19.5
     },
-    "verdict": "malchanceux"
+    "verdict": "conforme"
+   },
+   {
+    "espn_id": 5103645,
+    "name": "Jackson Blake",
+    "pos": "RW",
+    "group": "F",
+    "team": "CAR",
+    "slot": "F",
+    "injury": null,
+    "gp": 31.0,
+    "g": 11.0,
+    "a": 20.0,
+    "points": 31.0,
+    "pace": 84.0,
+    "prior": {
+     "p10": 49.8,
+     "p50": 54.3,
+     "p90": 59.0
+    },
+    "ros_prior": {
+     "p10": 31.4,
+     "p50": 34.3,
+     "p90": 37.3
+    },
+    "ros": {
+     "mean": 45.3,
+     "p10": 33.6,
+     "p90": 56.5,
+     "games_left": 53
+    },
+    "final": {
+     "mean": 76.3,
+     "p10": 64.6,
+     "p90": 87.5
+    },
+    "luck": {
+     "expected_points": 32.4,
+     "net_points": -1.4,
+     "goals": {
+      "obs": 11,
+      "expected": 12.9,
+      "shots": 80,
+      "sh_obs": 0.138,
+      "sh_expected": 0.161,
+      "percentile": 0.291
+     },
+     "assists": {
+      "shots": 330,
+      "sh_obs": 0.13,
+      "sh_expected": 0.127,
+      "percentile": 0.583,
+      "obs_goals": 43,
+      "expected_goals": 41.8
+     },
+     "sh": 0.138,
+     "sh_career": 0.122,
+     "g_minus_ixg": -3.0,
+     "oish": 0.13,
+     "oish_career": 0.091,
+     "toi": 18.0
+    },
+    "verdict": "conforme"
    },
    {
     "espn_id": 3114736,
@@ -12430,59 +12436,59 @@
     "team": "SJ",
     "slot": "F",
     "injury": null,
-    "gp": 35.0,
-    "g": 11.0,
-    "a": 14.0,
-    "points": 25.0,
-    "pace": 60.0,
+    "gp": 36.0,
+    "g": 12.0,
+    "a": 15.0,
+    "points": 27.0,
+    "pace": 63.0,
     "prior": {
      "p10": 56.3,
      "p50": 68.1,
      "p90": 79.6
     },
     "ros_prior": {
-     "p10": 32.8,
-     "p50": 39.7,
-     "p90": 46.4
+     "p10": 32.2,
+     "p50": 38.9,
+     "p90": 45.5
     },
     "ros": {
-     "mean": 38.6,
-     "p10": 28.6,
-     "p90": 48.1,
-     "games_left": 49
+     "mean": 38.3,
+     "p10": 28.4,
+     "p90": 47.8,
+     "games_left": 48
     },
     "final": {
-     "mean": 63.6,
-     "p10": 53.6,
-     "p90": 73.1
+     "mean": 65.3,
+     "p10": 55.4,
+     "p90": 74.8
     },
     "luck": {
-     "expected_points": 29.0,
-     "net_points": -4.0,
+     "expected_points": 29.9,
+     "net_points": -2.9,
      "goals": {
-      "obs": 11,
-      "expected": 12.6,
-      "shots": 81,
-      "sh_obs": 0.136,
-      "sh_expected": 0.156,
-      "percentile": 0.322
+      "obs": 12,
+      "expected": 12.9,
+      "shots": 84,
+      "sh_obs": 0.143,
+      "sh_expected": 0.153,
+      "percentile": 0.408
      },
      "assists": {
-      "shots": 280,
-      "sh_obs": 0.107,
-      "sh_expected": 0.125,
-      "percentile": 0.181,
-      "obs_goals": 30,
-      "expected_goals": 35.1
+      "shots": 295,
+      "sh_obs": 0.112,
+      "sh_expected": 0.127,
+      "percentile": 0.224,
+      "obs_goals": 33,
+      "expected_goals": 37.4
      },
-     "sh": 0.136,
+     "sh": 0.143,
      "sh_career": 0.143,
-     "g_minus_ixg": -1.0,
-     "oish": 0.107,
+     "g_minus_ixg": -0.2,
+     "oish": 0.112,
      "oish_career": 0.111,
      "toi": 18.6
     },
-    "verdict": "malchanceux"
+    "verdict": "conforme"
    },
    {
     "espn_id": 4352750,
@@ -12492,55 +12498,55 @@
     "team": "CGY",
     "slot": "F",
     "injury": null,
-    "gp": 33.0,
+    "gp": 34.0,
     "g": 11.0,
     "a": 16.0,
     "points": 27.0,
-    "pace": 68.7,
+    "pace": 66.7,
     "prior": {
      "p10": 35.5,
      "p50": 38.7,
      "p90": 41.8
     },
     "ros_prior": {
-     "p10": 21.5,
-     "p50": 23.5,
-     "p90": 25.4
+     "p10": 21.1,
+     "p50": 23.0,
+     "p90": 24.9
     },
     "ros": {
-     "mean": 36.2,
-     "p10": 26.9,
-     "p90": 45.2,
-     "games_left": 51
+     "mean": 35.3,
+     "p10": 26.2,
+     "p90": 44.1,
+     "games_left": 50
     },
     "final": {
-     "mean": 63.2,
-     "p10": 53.9,
-     "p90": 72.2
+     "mean": 62.3,
+     "p10": 53.2,
+     "p90": 71.1
     },
     "luck": {
-     "expected_points": 32.4,
-     "net_points": -5.4,
+     "expected_points": 33.3,
+     "net_points": -6.3,
      "goals": {
       "obs": 11,
-      "expected": 12.1,
-      "shots": 89,
-      "sh_obs": 0.124,
-      "sh_expected": 0.136,
-      "percentile": 0.384
+      "expected": 12.4,
+      "shots": 92,
+      "sh_obs": 0.12,
+      "sh_expected": 0.134,
+      "percentile": 0.351
      },
      "assists": {
-      "shots": 232,
-      "sh_obs": 0.078,
-      "sh_expected": 0.099,
-      "percentile": 0.14,
+      "shots": 240,
+      "sh_obs": 0.075,
+      "sh_expected": 0.098,
+      "percentile": 0.113,
       "obs_goals": 18,
-      "expected_goals": 22.9
+      "expected_goals": 23.6
      },
-     "sh": 0.124,
+     "sh": 0.12,
      "sh_career": 0.12,
-     "g_minus_ixg": -0.9,
-     "oish": 0.078,
+     "g_minus_ixg": -1.2,
+     "oish": 0.075,
      "oish_career": 0.086,
      "toi": 18.9
     },
@@ -12616,55 +12622,55 @@
     "team": "NYI",
     "slot": "F",
     "injury": null,
-    "gp": 13.0,
+    "gp": 14.0,
     "g": 3.0,
     "a": 6.0,
     "points": 9.0,
-    "pace": 58.2,
+    "pace": 54.0,
     "prior": {
      "p10": 49.4,
      "p50": 56.0,
      "p90": 62.7
     },
     "ros_prior": {
-     "p10": 39.7,
-     "p50": 45.0,
-     "p90": 50.4
+     "p10": 38.9,
+     "p50": 44.1,
+     "p90": 49.4
     },
     "ros": {
-     "mean": 43.7,
-     "p10": 32.4,
-     "p90": 54.5,
-     "games_left": 53
+     "mean": 42.3,
+     "p10": 31.3,
+     "p90": 52.7,
+     "games_left": 52
     },
     "final": {
-     "mean": 52.7,
-     "p10": 41.4,
-     "p90": 63.5
+     "mean": 51.3,
+     "p10": 40.3,
+     "p90": 61.7
     },
     "luck": {
-     "expected_points": 11.2,
-     "net_points": -2.2,
+     "expected_points": 11.9,
+     "net_points": -2.9,
      "goals": {
       "obs": 3,
-      "expected": 4.7,
-      "shots": 33,
-      "sh_obs": 0.091,
-      "sh_expected": 0.143,
-      "percentile": 0.208
+      "expected": 5.2,
+      "shots": 37,
+      "sh_obs": 0.081,
+      "sh_expected": 0.141,
+      "percentile": 0.154
      },
      "assists": {
-      "shots": 100,
-      "sh_obs": 0.1,
-      "sh_expected": 0.107,
-      "percentile": 0.422,
+      "shots": 107,
+      "sh_obs": 0.093,
+      "sh_expected": 0.105,
+      "percentile": 0.364,
       "obs_goals": 10,
-      "expected_goals": 10.7
+      "expected_goals": 11.2
      },
-     "sh": 0.091,
+     "sh": 0.081,
      "sh_career": 0.105,
-     "g_minus_ixg": -1.7,
-     "oish": 0.1,
+     "g_minus_ixg": -2.2,
+     "oish": 0.093,
      "oish_career": 0.1,
      "toi": 17.8
     },
@@ -12926,57 +12932,57 @@
     "team": "PHI",
     "slot": "D",
     "injury": null,
-    "gp": 33.0,
+    "gp": 34.0,
     "g": 3.0,
-    "a": 15.0,
-    "points": 18.0,
-    "pace": 45.8,
+    "a": 16.0,
+    "points": 19.0,
+    "pace": 46.9,
     "prior": {
      "p10": 30.7,
      "p50": 35.1,
      "p90": 39.5
     },
     "ros_prior": {
-     "p10": 18.6,
-     "p50": 21.3,
-     "p90": 24.0
+     "p10": 18.3,
+     "p50": 20.9,
+     "p90": 23.5
     },
     "ros": {
-     "mean": 25.9,
-     "p10": 16.4,
-     "p90": 34.0,
-     "games_left": 51
+     "mean": 25.7,
+     "p10": 16.3,
+     "p90": 33.7,
+     "games_left": 50
     },
     "final": {
-     "mean": 43.9,
-     "p10": 34.4,
-     "p90": 52.0
+     "mean": 44.7,
+     "p10": 35.3,
+     "p90": 52.7
     },
     "luck": {
-     "expected_points": 18.8,
-     "net_points": -0.8,
+     "expected_points": 19.5,
+     "net_points": -0.5,
      "goals": {
       "obs": 3,
-      "expected": 3.7,
-      "shots": 44,
-      "sh_obs": 0.068,
-      "sh_expected": 0.084,
-      "percentile": 0.38
+      "expected": 3.8,
+      "shots": 45,
+      "sh_obs": 0.067,
+      "sh_expected": 0.085,
+      "percentile": 0.357
      },
      "assists": {
-      "shots": 265,
-      "sh_obs": 0.132,
-      "sh_expected": 0.133,
-      "percentile": 0.497,
-      "obs_goals": 35,
-      "expected_goals": 35.2
+      "shots": 275,
+      "sh_obs": 0.135,
+      "sh_expected": 0.132,
+      "percentile": 0.557,
+      "obs_goals": 37,
+      "expected_goals": 36.3
      },
-     "sh": 0.068,
+     "sh": 0.067,
      "sh_career": 0.064,
-     "g_minus_ixg": -0.6,
-     "oish": 0.132,
+     "g_minus_ixg": -0.7,
+     "oish": 0.135,
      "oish_career": 0.097,
-     "toi": 22.7
+     "toi": 22.6
     },
     "verdict": "conforme"
    },
@@ -13374,53 +13380,6 @@
    "verdict": "conforme"
   },
   {
-   "espn_id": 3114741,
-   "name": "Nikolaj Ehlers",
-   "pos": "LW",
-   "team": "CAR",
-   "owner": "EMs",
-   "mine": false,
-   "status": "OUT",
-   "type": "Lower Body",
-   "expected_return": "2026-12-13",
-   "out_for_season": false,
-   "games_missed": 1,
-   "ros": {
-    "mean": 47.8,
-    "p10": 35.4,
-    "p90": 59.7
-   },
-   "gp": 23.0,
-   "points": 22.0,
-   "luck": {
-    "expected_points": 21.7,
-    "net_points": 0.3,
-    "goals": {
-     "obs": 6,
-     "expected": 6.9,
-     "shots": 53,
-     "sh_obs": 0.113,
-     "sh_expected": 0.13,
-     "percentile": 0.377
-    },
-    "assists": {
-     "shots": 178,
-     "sh_obs": 0.152,
-     "sh_expected": 0.141,
-     "percentile": 0.671,
-     "obs_goals": 27,
-     "expected_goals": 25.0
-    },
-    "sh": 0.113,
-    "sh_career": 0.119,
-    "g_minus_ixg": 0.1,
-    "oish": 0.152,
-    "oish_career": 0.102,
-    "toi": 16.1
-   },
-   "verdict": "conforme"
-  },
-  {
    "espn_id": 3904177,
    "name": "Mackenzie Blackwood",
    "pos": "G",
@@ -13498,13 +13457,13 @@
    "mine": false,
    "status": "INJURY_RESERVE",
    "type": "Lower Body",
-   "expected_return": "2026-12-12",
+   "expected_return": "2026-12-18",
    "out_for_season": false,
-   "games_missed": 0,
+   "games_missed": 1,
    "ros": {
-    "mean": 40.0,
-    "p10": 29.6,
-    "p90": 49.9
+    "mean": 39.2,
+    "p10": 29.1,
+    "p90": 49.0
    },
    "gp": 22.0,
    "points": 18.0,
@@ -13735,7 +13694,7 @@
    "type": "Lower Body",
    "expected_return": "2026-12-27",
    "out_for_season": false,
-   "games_missed": 7,
+   "games_missed": 6,
    "ros": {
     "mean": 34.6,
     "p10": 25.6,
@@ -13874,13 +13833,13 @@
    "mine": false,
    "status": "INJURY_RESERVE",
    "type": "Impaired Vision",
-   "expected_return": "2026-12-12",
+   "expected_return": "2026-12-27",
    "out_for_season": false,
-   "games_missed": 0,
+   "games_missed": 5,
    "ros": {
-    "mean": 31.9,
-    "p10": 20.5,
-    "p90": 42.9
+    "mean": 28.7,
+    "p10": 18.5,
+    "p90": 38.6
    },
    "gp": 14.0,
    "points": 6.0,
@@ -13933,53 +13892,6 @@
    "points": 0,
    "luck": null,
    "verdict": "petit_echantillon"
-  },
-  {
-   "espn_id": 5291941,
-   "name": "Porter Martone",
-   "pos": "RW",
-   "team": "PHI",
-   "owner": "POGo",
-   "mine": false,
-   "status": "OUT",
-   "type": "Illness",
-   "expected_return": "2026-12-14",
-   "out_for_season": false,
-   "games_missed": 1,
-   "ros": {
-    "mean": 22.8,
-    "p10": 12.8,
-    "p90": 33.2
-   },
-   "gp": 32.0,
-   "points": 11.0,
-   "luck": {
-    "expected_points": 12.3,
-    "net_points": -1.3,
-    "goals": {
-     "obs": 4,
-     "expected": 6.0,
-     "shots": 51,
-     "sh_obs": 0.078,
-     "sh_expected": 0.117,
-     "percentile": 0.204
-    },
-    "assists": {
-     "shots": 163,
-     "sh_obs": 0.129,
-     "sh_expected": 0.116,
-     "percentile": 0.7,
-     "obs_goals": 21,
-     "expected_goals": 18.9
-    },
-    "sh": 0.078,
-    "sh_career": 0.125,
-    "g_minus_ixg": -2.1,
-    "oish": 0.129,
-    "oish_career": 0.17,
-    "toi": 14.2
-   },
-   "verdict": "conforme"
   },
   {
    "espn_id": 5833,
@@ -14157,52 +14069,6 @@
   "players": {
    "F": [
     {
-     "espn_id": 3120307,
-     "name": "Viktor Arvidsson",
-     "pos": "RW",
-     "team": "DET",
-     "status": "ACTIVE",
-     "expected_return": null,
-     "games_missed": null,
-     "pct_owned": 34.13,
-     "ros": {
-      "mean": 39.4,
-      "p10": 29.2,
-      "p90": 49.2
-     },
-     "gain": 17.4,
-     "p_better": 0.944,
-     "gp": 30.0,
-     "points": 20.0,
-     "luck": {
-      "expected_points": 26.8,
-      "net_points": -6.8,
-      "goals": {
-       "obs": 9,
-       "expected": 12.4,
-       "shots": 82,
-       "sh_obs": 0.11,
-       "sh_expected": 0.152,
-       "percentile": 0.146
-      },
-      "assists": {
-       "shots": 222,
-       "sh_obs": 0.086,
-       "sh_expected": 0.111,
-       "percentile": 0.108,
-       "obs_goals": 19,
-       "expected_goals": 24.8
-      },
-      "sh": 0.11,
-      "sh_career": 0.111,
-      "g_minus_ixg": -3.2,
-      "oish": 0.086,
-      "oish_career": 0.097,
-      "toi": 17.8
-     },
-     "verdict": "malchanceux"
-    },
-    {
      "espn_id": 4781553,
      "name": "Kent Johnson",
      "pos": "LW",
@@ -14210,7 +14076,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 50.95,
+     "pct_owned": 50.84,
      "ros": {
       "mean": 38.9,
       "p10": 28.8,
@@ -14249,6 +14115,52 @@
      "verdict": "conforme"
     },
     {
+     "espn_id": 3120307,
+     "name": "Viktor Arvidsson",
+     "pos": "RW",
+     "team": "DET",
+     "status": "ACTIVE",
+     "expected_return": null,
+     "games_missed": null,
+     "pct_owned": 33.97,
+     "ros": {
+      "mean": 38.6,
+      "p10": 28.6,
+      "p90": 48.1
+     },
+     "gain": 16.6,
+     "p_better": 0.938,
+     "gp": 31.0,
+     "points": 21.0,
+     "luck": {
+      "expected_points": 27.0,
+      "net_points": -6.0,
+      "goals": {
+       "obs": 9,
+       "expected": 12.6,
+       "shots": 83,
+       "sh_obs": 0.108,
+       "sh_expected": 0.152,
+       "percentile": 0.135
+      },
+      "assists": {
+       "shots": 232,
+       "sh_obs": 0.095,
+       "sh_expected": 0.114,
+       "percentile": 0.181,
+       "obs_goals": 22,
+       "expected_goals": 26.5
+      },
+      "sh": 0.108,
+      "sh_career": 0.111,
+      "g_minus_ixg": -3.4,
+      "oish": 0.095,
+      "oish_career": 0.097,
+      "toi": 17.8
+     },
+     "verdict": "malchanceux"
+    },
+    {
      "espn_id": 3852,
      "name": "Brad Marchand",
      "pos": "LW",
@@ -14256,7 +14168,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 60.5,
+     "pct_owned": 60.32,
      "ros": {
       "mean": 38.5,
       "p10": 28.5,
@@ -14302,7 +14214,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 55.39,
+     "pct_owned": 55.2,
      "ros": {
       "mean": 37.9,
       "p10": 28.1,
@@ -14341,98 +14253,6 @@
      "verdict": "conforme"
     },
     {
-     "espn_id": 5428,
-     "name": "Taylor Hall",
-     "pos": "LW",
-     "team": "CAR",
-     "status": "ACTIVE",
-     "expected_return": null,
-     "games_missed": null,
-     "pct_owned": 14.84,
-     "ros": {
-      "mean": 37.7,
-      "p10": 24.2,
-      "p90": 50.6
-     },
-     "gain": 15.7,
-     "p_better": 0.89,
-     "gp": 21.0,
-     "points": 16.0,
-     "luck": {
-      "expected_points": 19.9,
-      "net_points": -3.9,
-      "goals": {
-       "obs": 5,
-       "expected": 6.4,
-       "shots": 50,
-       "sh_obs": 0.1,
-       "sh_expected": 0.129,
-       "percentile": 0.287
-      },
-      "assists": {
-       "shots": 152,
-       "sh_obs": 0.092,
-       "sh_expected": 0.113,
-       "percentile": 0.212,
-       "obs_goals": 14,
-       "expected_goals": 17.2
-      },
-      "sh": 0.1,
-      "sh_career": 0.104,
-      "g_minus_ixg": -1.6,
-      "oish": 0.092,
-      "oish_career": 0.105,
-      "toi": 14.0
-     },
-     "verdict": "malchanceux"
-    },
-    {
-     "espn_id": 3114743,
-     "name": "Kevin Fiala",
-     "pos": "LW",
-     "team": "LA",
-     "status": "ACTIVE",
-     "expected_return": null,
-     "games_missed": null,
-     "pct_owned": 47.9,
-     "ros": {
-      "mean": 37.4,
-      "p10": 24.0,
-      "p90": 50.2
-     },
-     "gain": 15.4,
-     "p_better": 0.886,
-     "gp": 12.0,
-     "points": 7.0,
-     "luck": {
-      "expected_points": 7.1,
-      "net_points": -0.1,
-      "goals": {
-       "obs": 2,
-       "expected": 3.0,
-       "shots": 21,
-       "sh_obs": 0.095,
-       "sh_expected": 0.143,
-       "percentile": 0.29
-      },
-      "assists": {
-       "shots": 69,
-       "sh_obs": 0.116,
-       "sh_expected": 0.094,
-       "percentile": 0.737,
-       "obs_goals": 8,
-       "expected_goals": 6.5
-      },
-      "sh": 0.095,
-      "sh_career": 0.12,
-      "g_minus_ixg": -0.9,
-      "oish": 0.116,
-      "oish_career": 0.094,
-      "toi": 16.1
-     },
-     "verdict": "conforme"
-    },
-    {
      "espn_id": 2555315,
      "name": "Charlie Coyle",
      "pos": "C",
@@ -14440,7 +14260,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 47.54,
+     "pct_owned": 48.49,
      "ros": {
       "mean": 37.2,
       "p10": 23.9,
@@ -14486,7 +14306,7 @@
      "status": "DAY_TO_DAY",
      "expected_return": "2026-12-12",
      "games_missed": 0,
-     "pct_owned": 84.92,
+     "pct_owned": 84.79,
      "ros": {
       "mean": 36.9,
       "p10": 27.4,
@@ -14525,6 +14345,52 @@
      "verdict": "conforme"
     },
     {
+     "espn_id": 5428,
+     "name": "Taylor Hall",
+     "pos": "LW",
+     "team": "CAR",
+     "status": "ACTIVE",
+     "expected_return": null,
+     "games_missed": null,
+     "pct_owned": 14.63,
+     "ros": {
+      "mean": 36.9,
+      "p10": 23.7,
+      "p90": 49.6
+     },
+     "gain": 14.9,
+     "p_better": 0.88,
+     "gp": 22.0,
+     "points": 16.0,
+     "luck": {
+      "expected_points": 21.2,
+      "net_points": -5.2,
+      "goals": {
+       "obs": 5,
+       "expected": 7.0,
+       "shots": 52,
+       "sh_obs": 0.096,
+       "sh_expected": 0.135,
+       "percentile": 0.213
+      },
+      "assists": {
+       "shots": 154,
+       "sh_obs": 0.091,
+       "sh_expected": 0.117,
+       "percentile": 0.158,
+       "obs_goals": 14,
+       "expected_goals": 18.0
+      },
+      "sh": 0.096,
+      "sh_career": 0.104,
+      "g_minus_ixg": -2.2,
+      "oish": 0.091,
+      "oish_career": 0.105,
+      "toi": 14.0
+     },
+     "verdict": "malchanceux"
+    },
+    {
      "espn_id": 2562624,
      "name": "Ryan Nugent-Hopkins",
      "pos": "C",
@@ -14532,7 +14398,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 60.65,
+     "pct_owned": 60.46,
      "ros": {
       "mean": 36.1,
       "p10": 26.7,
@@ -14578,7 +14444,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 72.07,
+     "pct_owned": 72.14,
      "ros": {
       "mean": 35.9,
       "p10": 26.6,
@@ -14615,6 +14481,52 @@
       "toi": 17.7
      },
      "verdict": "conforme"
+    },
+    {
+     "espn_id": 3114743,
+     "name": "Kevin Fiala",
+     "pos": "LW",
+     "team": "LA",
+     "status": "ACTIVE",
+     "expected_return": null,
+     "games_missed": null,
+     "pct_owned": 47.68,
+     "ros": {
+      "mean": 35.9,
+      "p10": 23.1,
+      "p90": 48.3
+     },
+     "gain": 13.9,
+     "p_better": 0.868,
+     "gp": 13.0,
+     "points": 7.0,
+     "luck": {
+      "expected_points": 7.3,
+      "net_points": -0.3,
+      "goals": {
+       "obs": 2,
+       "expected": 3.0,
+       "shots": 23,
+       "sh_obs": 0.087,
+       "sh_expected": 0.132,
+       "percentile": 0.284
+      },
+      "assists": {
+       "shots": 78,
+       "sh_obs": 0.103,
+       "sh_expected": 0.088,
+       "percentile": 0.69,
+       "obs_goals": 8,
+       "expected_goals": 6.8
+      },
+      "sh": 0.087,
+      "sh_career": 0.12,
+      "g_minus_ixg": -0.9,
+      "oish": 0.103,
+      "oish_career": 0.094,
+      "toi": 16.2
+     },
+     "verdict": "conforme"
     }
    ],
    "D": [
@@ -14626,89 +14538,43 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 9.86,
+     "pct_owned": 9.43,
      "ros": {
-      "mean": 25.8,
-      "p10": 16.3,
-      "p90": 33.9
+      "mean": 25.2,
+      "p10": 16.0,
+      "p90": 33.1
      },
-     "gain": -4.9,
-     "p_better": 0.322,
-     "gp": 33.0,
+     "gain": -5.5,
+     "p_better": 0.3,
+     "gp": 34.0,
      "points": 16.0,
      "luck": {
-      "expected_points": 18.6,
-      "net_points": -2.6,
+      "expected_points": 19.2,
+      "net_points": -3.2,
       "goals": {
        "obs": 3,
        "expected": 3.8,
-       "shots": 49,
-       "sh_obs": 0.061,
-       "sh_expected": 0.077,
-       "percentile": 0.364
+       "shots": 50,
+       "sh_obs": 0.06,
+       "sh_expected": 0.076,
+       "percentile": 0.36
       },
       "assists": {
-       "shots": 271,
-       "sh_obs": 0.096,
+       "shots": 282,
+       "sh_obs": 0.092,
        "sh_expected": 0.109,
-       "percentile": 0.248,
+       "percentile": 0.184,
        "obs_goals": 26,
-       "expected_goals": 29.6
+       "expected_goals": 30.8
       },
-      "sh": 0.061,
+      "sh": 0.06,
       "sh_career": 0.08,
       "g_minus_ixg": -0.8,
-      "oish": 0.096,
+      "oish": 0.092,
       "oish_career": 0.097,
       "toi": 20.7
      },
-     "verdict": "conforme"
-    },
-    {
-     "espn_id": 5646,
-     "name": "Dmitry Orlov",
-     "pos": "D",
-     "team": "SJ",
-     "status": "ACTIVE",
-     "expected_return": null,
-     "games_missed": null,
-     "pct_owned": 27.9,
-     "ros": {
-      "mean": 24.5,
-      "p10": 14.2,
-      "p90": 33.3
-     },
-     "gain": -6.2,
-     "p_better": 0.287,
-     "gp": 35.0,
-     "points": 20.0,
-     "luck": {
-      "expected_points": 18.2,
-      "net_points": 1.8,
-      "goals": {
-       "obs": 3,
-       "expected": 2.4,
-       "shots": 40,
-       "sh_obs": 0.075,
-       "sh_expected": 0.059,
-       "percentile": 0.685
-      },
-      "assists": {
-       "shots": 291,
-       "sh_obs": 0.117,
-       "sh_expected": 0.109,
-       "percentile": 0.672,
-       "obs_goals": 34,
-       "expected_goals": 31.7
-      },
-      "sh": 0.075,
-      "sh_career": 0.059,
-      "g_minus_ixg": 0.8,
-      "oish": 0.117,
-      "oish_career": 0.105,
-      "toi": 17.6
-     },
-     "verdict": "conforme"
+     "verdict": "malchanceux"
     },
     {
      "espn_id": 4565225,
@@ -14718,7 +14584,7 @@
      "status": "INJURY_RESERVE",
      "expected_return": "2026-12-27",
      "games_missed": 3,
-     "pct_owned": 49.52,
+     "pct_owned": 49.46,
      "ros": {
       "mean": 23.9,
       "p10": 13.8,
@@ -14764,7 +14630,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 26.7,
+     "pct_owned": 26.58,
      "ros": {
       "mean": 23.9,
       "p10": 13.8,
@@ -14803,6 +14669,52 @@
      "verdict": "conforme"
     },
     {
+     "espn_id": 5646,
+     "name": "Dmitry Orlov",
+     "pos": "D",
+     "team": "SJ",
+     "status": "ACTIVE",
+     "expected_return": null,
+     "games_missed": null,
+     "pct_owned": 27.46,
+     "ros": {
+      "mean": 23.8,
+      "p10": 13.8,
+      "p90": 32.4
+     },
+     "gain": -6.9,
+     "p_better": 0.263,
+     "gp": 36.0,
+     "points": 20.0,
+     "luck": {
+      "expected_points": 18.6,
+      "net_points": 1.4,
+      "goals": {
+       "obs": 3,
+       "expected": 2.5,
+       "shots": 41,
+       "sh_obs": 0.073,
+       "sh_expected": 0.062,
+       "percentile": 0.645
+      },
+      "assists": {
+       "shots": 297,
+       "sh_obs": 0.114,
+       "sh_expected": 0.108,
+       "percentile": 0.642,
+       "obs_goals": 34,
+       "expected_goals": 32.2
+      },
+      "sh": 0.073,
+      "sh_career": 0.059,
+      "g_minus_ixg": 0.6,
+      "oish": 0.114,
+      "oish_career": 0.105,
+      "toi": 17.6
+     },
+     "verdict": "conforme"
+    },
+    {
      "espn_id": 3068087,
      "name": "Damon Severson",
      "pos": "D",
@@ -14810,7 +14722,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 5.38,
+     "pct_owned": 5.51,
      "ros": {
       "mean": 23.6,
       "p10": 13.7,
@@ -14858,7 +14770,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 95.13,
+     "pct_owned": 95.19,
      "ros": {
       "mean": 46.6,
       "p10": 34.7,
@@ -14879,7 +14791,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 94.69,
+     "pct_owned": 94.76,
      "ros": {
       "mean": 45.2,
       "p10": 33.7,
@@ -14900,7 +14812,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 79.31,
+     "pct_owned": 79.56,
      "ros": {
       "mean": 44.0,
       "p10": 32.2,
@@ -14921,7 +14833,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 88.08,
+     "pct_owned": 88.19,
      "ros": {
       "mean": 41.5,
       "p10": 29.6,
@@ -14942,7 +14854,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 71.37,
+     "pct_owned": 71.88,
      "ros": {
       "mean": 41.2,
       "p10": 29.5,
@@ -14960,38 +14872,38 @@
  },
  "standings": [
   {
-   "team_id": 4,
-   "abbrev": "NWA",
-   "name": "NWA",
-   "mine": false,
-   "points": 457.0,
-   "ros": 690.6,
-   "final": 1147.6,
-   "sd": 38.76,
-   "luck_points": 38.9,
-   "p10": 1097.9,
-   "p90": 1197.3,
-   "ros_p10": 640.9,
-   "ros_p90": 740.3,
-   "p_first": 0.364,
-   "delta_p_first_per_point": -0.00358
-  },
-  {
    "team_id": 5,
    "abbrev": "HC25",
    "name": "hubcad25",
    "mine": true,
-   "points": 424.0,
-   "ros": 719.4,
-   "final": 1143.4,
-   "sd": 41.48,
-   "luck_points": 2.9,
-   "p10": 1090.2,
-   "p90": 1196.6,
-   "ros_p10": 666.2,
-   "ros_p90": 772.6,
-   "p_first": 0.328,
-   "delta_p_first_per_point": 0.00714
+   "points": 434.0,
+   "ros": 717.1,
+   "final": 1151.1,
+   "sd": 41.33,
+   "luck_points": 7.6,
+   "p10": 1098.1,
+   "p90": 1204.1,
+   "ros_p10": 664.1,
+   "ros_p90": 770.1,
+   "p_first": 0.374,
+   "delta_p_first_per_point": 0.00747
+  },
+  {
+   "team_id": 4,
+   "abbrev": "NWA",
+   "name": "NWA",
+   "mine": false,
+   "points": 461.0,
+   "ros": 689.7,
+   "final": 1150.7,
+   "sd": 38.71,
+   "luck_points": 40.7,
+   "p10": 1101.1,
+   "p90": 1200.3,
+   "ros_p10": 640.1,
+   "ros_p90": 739.3,
+   "p_first": 0.361,
+   "delta_p_first_per_point": -0.00397
   },
   {
    "team_id": 9,
@@ -14999,50 +14911,50 @@
    "name": "Laurent's Lucrative Team",
    "mine": false,
    "points": 458.0,
-   "ros": 678.6,
-   "final": 1136.6,
-   "sd": 38.65,
+   "ros": 677.1,
+   "final": 1135.1,
+   "sd": 38.63,
    "luck_points": 40.9,
-   "p10": 1087.1,
-   "p90": 1186.1,
-   "ros_p10": 629.1,
-   "ros_p90": 728.1,
-   "p_first": 0.251,
-   "delta_p_first_per_point": -0.00268
+   "p10": 1085.6,
+   "p90": 1184.6,
+   "ros_p10": 627.6,
+   "ros_p90": 726.6,
+   "p_first": 0.211,
+   "delta_p_first_per_point": -0.0026
   },
   {
    "team_id": 7,
    "abbrev": "VFTH",
    "name": "Vincenzo for the win",
    "mine": false,
-   "points": 402.0,
-   "ros": 691.0,
-   "final": 1093.0,
-   "sd": 38.63,
+   "points": 404.0,
+   "ros": 691.6,
+   "final": 1095.6,
+   "sd": 38.61,
    "luck_points": 3.4,
-   "p10": 1043.5,
-   "p90": 1142.5,
-   "ros_p10": 641.5,
-   "ros_p90": 740.5,
-   "p_first": 0.041,
-   "delta_p_first_per_point": -0.00059
+   "p10": 1046.1,
+   "p90": 1145.1,
+   "ros_p10": 642.1,
+   "ros_p90": 741.1,
+   "p_first": 0.039,
+   "delta_p_first_per_point": -0.00063
   },
   {
    "team_id": 12,
    "abbrev": "RICo",
    "name": "Rico",
    "mine": false,
-   "points": 399.0,
-   "ros": 676.2,
-   "final": 1075.2,
-   "sd": 36.3,
-   "luck_points": 17.9,
-   "p10": 1028.7,
-   "p90": 1121.7,
-   "ros_p10": 629.7,
-   "ros_p90": 722.7,
+   "points": 406.0,
+   "ros": 672.8,
+   "final": 1078.8,
+   "sd": 36.15,
+   "luck_points": 19.6,
+   "p10": 1032.5,
+   "p90": 1125.1,
+   "ros_p10": 626.5,
+   "ros_p90": 719.1,
    "p_first": 0.013,
-   "delta_p_first_per_point": -0.00022
+   "delta_p_first_per_point": -0.00024
   },
   {
    "team_id": 2,
@@ -15050,32 +14962,32 @@
    "name": "Estrie Monsters",
    "mine": false,
    "points": 401.0,
-   "ros": 656.2,
-   "final": 1057.2,
-   "sd": 35.27,
-   "luck_points": -1.4,
-   "p10": 1012.0,
-   "p90": 1102.4,
-   "ros_p10": 611.0,
-   "ros_p90": 701.4,
-   "p_first": 0.003,
-   "delta_p_first_per_point": -7e-05
+   "ros": 654.5,
+   "final": 1055.5,
+   "sd": 35.15,
+   "luck_points": -1.5,
+   "p10": 1010.4,
+   "p90": 1100.6,
+   "ros_p10": 609.4,
+   "ros_p90": 699.6,
+   "p_first": 0.002,
+   "delta_p_first_per_point": -5e-05
   },
   {
    "team_id": 1,
    "abbrev": "GSP",
    "name": "GSP",
    "mine": false,
-   "points": 361.0,
-   "ros": 661.8,
-   "final": 1022.8,
-   "sd": 37.59,
-   "luck_points": 3.9,
-   "p10": 974.6,
-   "p90": 1071.0,
-   "ros_p10": 613.6,
-   "ros_p90": 710.0,
-   "p_first": 0.0,
+   "points": 369.0,
+   "ros": 660.5,
+   "final": 1029.5,
+   "sd": 37.56,
+   "luck_points": 5.7,
+   "p10": 981.4,
+   "p90": 1077.6,
+   "ros_p10": 612.4,
+   "ros_p90": 708.6,
+   "p_first": 0.001,
    "delta_p_first_per_point": -1e-05
   },
   {
@@ -15083,15 +14995,15 @@
    "abbrev": "GFF",
    "name": "Gucci Flip Flops",
    "mine": false,
-   "points": 366.0,
-   "ros": 640.8,
-   "final": 1006.8,
-   "sd": 35.51,
-   "luck_points": 10.5,
-   "p10": 961.3,
-   "p90": 1052.3,
-   "ros_p10": 595.3,
-   "ros_p90": 686.3,
+   "points": 367.0,
+   "ros": 637.0,
+   "final": 1004.0,
+   "sd": 35.3,
+   "luck_points": 10.7,
+   "p10": 958.8,
+   "p90": 1049.2,
+   "ros_p10": 591.8,
+   "ros_p90": 682.2,
    "p_first": 0.0,
    "delta_p_first_per_point": -0.0
   },
@@ -15100,15 +15012,15 @@
    "abbrev": "POGo",
    "name": "POGO",
    "mine": false,
-   "points": 350.0,
-   "ros": 589.0,
-   "final": 939.0,
-   "sd": 35.14,
-   "luck_points": 4.8,
-   "p10": 894.0,
-   "p90": 984.0,
-   "ros_p10": 544.0,
-   "ros_p90": 634.0,
+   "points": 354.0,
+   "ros": 585.6,
+   "final": 939.6,
+   "sd": 35.02,
+   "luck_points": 6.1,
+   "p10": 894.7,
+   "p90": 984.5,
+   "ros_p10": 540.7,
+   "ros_p90": 630.5,
    "p_first": 0.0,
    "delta_p_first_per_point": -0.0
   },
@@ -15118,14 +15030,14 @@
    "name": "Yan The Man",
    "mine": false,
    "points": 312.0,
-   "ros": 617.9,
-   "final": 929.9,
-   "sd": 35.24,
-   "luck_points": 12.1,
-   "p10": 884.7,
-   "p90": 975.1,
-   "ros_p10": 572.7,
-   "ros_p90": 663.1,
+   "ros": 613.6,
+   "final": 925.6,
+   "sd": 34.96,
+   "luck_points": 11.3,
+   "p10": 880.8,
+   "p90": 970.4,
+   "ros_p10": 568.8,
+   "ros_p90": 658.4,
    "p_first": 0.0,
    "delta_p_first_per_point": -0.0
   },
@@ -15135,14 +15047,14 @@
    "name": "Cuzo",
    "mine": false,
    "points": 303.0,
-   "ros": 619.2,
-   "final": 922.2,
-   "sd": 35.99,
-   "luck_points": 2.1,
-   "p10": 876.1,
-   "p90": 968.3,
-   "ros_p10": 573.1,
-   "ros_p90": 665.3,
+   "ros": 616.1,
+   "final": 919.1,
+   "sd": 35.81,
+   "luck_points": 1.6,
+   "p10": 873.2,
+   "p90": 965.0,
+   "ros_p10": 570.2,
+   "ros_p90": 662.0,
    "p_first": 0.0,
    "delta_p_first_per_point": -0.0
   },
@@ -15151,15 +15063,15 @@
    "abbrev": "Nl",
    "name": "Nickla",
    "mine": false,
-   "points": 312.0,
-   "ros": 592.7,
-   "final": 904.7,
-   "sd": 33.42,
-   "luck_points": -14.8,
-   "p10": 861.9,
-   "p90": 947.5,
-   "ros_p10": 549.9,
-   "ros_p90": 635.5,
+   "points": 317.0,
+   "ros": 591.3,
+   "final": 908.3,
+   "sd": 33.36,
+   "luck_points": -14.2,
+   "p10": 865.5,
+   "p90": 951.1,
+   "ros_p10": 548.5,
+   "ros_p90": 634.1,
    "p_first": 0.0,
    "delta_p_first_per_point": -0.0
   }
@@ -15852,7 +15764,6 @@
   "5080220": 67,
   "5080221": 51,
   "5080223": 57,
-  "5080225": 39,
   "5080227": 20,
   "5080230": 48,
   "5080232": 38,
@@ -15865,7 +15776,6 @@
   "5103647": 42,
   "5103702": 55,
   "5103714": 49,
-  "5103811": 46,
   "5103825": 72,
   "5104602": 33,
   "5104716": 24,
@@ -15938,6 +15848,7 @@
   "5216887": 24,
   "5216891": 50,
   "5216897": 92,
+  "5216900": 38,
   "5216901": 23,
   "5216907": 92,
   "5216913": 30,
@@ -15957,6 +15868,7 @@
   "5291952": 38,
   "5302535": 49,
   "5302558": 37,
+  "5302578": 35,
   "5310524": 65,
   "5334662": 12,
   "5342529": 92,
