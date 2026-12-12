@@ -1,13 +1,13 @@
 {
  "date": "2026-12-11",
- "updated": "2026-12-11T14:02:04-05:00",
+ "updated": "2026-12-11T21:22:30-05:00",
  "games": [
   {
    "id": 2026020510,
    "start": "2026-12-12T00:00:00Z",
    "away": "NYR",
    "home": "DET",
-   "state": "FUT",
+   "state": "LIVE",
    "goals": {
     "away": 2.909,
     "home": 3.073
@@ -18,7 +18,7 @@
    "start": "2026-12-12T00:00:00Z",
    "away": "CGY",
    "home": "PHI",
-   "state": "FUT",
+   "state": "LIVE",
    "goals": {
     "away": 2.504,
     "home": 3.425
@@ -29,7 +29,7 @@
    "start": "2026-12-12T00:00:00Z",
    "away": "NYI",
    "home": "CAR",
-   "state": "FUT",
+   "state": "LIVE",
    "goals": {
     "away": 2.341,
     "home": 4.217
@@ -48,7 +48,7 @@
   }
  ],
  "p_first": {
-  "now": 0.327,
+  "now": 0.328,
   "yesterday": 0.315,
   "history": [
    {
@@ -345,7 +345,7 @@
    },
    {
     "day": "2026-12-11",
-    "p_first": 0.327
+    "p_first": 0.328
    }
   ]
  },
@@ -398,7 +398,7 @@
    "name": "hubcad25",
    "mine": true,
    "points": 424.0,
-   "p_first": 0.327,
+   "p_first": 0.328,
    "delta_p_first_per_point": 0.00714,
    "final": 1143.4,
    "sd": 41.48,
@@ -537,10 +537,10 @@
    "name": "Rico",
    "mine": false,
    "points": 399.0,
-   "p_first": 0.014,
-   "delta_p_first_per_point": -0.00023,
-   "final": 1076.3,
-   "sd": 36.36,
+   "p_first": 0.013,
+   "delta_p_first_per_point": -0.00022,
+   "final": 1075.2,
+   "sd": 36.3,
    "expected_tonight": 4.5,
    "actual_tonight": null,
    "playing_tonight": 6,
@@ -631,10 +631,10 @@
    "name": "Estrie Monsters",
    "mine": false,
    "points": 401.0,
-   "p_first": 0.004,
+   "p_first": 0.003,
    "delta_p_first_per_point": -7e-05,
-   "final": 1058.1,
-   "sd": 35.31,
+   "final": 1057.2,
+   "sd": 35.27,
    "expected_tonight": 1.7,
    "actual_tonight": null,
    "playing_tonight": 2,
@@ -798,8 +798,8 @@
    "points": 350.0,
    "p_first": 0.0,
    "delta_p_first_per_point": -0.0,
-   "final": 939.5,
-   "sd": 35.17,
+   "final": 939.0,
+   "sd": 35.14,
    "expected_tonight": 4.1,
    "actual_tonight": null,
    "playing_tonight": 6,
@@ -960,8 +960,8 @@
    "points": 312.0,
    "p_first": 0.0,
    "delta_p_first_per_point": -0.0,
-   "final": 929.2,
-   "sd": 35.17,
+   "final": 929.9,
+   "sd": 35.24,
    "expected_tonight": 1.5,
    "actual_tonight": null,
    "playing_tonight": 3,
@@ -1015,8 +1015,8 @@
    "points": 303.0,
    "p_first": 0.0,
    "delta_p_first_per_point": -0.0,
-   "final": 924.3,
-   "sd": 36.14,
+   "final": 922.2,
+   "sd": 35.99,
    "expected_tonight": 2.2,
    "actual_tonight": null,
    "playing_tonight": 3,
@@ -1233,8 +1233,8 @@
     "abbrev": "RICo",
     "name": "Rico"
    },
-   "delta_p_first_per_point": -0.00023,
-   "threat": -0.00022
+   "delta_p_first_per_point": -0.00022,
+   "threat": -0.00021
   },
   {
    "espn_id": 2590852,
@@ -1253,8 +1253,8 @@
     "abbrev": "RICo",
     "name": "Rico"
    },
-   "delta_p_first_per_point": -0.00023,
-   "threat": -0.0002
+   "delta_p_first_per_point": -0.00022,
+   "threat": -0.00019
   },
   {
    "espn_id": 5149155,
@@ -1273,7 +1273,7 @@
     "abbrev": "RICo",
     "name": "Rico"
    },
-   "delta_p_first_per_point": -0.00023,
+   "delta_p_first_per_point": -0.00022,
    "threat": -0.00018
   },
   {
@@ -1293,7 +1293,7 @@
     "abbrev": "RICo",
     "name": "Rico"
    },
-   "delta_p_first_per_point": -0.00023,
+   "delta_p_first_per_point": -0.00022,
    "threat": -0.00015
   }
  ]
