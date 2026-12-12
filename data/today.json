@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "updated": "2026-12-11T23:02:02-05:00",
+ "updated": "2026-12-12T06:02:03-05:00",
  "games": [
   {
    "id": 2026020510,
@@ -40,7 +40,7 @@
    "start": "2026-12-12T03:00:00Z",
    "away": "LAK",
    "home": "SJS",
-   "state": "LIVE",
+   "state": "FINAL",
    "goals": {
     "away": 3.469,
     "home": 3.131
@@ -355,13 +355,13 @@
    "abbrev": "NWA",
    "name": "NWA",
    "mine": false,
-   "points": 457.0,
+   "points": 461.0,
    "p_first": 0.364,
    "delta_p_first_per_point": -0.00358,
    "final": 1147.6,
    "sd": 38.76,
    "expected_tonight": 2.0,
-   "actual_tonight": 2,
+   "actual_tonight": 4,
    "playing_tonight": 2,
    "players": [
     {
@@ -387,7 +387,7 @@
      "opp": "LAK",
      "start": "2026-12-12T03:00:00Z",
      "expected": 0.65,
-     "actual": null,
+     "actual": 2,
      "p_start": null
     }
    ]
@@ -397,13 +397,13 @@
    "abbrev": "HC25",
    "name": "hubcad25",
    "mine": true,
-   "points": 424.0,
+   "points": 434.0,
    "p_first": 0.328,
    "delta_p_first_per_point": 0.00714,
    "final": 1143.4,
    "sd": 41.48,
    "expected_tonight": 4.9,
-   "actual_tonight": 8,
+   "actual_tonight": 10,
    "playing_tonight": 5,
    "players": [
     {
@@ -468,7 +468,7 @@
      "opp": "@SJS",
      "start": "2026-12-12T03:00:00Z",
      "expected": 1.32,
-     "actual": null,
+     "actual": 2,
      "p_start": null
     }
    ]
@@ -507,7 +507,7 @@
    "abbrev": "VFTH",
    "name": "Vincenzo for the win",
    "mine": false,
-   "points": 402.0,
+   "points": 404.0,
    "p_first": 0.041,
    "delta_p_first_per_point": -0.00059,
    "final": 1093.0,
@@ -536,13 +536,13 @@
    "abbrev": "RICo",
    "name": "Rico",
    "mine": false,
-   "points": 399.0,
+   "points": 406.0,
    "p_first": 0.013,
    "delta_p_first_per_point": -0.00022,
    "final": 1075.2,
    "sd": 36.3,
    "expected_tonight": 4.5,
-   "actual_tonight": 5,
+   "actual_tonight": 7,
    "playing_tonight": 6,
    "players": [
     {
@@ -620,7 +620,7 @@
      "opp": "LAK",
      "start": "2026-12-12T03:00:00Z",
      "expected": 0.8,
-     "actual": null,
+     "actual": 2,
      "p_start": null
     }
    ]
@@ -668,11 +668,79 @@
    ]
   },
   {
+   "team_id": 1,
+   "abbrev": "GSP",
+   "name": "GSP",
+   "mine": false,
+   "points": 369.0,
+   "p_first": 0.0,
+   "delta_p_first_per_point": -1e-05,
+   "final": 1022.8,
+   "sd": 37.59,
+   "expected_tonight": 4.2,
+   "actual_tonight": 8,
+   "playing_tonight": 4,
+   "players": [
+    {
+     "espn_id": 4697385,
+     "nhl_id": 8482078,
+     "name": "Lucas Raymond",
+     "pos": "LW",
+     "team": "DET",
+     "game_id": 2026020510,
+     "opp": "NYR",
+     "start": "2026-12-12T00:00:00Z",
+     "expected": 1.01,
+     "actual": 3,
+     "p_start": null
+    },
+    {
+     "espn_id": 3900169,
+     "nhl_id": 8478439,
+     "name": "Travis Konecny",
+     "pos": "RW",
+     "team": "PHI",
+     "game_id": 2026020511,
+     "opp": "CGY",
+     "start": "2026-12-12T00:00:00Z",
+     "expected": 0.91,
+     "actual": 0,
+     "p_start": null
+    },
+    {
+     "espn_id": 5206628,
+     "nhl_id": 8484801,
+     "name": "Macklin Celebrini",
+     "pos": "C",
+     "team": "SJS",
+     "game_id": 2026020513,
+     "opp": "LAK",
+     "start": "2026-12-12T03:00:00Z",
+     "expected": 1.36,
+     "actual": 3,
+     "p_start": null
+    },
+    {
+     "espn_id": 3114802,
+     "nhl_id": 8477960,
+     "name": "Adrian Kempe",
+     "pos": "RW",
+     "team": "LAK",
+     "game_id": 2026020513,
+     "opp": "@SJS",
+     "start": "2026-12-12T03:00:00Z",
+     "expected": 0.91,
+     "actual": 2,
+     "p_start": null
+    }
+   ]
+  },
+  {
    "team_id": 11,
    "abbrev": "GFF",
    "name": "Gucci Flip Flops",
    "mine": false,
-   "points": 366.0,
+   "points": 367.0,
    "p_first": 0.0,
    "delta_p_first_per_point": -0.0,
    "final": 1006.8,
@@ -717,75 +785,7 @@
      "opp": "@SJS",
      "start": "2026-12-12T03:00:00Z",
      "expected": 0.64,
-     "actual": null,
-     "p_start": null
-    }
-   ]
-  },
-  {
-   "team_id": 1,
-   "abbrev": "GSP",
-   "name": "GSP",
-   "mine": false,
-   "points": 361.0,
-   "p_first": 0.0,
-   "delta_p_first_per_point": -1e-05,
-   "final": 1022.8,
-   "sd": 37.59,
-   "expected_tonight": 4.2,
-   "actual_tonight": 3,
-   "playing_tonight": 4,
-   "players": [
-    {
-     "espn_id": 4697385,
-     "nhl_id": 8482078,
-     "name": "Lucas Raymond",
-     "pos": "LW",
-     "team": "DET",
-     "game_id": 2026020510,
-     "opp": "NYR",
-     "start": "2026-12-12T00:00:00Z",
-     "expected": 1.01,
-     "actual": 3,
-     "p_start": null
-    },
-    {
-     "espn_id": 3900169,
-     "nhl_id": 8478439,
-     "name": "Travis Konecny",
-     "pos": "RW",
-     "team": "PHI",
-     "game_id": 2026020511,
-     "opp": "CGY",
-     "start": "2026-12-12T00:00:00Z",
-     "expected": 0.91,
      "actual": 0,
-     "p_start": null
-    },
-    {
-     "espn_id": 5206628,
-     "nhl_id": 8484801,
-     "name": "Macklin Celebrini",
-     "pos": "C",
-     "team": "SJS",
-     "game_id": 2026020513,
-     "opp": "LAK",
-     "start": "2026-12-12T03:00:00Z",
-     "expected": 1.36,
-     "actual": null,
-     "p_start": null
-    },
-    {
-     "espn_id": 3114802,
-     "nhl_id": 8477960,
-     "name": "Adrian Kempe",
-     "pos": "RW",
-     "team": "LAK",
-     "game_id": 2026020513,
-     "opp": "@SJS",
-     "start": "2026-12-12T03:00:00Z",
-     "expected": 0.91,
-     "actual": null,
      "p_start": null
     }
    ]
@@ -795,13 +795,13 @@
    "abbrev": "POGo",
    "name": "POGO",
    "mine": false,
-   "points": 350.0,
+   "points": 354.0,
    "p_first": 0.0,
    "delta_p_first_per_point": -0.0,
    "final": 939.0,
    "sd": 35.14,
    "expected_tonight": 4.1,
-   "actual_tonight": 3,
+   "actual_tonight": 4,
    "playing_tonight": 6,
    "players": [
     {
@@ -879,7 +879,7 @@
      "opp": "LAK",
      "start": "2026-12-12T03:00:00Z",
      "expected": 0.53,
-     "actual": null,
+     "actual": 1,
      "p_start": null
     }
    ]
@@ -889,13 +889,13 @@
    "abbrev": "Nl",
    "name": "Nickla",
    "mine": false,
-   "points": 312.0,
+   "points": 317.0,
    "p_first": 0.0,
    "delta_p_first_per_point": -0.0,
    "final": 904.7,
    "sd": 33.42,
    "expected_tonight": 2.5,
-   "actual_tonight": 2,
+   "actual_tonight": 5,
    "playing_tonight": 4,
    "players": [
     {
@@ -934,7 +934,7 @@
      "opp": "@SJS",
      "start": "2026-12-12T03:00:00Z",
      "expected": 0.77,
-     "actual": null,
+     "actual": 2,
      "p_start": null
     },
     {
@@ -947,7 +947,7 @@
      "opp": "LAK",
      "start": "2026-12-12T03:00:00Z",
      "expected": 0.23,
-     "actual": null,
+     "actual": 1,
      "p_start": null
     }
    ]
@@ -1057,7 +1057,7 @@
      "opp": "@SJS",
      "start": "2026-12-12T03:00:00Z",
      "expected": 0.69,
-     "actual": null,
+     "actual": 0,
      "p_start": null
     }
    ]
@@ -1130,7 +1130,7 @@
    "opp": "@SJS",
    "start": "2026-12-12T03:00:00Z",
    "expected": 1.32,
-   "actual": null,
+   "actual": 2,
    "p_start": null,
    "injury": null
   }
@@ -1166,7 +1166,7 @@
    "opp": "LAK",
    "start": "2026-12-12T03:00:00Z",
    "expected": 0.65,
-   "actual": null,
+   "actual": 2,
    "p_start": null,
    "owner": {
     "team_id": 4,
@@ -1266,7 +1266,7 @@
    "opp": "LAK",
    "start": "2026-12-12T03:00:00Z",
    "expected": 0.8,
-   "actual": null,
+   "actual": 2,
    "p_start": null,
    "owner": {
     "team_id": 12,
