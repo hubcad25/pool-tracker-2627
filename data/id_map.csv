@@ -1091,7 +1091,7 @@ espn_id,nhl_id,canonical_id,name,method
 4755758,,,Ondrej Pavel,unmatched
 4755761,,,Jake Livingstone,unmatched
 4775334,,,Vladislav Provolnev,unmatched
-4781548,,,Erik Portillo,unmatched
+4781548,8481707,,Erik Portillo,name
 4781550,8483565,nick_blankenburg,Nick Blankenburg,name
 4781552,8482665,matty_beniers,Matty Beniers,name
 4781553,8482660,kent_johnson,Kent Johnson,name
@@ -1364,6 +1364,7 @@ espn_id,nhl_id,canonical_id,name,method
 5149227,,andrew_cristall,Andrew Cristall,unmatched
 5149228,,,Trey Augustine,unmatched
 5149229,,,Andrew Gibson,unmatched
+5149230,,felix_nilsson,Felix Nilsson,unmatched
 5149231,8484390,roman_kantserov,Roman Kantserov,name
 5149232,,maxim_strbak,Maxim Strbak,unmatched
 5149233,,,Kalan Lind,unmatched
