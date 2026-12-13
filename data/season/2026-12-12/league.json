@@ -384,7 +384,7 @@
      "pro_team": "TB",
      "injury_status": "OUT",
      "injury_type": "Upper Body",
-     "expected_return": "2026-12-13",
+     "expected_return": "2026-12-15",
      "out_for_season": false,
      "slot": "F"
     },
@@ -1133,9 +1133,9 @@
      "name": "Kirill Kaprizov",
      "pos": "LW",
      "pro_team": "MIN",
-     "injury_status": "ACTIVE",
-     "injury_type": null,
-     "expected_return": null,
+     "injury_status": "INJURY_RESERVE",
+     "injury_type": "Lower Body",
+     "expected_return": "2026-12-19",
      "out_for_season": false,
      "slot": "F"
     },
@@ -1547,9 +1547,9 @@
      "name": "Robert Thomas",
      "pos": "C",
      "pro_team": "STL",
-     "injury_status": "DAY_TO_DAY",
+     "injury_status": "OUT",
      "injury_type": "Lower Body",
-     "expected_return": "2026-12-12",
+     "expected_return": "2026-12-13",
      "out_for_season": false,
      "slot": "F"
     },
@@ -1580,9 +1580,9 @@
      "name": "Elias Pettersson",
      "pos": "C",
      "pro_team": "VAN",
-     "injury_status": "INJURY_RESERVE",
-     "injury_type": "Upper Body",
-     "expected_return": "2026-12-26",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "expected_return": null,
      "out_for_season": false,
      "slot": "F"
     },
@@ -1822,7 +1822,7 @@
      "pro_team": "WSH",
      "injury_status": "INJURY_RESERVE",
      "injury_type": "Upper Body",
-     "expected_return": "2026-12-12",
+     "expected_return": "2026-12-15",
      "out_for_season": false,
      "slot": "F"
     },
@@ -2082,7 +2082,7 @@
      "pro_team": "COL",
      "injury_status": "INJURY_RESERVE",
      "injury_type": "Lower Body",
-     "expected_return": "2027-02-13",
+     "expected_return": "2026-12-31",
      "out_for_season": false,
      "slot": "IR"
     },
@@ -2126,7 +2126,7 @@
      "pro_team": "TB",
      "injury_status": "INJURY_RESERVE",
      "injury_type": "Lower Body",
-     "expected_return": "2026-12-13",
+     "expected_return": "2026-12-15",
      "out_for_season": false,
      "slot": "F"
     },

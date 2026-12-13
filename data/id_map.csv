@@ -556,6 +556,7 @@ espn_id,nhl_id,canonical_id,name,method
 3942030,8478502,dennis_gilbert,Dennis Gilbert,name
 3942033,8478854,ryan_shea,Ryan Shea,name
 3942043,8478891,mason_appleton,Mason Appleton,name
+3942058,,anthony_richard,Anthony Richard,unmatched
 3942061,8478438,tommy_novak,Tommy Novak,name
 3942064,8478851,alexandre_carrier,Alexandre Carrier,name
 3942065,8478872,karel_vejmelka,Karel Vejmelka,name
@@ -852,7 +853,7 @@ espn_id,nhl_id,canonical_id,name,method
 4419679,8481043,cole_koepke,Cole Koepke,name
 4419682,8480220,noah_cates,Noah Cates,name
 4419696,8484305,zach_metsa,Zach Metsa,name
-4419724,,jordan_harris,Jordan Harris,unmatched
+4419724,8480887,jordan_harris,Jordan Harris,name
 4419736,,,Jack Dugan,unmatched
 4419752,,josh_dunne,Josh Dunne,unmatched
 4419766,,reilly_walsh,Reilly Walsh,unmatched
