@@ -69,7 +69,7 @@
      "pro_team": "WSH",
      "injury_status": "INJURY_RESERVE",
      "injury_type": "Upper Body",
-     "expected_return": "2026-12-07",
+     "expected_return": "2026-12-15",
      "out_for_season": false,
      "slot": "D"
     },
@@ -78,9 +78,9 @@
      "name": "Travis Konecny",
      "pos": "RW",
      "pro_team": "PHI",
-     "injury_status": "ACTIVE",
-     "injury_type": null,
-     "expected_return": null,
+     "injury_status": "DAY_TO_DAY",
+     "injury_type": "Illness",
+     "expected_return": "2026-12-14",
      "out_for_season": false,
      "slot": "F"
     },
@@ -798,7 +798,7 @@
      "pro_team": "NJ",
      "injury_status": "INJURY_RESERVE",
      "injury_type": "Face",
-     "expected_return": "2026-12-09",
+     "expected_return": "2026-12-15",
      "out_for_season": false,
      "slot": "F"
     },
@@ -1547,9 +1547,9 @@
      "name": "Robert Thomas",
      "pos": "C",
      "pro_team": "STL",
-     "injury_status": "DAY_TO_DAY",
-     "injury_type": "Lower Body",
-     "expected_return": "2026-12-13",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "expected_return": null,
      "out_for_season": false,
      "slot": "F"
     },
