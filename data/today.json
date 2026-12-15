@@ -1,6 +1,6 @@
 {
  "date": "2026-12-15",
- "updated": "2026-12-15T01:30:22-05:00",
+ "updated": "2026-12-15T04:02:06-05:00",
  "games": [
   {
    "id": 2026020536,
@@ -448,7 +448,7 @@
    "abbrev": "HC25",
    "name": "hubcad25",
    "mine": true,
-   "points": 441.0,
+   "points": 445.0,
    "p_first": 0.313,
    "delta_p_first_per_point": 0.00742,
    "final": 1132.7,
@@ -557,9 +557,9 @@
      "game_id": 2026020541,
      "opp": "CAR",
      "start": "2026-12-16T00:00:00Z",
-     "expected": 0.28,
+     "expected": 0.29,
      "actual": null,
-     "p_start": 0.392
+     "p_start": 0.395
     },
     {
      "espn_id": 3891952,
@@ -646,7 +646,7 @@
    "abbrev": "NWA",
    "name": "NWA",
    "mine": false,
-   "points": 470.0,
+   "points": 474.0,
    "p_first": 0.292,
    "delta_p_first_per_point": -0.00294,
    "final": 1131.8,
@@ -740,7 +740,7 @@
    "abbrev": "LLT",
    "name": "Laurent's Lucrative Team",
    "mine": false,
-   "points": 469.0,
+   "points": 475.0,
    "p_first": 0.249,
    "delta_p_first_per_point": -0.00258,
    "final": 1127.3,
@@ -886,7 +886,7 @@
    "abbrev": "RICo",
    "name": "Rico",
    "mine": false,
-   "points": 420.0,
+   "points": 424.0,
    "p_first": 0.096,
    "delta_p_first_per_point": -0.0012,
    "final": 1104.5,
@@ -1045,7 +1045,7 @@
    "abbrev": "VFTH",
    "name": "Vincenzo for the win",
    "mine": false,
-   "points": 418.0,
+   "points": 425.0,
    "p_first": 0.048,
    "delta_p_first_per_point": -0.00066,
    "final": 1089.0,
@@ -1065,7 +1065,7 @@
      "start": "2026-12-16T00:00:00Z",
      "expected": 0.99,
      "actual": null,
-     "p_start": 0.655
+     "p_start": 0.654
     },
     {
      "espn_id": 3041970,
@@ -1230,7 +1230,7 @@
    "abbrev": "EMs",
    "name": "Estrie Monsters",
    "mine": false,
-   "points": 414.0,
+   "points": 418.0,
    "p_first": 0.003,
    "delta_p_first_per_point": -5e-05,
    "final": 1048.8,
@@ -1339,7 +1339,7 @@
      "game_id": 2026020544,
      "opp": "@MIN",
      "start": "2026-12-16T01:00:00Z",
-     "expected": 0.45,
+     "expected": 0.44,
      "actual": null,
      "p_start": null
     },
@@ -1402,7 +1402,7 @@
    "abbrev": "GSP",
    "name": "GSP",
    "mine": false,
-   "points": 383.0,
+   "points": 385.0,
    "p_first": 0.001,
    "delta_p_first_per_point": -2e-05,
    "final": 1027.0,
@@ -1420,9 +1420,9 @@
      "game_id": 2026020536,
      "opp": "FLA",
      "start": "2026-12-16T00:00:00Z",
-     "expected": 0.92,
+     "expected": 0.93,
      "actual": null,
-     "p_start": 0.809
+     "p_start": 0.814
     },
     {
      "espn_id": 4874919,
@@ -1574,7 +1574,7 @@
    "abbrev": "GFF",
    "name": "Gucci Flip Flops",
    "mine": false,
-   "points": 380.0,
+   "points": 384.0,
    "p_first": 0.0,
    "delta_p_first_per_point": -0.0,
    "final": 1001.2,
@@ -1777,9 +1777,9 @@
      "game_id": 2026020541,
      "opp": "@CBJ",
      "start": "2026-12-16T00:00:00Z",
-     "expected": 0.52,
+     "expected": 0.53,
      "actual": null,
-     "p_start": 0.345
+     "p_start": 0.346
     },
     {
      "espn_id": 4352770,
@@ -1892,7 +1892,7 @@
    "abbrev": "Nl",
    "name": "Nickla",
    "mine": false,
-   "points": 331.0,
+   "points": 333.0,
    "p_first": 0.0,
    "delta_p_first_per_point": -0.0,
    "final": 910.6,
@@ -2064,7 +2064,7 @@
    "abbrev": "IGm",
    "name": "Yan The Man",
    "mine": false,
-   "points": 322.0,
+   "points": 325.0,
    "p_first": 0.0,
    "delta_p_first_per_point": -0.0,
    "final": 918.3,
@@ -2184,7 +2184,7 @@
    "abbrev": "AC",
    "name": "Cuzo",
    "mine": false,
-   "points": 313.0,
+   "points": 320.0,
    "p_first": 0.0,
    "delta_p_first_per_point": -0.0,
    "final": 912.5,
@@ -2321,7 +2321,7 @@
      "start": "2026-12-16T02:30:00Z",
      "expected": 0.84,
      "actual": null,
-     "p_start": 0.79
+     "p_start": 0.786
     }
    ]
   }
@@ -2434,9 +2434,9 @@
    "game_id": 2026020541,
    "opp": "CAR",
    "start": "2026-12-16T00:00:00Z",
-   "expected": 0.28,
+   "expected": 0.29,
    "actual": null,
-   "p_start": 0.392,
+   "p_start": 0.395,
    "injury": null
   },
   {
