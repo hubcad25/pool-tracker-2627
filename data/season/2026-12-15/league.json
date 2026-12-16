@@ -4,8 +4,8 @@
    "team_id": 1,
    "abbrev": "GSP",
    "name": "GSP",
-   "points": 383.0,
-   "acquisitions": 1,
+   "points": 385.0,
+   "acquisitions": 2,
    "roster": [
     {
      "espn_id": 5206628,
@@ -69,7 +69,7 @@
      "pro_team": "WSH",
      "injury_status": "INJURY_RESERVE",
      "injury_type": "Upper Body",
-     "expected_return": "2026-12-15",
+     "expected_return": "2026-12-17",
      "out_for_season": false,
      "slot": "D"
     },
@@ -189,7 +189,7 @@
    "team_id": 2,
    "abbrev": "EMs",
    "name": "Estrie Monsters",
-   "points": 414.0,
+   "points": 418.0,
    "acquisitions": 3,
    "roster": [
     {
@@ -374,7 +374,7 @@
    "team_id": 3,
    "abbrev": "AC",
    "name": "Cuzo",
-   "points": 313.0,
+   "points": 320.0,
    "acquisitions": 3,
    "roster": [
     {
@@ -382,9 +382,9 @@
      "name": "Nikita Kucherov",
      "pos": "RW",
      "pro_team": "TB",
-     "injury_status": "DAY_TO_DAY",
+     "injury_status": "OUT",
      "injury_type": "Upper Body",
-     "expected_return": "2026-12-15",
+     "expected_return": "2026-12-17",
      "out_for_season": false,
      "slot": "F"
     },
@@ -492,9 +492,9 @@
      "name": "Quinton Byfield",
      "pos": "C",
      "pro_team": "LA",
-     "injury_status": "DAY_TO_DAY",
-     "injury_type": "Lower Body",
-     "expected_return": "2026-12-15",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "expected_return": null,
      "out_for_season": false,
      "slot": "F"
     },
@@ -559,7 +559,7 @@
    "team_id": 4,
    "abbrev": "NWA",
    "name": "NWA",
-   "points": 470.0,
+   "points": 474.0,
    "acquisitions": 2,
    "roster": [
     {
@@ -744,7 +744,7 @@
    "team_id": 5,
    "abbrev": "HC25",
    "name": "hubcad25",
-   "points": 441.0,
+   "points": 445.0,
    "acquisitions": 3,
    "roster": [
     {
@@ -796,9 +796,9 @@
      "name": "Jesper Bratt",
      "pos": "RW",
      "pro_team": "NJ",
-     "injury_status": "INJURY_RESERVE",
-     "injury_type": "Face",
-     "expected_return": "2026-12-15",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "expected_return": null,
      "out_for_season": false,
      "slot": "F"
     },
@@ -1025,7 +1025,7 @@
      "name": "Porter Martone",
      "pos": "RW",
      "pro_team": "PHI",
-     "injury_status": "OUT",
+     "injury_status": "DAY_TO_DAY",
      "injury_type": "Illness",
      "expected_return": "2026-12-16",
      "out_for_season": false,
@@ -1125,7 +1125,7 @@
    "team_id": 7,
    "abbrev": "VFTH",
    "name": "Vincenzo for the win",
-   "points": 418.0,
+   "points": 425.0,
    "acquisitions": 3,
    "roster": [
     {
@@ -1310,7 +1310,7 @@
    "team_id": 8,
    "abbrev": "Nl",
    "name": "Nickla",
-   "points": 331.0,
+   "points": 333.0,
    "acquisitions": 3,
    "roster": [
     {
@@ -1495,7 +1495,7 @@
    "team_id": 9,
    "abbrev": "LLT",
    "name": "Laurent's Lucrative Team",
-   "points": 469.0,
+   "points": 475.0,
    "acquisitions": 3,
    "roster": [
     {
@@ -1547,9 +1547,9 @@
      "name": "Robert Thomas",
      "pos": "C",
      "pro_team": "STL",
-     "injury_status": "ACTIVE",
-     "injury_type": null,
-     "expected_return": null,
+     "injury_status": "OUT",
+     "injury_type": "Lower Body",
+     "expected_return": "2026-12-17",
      "out_for_season": false,
      "slot": "F"
     },
@@ -1680,7 +1680,7 @@
    "team_id": 10,
    "abbrev": "IGm",
    "name": "Yan The Man",
-   "points": 322.0,
+   "points": 325.0,
    "acquisitions": 2,
    "roster": [
     {
@@ -1710,9 +1710,9 @@
      "name": "Andrei Vasilevskiy",
      "pos": "G",
      "pro_team": "TB",
-     "injury_status": "ACTIVE",
-     "injury_type": null,
-     "expected_return": null,
+     "injury_status": "DAY_TO_DAY",
+     "injury_type": "Undisclosed",
+     "expected_return": "2026-12-17",
      "out_for_season": false,
      "slot": "G"
     },
@@ -1756,7 +1756,7 @@
      "pro_team": "EDM",
      "injury_status": "INJURY_RESERVE",
      "injury_type": "Impaired Vision",
-     "expected_return": "2026-12-27",
+     "expected_return": "2027-01-02",
      "out_for_season": false,
      "slot": "F"
     },
@@ -1822,7 +1822,7 @@
      "pro_team": "WSH",
      "injury_status": "INJURY_RESERVE",
      "injury_type": "Upper Body",
-     "expected_return": "2026-12-15",
+     "expected_return": "2026-12-17",
      "out_for_season": false,
      "slot": "F"
     },
@@ -1887,7 +1887,7 @@
    "team_id": 11,
    "abbrev": "GFF",
    "name": "Gucci Flip Flops",
-   "points": 380.0,
+   "points": 384.0,
    "acquisitions": 1,
    "roster": [
     {
@@ -2072,7 +2072,7 @@
    "team_id": 12,
    "abbrev": "RICo",
    "name": "Rico",
-   "points": 420.0,
+   "points": 424.0,
    "acquisitions": 3,
    "roster": [
     {
@@ -2126,7 +2126,7 @@
      "pro_team": "TB",
      "injury_status": "INJURY_RESERVE",
      "injury_type": "Lower Body",
-     "expected_return": "2026-12-15",
+     "expected_return": "2026-12-17",
      "out_for_season": false,
      "slot": "F"
     },
