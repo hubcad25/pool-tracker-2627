@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "updated": "2026-12-16T23:02:04-05:00",
+ "updated": "2026-12-17T06:02:04-05:00",
  "games": [
   {
    "id": 2026020547,
@@ -18,7 +18,7 @@
    "start": "2026-12-17T02:00:00Z",
    "away": "NYI",
    "home": "COL",
-   "state": "LIVE",
+   "state": "FINAL",
    "goals": {
     "away": 2.57,
     "home": 3.892
@@ -29,7 +29,7 @@
    "start": "2026-12-17T02:00:00Z",
    "away": "VAN",
    "home": "ANA",
-   "state": "LIVE",
+   "state": "FINAL",
    "goals": {
     "away": 2.88,
     "home": 4.268
@@ -40,7 +40,7 @@
    "start": "2026-12-17T03:00:00Z",
    "away": "SJS",
    "home": "VGK",
-   "state": "LIVE",
+   "state": "FINAL",
    "goals": {
     "away": 2.867,
     "home": 4.082
@@ -375,13 +375,13 @@
    "abbrev": "NWA",
    "name": "NWA",
    "mine": false,
-   "points": 476.0,
+   "points": 481.0,
    "p_first": 0.288,
    "delta_p_first_per_point": -0.00269,
    "final": 1131.1,
    "sd": 36.88,
    "expected_tonight": 5.0,
-   "actual_tonight": 0,
+   "actual_tonight": 5,
    "playing_tonight": 6,
    "players": [
     {
@@ -394,7 +394,7 @@
      "opp": "VAN",
      "start": "2026-12-17T02:00:00Z",
      "expected": 1.03,
-     "actual": null,
+     "actual": 2,
      "p_start": null
     },
     {
@@ -407,7 +407,7 @@
      "opp": "NYI",
      "start": "2026-12-17T02:00:00Z",
      "expected": 0.82,
-     "actual": null,
+     "actual": 0,
      "p_start": null
     },
     {
@@ -420,7 +420,7 @@
      "opp": "@ANA",
      "start": "2026-12-17T02:00:00Z",
      "expected": 0.75,
-     "actual": null,
+     "actual": 0,
      "p_start": null
     },
     {
@@ -433,7 +433,7 @@
      "opp": "@ANA",
      "start": "2026-12-17T02:00:00Z",
      "expected": 0.6,
-     "actual": null,
+     "actual": 0,
      "p_start": null
     },
     {
@@ -446,7 +446,7 @@
      "opp": "SJS",
      "start": "2026-12-17T03:00:00Z",
      "expected": 1.1,
-     "actual": null,
+     "actual": 1,
      "p_start": null
     },
     {
@@ -459,7 +459,7 @@
      "opp": "@VGK",
      "start": "2026-12-17T03:00:00Z",
      "expected": 0.65,
-     "actual": null,
+     "actual": 2,
      "p_start": null
     }
    ]
@@ -469,13 +469,13 @@
    "abbrev": "HC25",
    "name": "hubcad25",
    "mine": true,
-   "points": 452.0,
+   "points": 457.0,
    "p_first": 0.28,
    "delta_p_first_per_point": 0.0072,
    "final": 1129.2,
    "sd": 39.2,
    "expected_tonight": 2.1,
-   "actual_tonight": 4,
+   "actual_tonight": 5,
    "playing_tonight": 3,
    "players": [
     {
@@ -514,7 +514,7 @@
      "opp": "SJS",
      "start": "2026-12-17T03:00:00Z",
      "expected": 0.48,
-     "actual": null,
+     "actual": 1,
      "p_start": null
     }
    ]
@@ -524,13 +524,13 @@
    "abbrev": "LLT",
    "name": "Laurent's Lucrative Team",
    "mine": false,
-   "points": 479.0,
+   "points": 480.0,
    "p_first": 0.265,
    "delta_p_first_per_point": -0.00252,
    "final": 1128.8,
    "sd": 36.94,
    "expected_tonight": 3.4,
-   "actual_tonight": 0,
+   "actual_tonight": 1,
    "playing_tonight": 5,
    "players": [
     {
@@ -543,7 +543,7 @@
      "opp": "@ANA",
      "start": "2026-12-17T02:00:00Z",
      "expected": 0.81,
-     "actual": null,
+     "actual": 0,
      "p_start": null
     },
     {
@@ -556,7 +556,7 @@
      "opp": "NYI",
      "start": "2026-12-17T02:00:00Z",
      "expected": 0.61,
-     "actual": null,
+     "actual": 0,
      "p_start": null
     },
     {
@@ -569,7 +569,7 @@
      "opp": "@COL",
      "start": "2026-12-17T02:00:00Z",
      "expected": 0.16,
-     "actual": null,
+     "actual": 0,
      "p_start": 0.229
     },
     {
@@ -582,7 +582,7 @@
      "opp": "SJS",
      "start": "2026-12-17T03:00:00Z",
      "expected": 1.3,
-     "actual": null,
+     "actual": 1,
      "p_start": null
     },
     {
@@ -595,7 +595,7 @@
      "opp": "SJS",
      "start": "2026-12-17T03:00:00Z",
      "expected": 0.5,
-     "actual": null,
+     "actual": 0,
      "p_start": null
     }
    ]
@@ -605,13 +605,13 @@
    "abbrev": "RICo",
    "name": "Rico",
    "mine": false,
-   "points": 432.0,
+   "points": 436.0,
    "p_first": 0.106,
    "delta_p_first_per_point": -0.00122,
    "final": 1106.9,
    "sd": 36.18,
    "expected_tonight": 5.5,
-   "actual_tonight": 1,
+   "actual_tonight": 4,
    "playing_tonight": 7,
    "players": [
     {
@@ -650,7 +650,7 @@
      "opp": "VAN",
      "start": "2026-12-17T02:00:00Z",
      "expected": 0.97,
-     "actual": null,
+     "actual": 0,
      "p_start": null
     },
     {
@@ -663,7 +663,7 @@
      "opp": "VAN",
      "start": "2026-12-17T02:00:00Z",
      "expected": 0.92,
-     "actual": null,
+     "actual": 1,
      "p_start": null
     },
     {
@@ -676,7 +676,7 @@
      "opp": "@COL",
      "start": "2026-12-17T02:00:00Z",
      "expected": 0.7,
-     "actual": null,
+     "actual": 0,
      "p_start": null
     },
     {
@@ -689,7 +689,7 @@
      "opp": "@VGK",
      "start": "2026-12-17T03:00:00Z",
      "expected": 0.77,
-     "actual": null,
+     "actual": 1,
      "p_start": null
     },
     {
@@ -702,7 +702,7 @@
      "opp": "SJS",
      "start": "2026-12-17T03:00:00Z",
      "expected": 0.74,
-     "actual": null,
+     "actual": 1,
      "p_start": null
     }
    ]
@@ -712,13 +712,13 @@
    "abbrev": "VFTH",
    "name": "Vincenzo for the win",
    "mine": false,
-   "points": 432.0,
+   "points": 435.0,
    "p_first": 0.057,
    "delta_p_first_per_point": -0.00071,
    "final": 1092.5,
    "sd": 37.14,
    "expected_tonight": 1.7,
-   "actual_tonight": 0,
+   "actual_tonight": 3,
    "playing_tonight": 2,
    "players": [
     {
@@ -731,7 +731,7 @@
      "opp": "NYI",
      "start": "2026-12-17T02:00:00Z",
      "expected": 1.19,
-     "actual": null,
+     "actual": 3,
      "p_start": null
     },
     {
@@ -744,7 +744,7 @@
      "opp": "NYI",
      "start": "2026-12-17T02:00:00Z",
      "expected": 0.49,
-     "actual": null,
+     "actual": 0,
      "p_start": null
     }
    ]
@@ -754,13 +754,13 @@
    "abbrev": "EMs",
    "name": "Estrie Monsters",
    "mine": false,
-   "points": 429.0,
+   "points": 430.0,
    "p_first": 0.004,
    "delta_p_first_per_point": -7e-05,
    "final": 1054.4,
    "sd": 33.68,
    "expected_tonight": 0.7,
-   "actual_tonight": 0,
+   "actual_tonight": 1,
    "playing_tonight": 1,
    "players": [
     {
@@ -773,7 +773,7 @@
      "opp": "@COL",
      "start": "2026-12-17T02:00:00Z",
      "expected": 0.75,
-     "actual": null,
+     "actual": 1,
      "p_start": null
     }
    ]
@@ -783,13 +783,13 @@
    "abbrev": "GSP",
    "name": "GSP",
    "mine": false,
-   "points": 394.0,
+   "points": 395.0,
    "p_first": 0.001,
    "delta_p_first_per_point": -3e-05,
    "final": 1035.4,
    "sd": 36.46,
    "expected_tonight": 3.5,
-   "actual_tonight": 0,
+   "actual_tonight": 1,
    "playing_tonight": 3,
    "players": [
     {
@@ -815,7 +815,7 @@
      "opp": "SJS",
      "start": "2026-12-17T03:00:00Z",
      "expected": 1.33,
-     "actual": null,
+     "actual": 0,
      "p_start": null
     },
     {
@@ -828,7 +828,7 @@
      "opp": "@VGK",
      "start": "2026-12-17T03:00:00Z",
      "expected": 1.31,
-     "actual": null,
+     "actual": 1,
      "p_start": null
     }
    ]
@@ -838,13 +838,13 @@
    "abbrev": "GFF",
    "name": "Gucci Flip Flops",
    "mine": false,
-   "points": 395.0,
+   "points": 397.0,
    "p_first": 0.0,
    "delta_p_first_per_point": -0.0,
    "final": 1011.8,
    "sd": 34.53,
    "expected_tonight": 1.7,
-   "actual_tonight": 0,
+   "actual_tonight": 2,
    "playing_tonight": 2,
    "players": [
     {
@@ -857,7 +857,7 @@
      "opp": "VAN",
      "start": "2026-12-17T02:00:00Z",
      "expected": 1.17,
-     "actual": null,
+     "actual": 1,
      "p_start": null
     },
     {
@@ -870,7 +870,7 @@
      "opp": "SJS",
      "start": "2026-12-17T03:00:00Z",
      "expected": 0.53,
-     "actual": null,
+     "actual": 1,
      "p_start": null
     }
    ]
@@ -880,7 +880,7 @@
    "abbrev": "POGo",
    "name": "POGO",
    "mine": false,
-   "points": 374.0,
+   "points": 376.0,
    "p_first": 0.0,
    "delta_p_first_per_point": -0.0,
    "final": 936.7,
@@ -925,7 +925,7 @@
      "opp": "@VGK",
      "start": "2026-12-17T03:00:00Z",
      "expected": 0.5,
-     "actual": null,
+     "actual": 0,
      "p_start": null
     }
    ]
@@ -954,7 +954,7 @@
      "opp": "@COL",
      "start": "2026-12-17T02:00:00Z",
      "expected": 0.74,
-     "actual": null,
+     "actual": 0,
      "p_start": null
     },
     {
@@ -967,7 +967,7 @@
      "opp": "NYI",
      "start": "2026-12-17T02:00:00Z",
      "expected": 0.71,
-     "actual": null,
+     "actual": 0,
      "p_start": 0.463
     },
     {
@@ -980,7 +980,7 @@
      "opp": "@VGK",
      "start": "2026-12-17T03:00:00Z",
      "expected": 0.23,
-     "actual": null,
+     "actual": 0,
      "p_start": null
     }
    ]
@@ -990,13 +990,13 @@
    "abbrev": "AC",
    "name": "Cuzo",
    "mine": false,
-   "points": 327.0,
+   "points": 330.0,
    "p_first": 0.0,
    "delta_p_first_per_point": -0.0,
    "final": 921.3,
    "sd": 34.08,
    "expected_tonight": 4.0,
-   "actual_tonight": 1,
+   "actual_tonight": 3,
    "playing_tonight": 5,
    "players": [
     {
@@ -1035,7 +1035,7 @@
      "opp": "NYI",
      "start": "2026-12-17T02:00:00Z",
      "expected": 1.16,
-     "actual": null,
+     "actual": 2,
      "p_start": null
     },
     {
@@ -1048,7 +1048,7 @@
      "opp": "NYI",
      "start": "2026-12-17T02:00:00Z",
      "expected": 0.83,
-     "actual": null,
+     "actual": 0,
      "p_start": null
     },
     {
@@ -1061,7 +1061,7 @@
      "opp": "VAN",
      "start": "2026-12-17T02:00:00Z",
      "expected": 0.51,
-     "actual": null,
+     "actual": 0,
      "p_start": null
     }
    ]
@@ -1071,13 +1071,13 @@
    "abbrev": "IGm",
    "name": "Yan The Man",
    "mine": false,
-   "points": 327.0,
+   "points": 329.0,
    "p_first": 0.0,
    "delta_p_first_per_point": -0.0,
    "final": 912.8,
    "sd": 33.58,
    "expected_tonight": 3.3,
-   "actual_tonight": 0,
+   "actual_tonight": 2,
    "playing_tonight": 5,
    "players": [
     {
@@ -1116,7 +1116,7 @@
      "opp": "VAN",
      "start": "2026-12-17T02:00:00Z",
      "expected": 1.12,
-     "actual": null,
+     "actual": 1,
      "p_start": null
     },
     {
@@ -1129,7 +1129,7 @@
      "opp": "NYI",
      "start": "2026-12-17T02:00:00Z",
      "expected": 0.81,
-     "actual": null,
+     "actual": 1,
      "p_start": null
     },
     {
@@ -1142,7 +1142,7 @@
      "opp": "@ANA",
      "start": "2026-12-17T02:00:00Z",
      "expected": 0.27,
-     "actual": null,
+     "actual": 0,
      "p_start": null
     }
    ]
@@ -1187,7 +1187,7 @@
    "opp": "SJS",
    "start": "2026-12-17T03:00:00Z",
    "expected": 0.48,
-   "actual": null,
+   "actual": 1,
    "p_start": null,
    "injury": null
   }
@@ -1203,7 +1203,7 @@
    "opp": "SJS",
    "start": "2026-12-17T03:00:00Z",
    "expected": 1.3,
-   "actual": null,
+   "actual": 1,
    "p_start": null,
    "owner": {
     "team_id": 9,
@@ -1223,7 +1223,7 @@
    "opp": "SJS",
    "start": "2026-12-17T03:00:00Z",
    "expected": 1.1,
-   "actual": null,
+   "actual": 1,
    "p_start": null,
    "owner": {
     "team_id": 4,
@@ -1243,7 +1243,7 @@
    "opp": "VAN",
    "start": "2026-12-17T02:00:00Z",
    "expected": 1.03,
-   "actual": null,
+   "actual": 2,
    "p_start": null,
    "owner": {
     "team_id": 4,
@@ -1263,7 +1263,7 @@
    "opp": "NYI",
    "start": "2026-12-17T02:00:00Z",
    "expected": 0.82,
-   "actual": null,
+   "actual": 0,
    "p_start": null,
    "owner": {
     "team_id": 4,
@@ -1283,7 +1283,7 @@
    "opp": "@ANA",
    "start": "2026-12-17T02:00:00Z",
    "expected": 0.81,
-   "actual": null,
+   "actual": 0,
    "p_start": null,
    "owner": {
     "team_id": 9,
@@ -1303,7 +1303,7 @@
    "opp": "@ANA",
    "start": "2026-12-17T02:00:00Z",
    "expected": 0.75,
-   "actual": null,
+   "actual": 0,
    "p_start": null,
    "owner": {
     "team_id": 4,
@@ -1323,7 +1323,7 @@
    "opp": "@VGK",
    "start": "2026-12-17T03:00:00Z",
    "expected": 0.65,
-   "actual": null,
+   "actual": 2,
    "p_start": null,
    "owner": {
     "team_id": 4,
@@ -1343,7 +1343,7 @@
    "opp": "@ANA",
    "start": "2026-12-17T02:00:00Z",
    "expected": 0.6,
-   "actual": null,
+   "actual": 0,
    "p_start": null,
    "owner": {
     "team_id": 4,
