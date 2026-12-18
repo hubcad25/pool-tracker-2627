@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "updated": "2026-12-17T23:02:22-05:00",
+ "updated": "2026-12-18T06:02:08-05:00",
  "games": [
   {
    "id": 2026020551,
@@ -84,7 +84,7 @@
    "start": "2026-12-18T02:00:00Z",
    "away": "CAR",
    "home": "UTA",
-   "state": "LIVE",
+   "state": "FINAL",
    "goals": {
     "away": 3.736,
     "home": 2.823
@@ -423,13 +423,13 @@
    "abbrev": "HC25",
    "name": "hubcad25",
    "mine": true,
-   "points": 457.0,
+   "points": 463.0,
    "p_first": 0.478,
    "delta_p_first_per_point": 0.00846,
    "final": 1146.6,
    "sd": 39.16,
    "expected_tonight": 8.2,
-   "actual_tonight": 5,
+   "actual_tonight": 6,
    "playing_tonight": 10,
    "players": [
     {
@@ -533,7 +533,7 @@
      "opp": "@UTA",
      "start": "2026-12-18T02:00:00Z",
      "expected": 0.94,
-     "actual": null,
+     "actual": 0,
      "p_start": null
     },
     {
@@ -546,7 +546,7 @@
      "opp": "@UTA",
      "start": "2026-12-18T02:00:00Z",
      "expected": 0.74,
-     "actual": null,
+     "actual": 0,
      "p_start": null
     },
     {
@@ -559,7 +559,7 @@
      "opp": "CAR",
      "start": "2026-12-18T02:00:00Z",
      "expected": 0.69,
-     "actual": null,
+     "actual": 1,
      "p_start": null
     }
    ]
@@ -569,7 +569,7 @@
    "abbrev": "NWA",
    "name": "NWA",
    "mine": false,
-   "points": 481.0,
+   "points": 485.0,
    "p_first": 0.2,
    "delta_p_first_per_point": -0.0031,
    "final": 1122.1,
@@ -666,7 +666,7 @@
      "opp": "@UTA",
      "start": "2026-12-18T02:00:00Z",
      "expected": 1.24,
-     "actual": null,
+     "actual": 0,
      "p_start": null
     }
    ]
@@ -676,7 +676,7 @@
    "abbrev": "LLT",
    "name": "Laurent's Lucrative Team",
    "mine": false,
-   "points": 480.0,
+   "points": 486.0,
    "p_first": 0.183,
    "delta_p_first_per_point": -0.00288,
    "final": 1119.9,
@@ -760,7 +760,7 @@
      "opp": "CAR",
      "start": "2026-12-18T02:00:00Z",
      "expected": 0.58,
-     "actual": null,
+     "actual": 0,
      "p_start": null
     },
     {
@@ -773,7 +773,7 @@
      "opp": "CAR",
      "start": "2026-12-18T02:00:00Z",
      "expected": 0.36,
-     "actual": null,
+     "actual": 0,
      "p_start": null
     }
    ]
@@ -783,7 +783,7 @@
    "abbrev": "RICo",
    "name": "Rico",
    "mine": false,
-   "points": 436.0,
+   "points": 439.0,
    "p_first": 0.073,
    "delta_p_first_per_point": -0.00134,
    "final": 1099.6,
@@ -880,7 +880,7 @@
      "opp": "@UTA",
      "start": "2026-12-18T02:00:00Z",
      "expected": 0.9,
-     "actual": null,
+     "actual": 0,
      "p_start": null
     }
    ]
@@ -890,7 +890,7 @@
    "abbrev": "VFTH",
    "name": "Vincenzo for the win",
    "mine": false,
-   "points": 435.0,
+   "points": 439.0,
    "p_first": 0.064,
    "delta_p_first_per_point": -0.00118,
    "final": 1095.5,
@@ -1013,7 +1013,7 @@
      "opp": "@UTA",
      "start": "2026-12-18T02:00:00Z",
      "expected": 0.96,
-     "actual": null,
+     "actual": 0,
      "p_start": 0.685
     }
    ]
@@ -1023,7 +1023,7 @@
    "abbrev": "EMs",
    "name": "Estrie Monsters",
    "mine": false,
-   "points": 430.0,
+   "points": 433.0,
    "p_first": 0.002,
    "delta_p_first_per_point": -4e-05,
    "final": 1042.5,
@@ -1146,7 +1146,7 @@
      "opp": "@UTA",
      "start": "2026-12-18T02:00:00Z",
      "expected": 0.91,
-     "actual": null,
+     "actual": 0,
      "p_start": null
     }
    ]
@@ -1156,7 +1156,7 @@
    "abbrev": "GSP",
    "name": "GSP",
    "mine": false,
-   "points": 395.0,
+   "points": 400.0,
    "p_first": 0.001,
    "delta_p_first_per_point": -2e-05,
    "final": 1028.6,
@@ -1305,7 +1305,7 @@
      "opp": "@UTA",
      "start": "2026-12-18T02:00:00Z",
      "expected": 0.42,
-     "actual": null,
+     "actual": 0,
      "p_start": null
     }
    ]
@@ -1315,13 +1315,13 @@
    "abbrev": "GFF",
    "name": "Gucci Flip Flops",
    "mine": false,
-   "points": 397.0,
+   "points": 402.0,
    "p_first": 0.0,
    "delta_p_first_per_point": -0.0,
    "final": 997.3,
    "sd": 34.45,
    "expected_tonight": 6.4,
-   "actual_tonight": 4,
+   "actual_tonight": 5,
    "playing_tonight": 8,
    "players": [
     {
@@ -1399,7 +1399,7 @@
      "opp": "CAR",
      "start": "2026-12-18T02:00:00Z",
      "expected": 0.87,
-     "actual": null,
+     "actual": 1,
      "p_start": null
     },
     {
@@ -1412,7 +1412,7 @@
      "opp": "@UTA",
      "start": "2026-12-18T02:00:00Z",
      "expected": 0.86,
-     "actual": null,
+     "actual": 0,
      "p_start": null
     },
     {
@@ -1425,7 +1425,7 @@
      "opp": "@UTA",
      "start": "2026-12-18T02:00:00Z",
      "expected": 0.79,
-     "actual": null,
+     "actual": 0,
      "p_start": null
     }
    ]
@@ -1506,7 +1506,7 @@
      "opp": "@UTA",
      "start": "2026-12-18T02:00:00Z",
      "expected": 0.44,
-     "actual": null,
+     "actual": 0,
      "p_start": 0.315
     },
     {
@@ -1519,7 +1519,7 @@
      "opp": "@UTA",
      "start": "2026-12-18T02:00:00Z",
      "expected": 0.4,
-     "actual": null,
+     "actual": 0,
      "p_start": null
     }
    ]
@@ -1529,7 +1529,7 @@
    "abbrev": "Nl",
    "name": "Nickla",
    "mine": false,
-   "points": 341.0,
+   "points": 343.0,
    "p_first": 0.0,
    "delta_p_first_per_point": -0.0,
    "final": 899.3,
@@ -1645,144 +1645,11 @@
    ]
   },
   {
-   "team_id": 3,
-   "abbrev": "AC",
-   "name": "Cuzo",
-   "mine": false,
-   "points": 330.0,
-   "p_first": 0.0,
-   "delta_p_first_per_point": -0.0,
-   "final": 918.3,
-   "sd": 33.88,
-   "expected_tonight": 7.1,
-   "actual_tonight": 2,
-   "playing_tonight": 9,
-   "players": [
-    {
-     "espn_id": 2563060,
-     "nhl_id": 8476453,
-     "name": "Nikita Kucherov",
-     "pos": "RW",
-     "team": "TBL",
-     "game_id": 2026020552,
-     "opp": "CGY",
-     "start": "2026-12-18T00:00:00Z",
-     "expected": 1.53,
-     "actual": 1,
-     "p_start": null
-    },
-    {
-     "espn_id": 4272888,
-     "nhl_id": 8480313,
-     "name": "Logan Thompson",
-     "pos": "G",
-     "team": "WSH",
-     "game_id": 2026020555,
-     "opp": "DET",
-     "start": "2026-12-18T00:00:00Z",
-     "expected": 1.05,
-     "actual": 0,
-     "p_start": null
-    },
-    {
-     "espn_id": 3988803,
-     "nhl_id": 8479325,
-     "name": "Charlie McAvoy",
-     "pos": "D",
-     "team": "BOS",
-     "game_id": 2026020551,
-     "opp": "STL",
-     "start": "2026-12-18T00:00:00Z",
-     "expected": 0.76,
-     "actual": 0,
-     "p_start": null
-    },
-    {
-     "espn_id": 4697383,
-     "nhl_id": 8482124,
-     "name": "Quinton Byfield",
-     "pos": "C",
-     "team": "LAK",
-     "game_id": 2026020554,
-     "opp": "@PIT",
-     "start": "2026-12-18T00:00:00Z",
-     "expected": 0.64,
-     "actual": 0,
-     "p_start": null
-    },
-    {
-     "espn_id": 5080156,
-     "nhl_id": 8483485,
-     "name": "Denton Mateychuk",
-     "pos": "D",
-     "team": "CBJ",
-     "game_id": 2026020556,
-     "opp": "SEA",
-     "start": "2026-12-18T00:00:00Z",
-     "expected": 0.41,
-     "actual": 0,
-     "p_start": null
-    },
-    {
-     "espn_id": 4063401,
-     "nhl_id": 8479398,
-     "name": "Samuel Girard",
-     "pos": "D",
-     "team": "PIT",
-     "game_id": 2026020554,
-     "opp": "LAK",
-     "start": "2026-12-18T00:00:00Z",
-     "expected": 0.32,
-     "actual": 0,
-     "p_start": null
-    },
-    {
-     "espn_id": 4587996,
-     "nhl_id": 8480893,
-     "name": "Kirill Marchenko",
-     "pos": "LW",
-     "team": "TOR",
-     "game_id": 2026020553,
-     "opp": "@NJD",
-     "start": "2026-12-18T00:30:00Z",
-     "expected": 0.73,
-     "actual": 1,
-     "p_start": null
-    },
-    {
-     "espn_id": 4024857,
-     "nhl_id": 8479343,
-     "name": "Clayton Keller",
-     "pos": "LW",
-     "team": "UTA",
-     "game_id": 2026020558,
-     "opp": "CAR",
-     "start": "2026-12-18T02:00:00Z",
-     "expected": 0.97,
-     "actual": null,
-     "p_start": null
-    },
-    {
-     "espn_id": 4874723,
-     "nhl_id": 8482699,
-     "name": "Dylan Guenther",
-     "pos": "RW",
-     "team": "UTA",
-     "game_id": 2026020558,
-     "opp": "CAR",
-     "start": "2026-12-18T02:00:00Z",
-     "expected": 0.73,
-     "actual": null,
-     "p_start": null
-    }
-   ]
-  },
-  {
    "team_id": 10,
    "abbrev": "IGm",
    "name": "Yan The Man",
    "mine": false,
-   "points": 329.0,
+   "points": 334.0,
    "p_first": 0.0,
    "delta_p_first_per_point": -0.0,
    "final": 914.0,
@@ -1892,7 +1759,140 @@
      "opp": "CAR",
      "start": "2026-12-18T02:00:00Z",
      "expected": 0.78,
-     "actual": null,
+     "actual": 0,
+     "p_start": null
+    }
+   ]
+  },
+  {
+   "team_id": 3,
+   "abbrev": "AC",
+   "name": "Cuzo",
+   "mine": false,
+   "points": 333.0,
+   "p_first": 0.0,
+   "delta_p_first_per_point": -0.0,
+   "final": 918.3,
+   "sd": 33.88,
+   "expected_tonight": 7.1,
+   "actual_tonight": 3,
+   "playing_tonight": 9,
+   "players": [
+    {
+     "espn_id": 2563060,
+     "nhl_id": 8476453,
+     "name": "Nikita Kucherov",
+     "pos": "RW",
+     "team": "TBL",
+     "game_id": 2026020552,
+     "opp": "CGY",
+     "start": "2026-12-18T00:00:00Z",
+     "expected": 1.53,
+     "actual": 1,
+     "p_start": null
+    },
+    {
+     "espn_id": 4272888,
+     "nhl_id": 8480313,
+     "name": "Logan Thompson",
+     "pos": "G",
+     "team": "WSH",
+     "game_id": 2026020555,
+     "opp": "DET",
+     "start": "2026-12-18T00:00:00Z",
+     "expected": 1.05,
+     "actual": 0,
+     "p_start": null
+    },
+    {
+     "espn_id": 3988803,
+     "nhl_id": 8479325,
+     "name": "Charlie McAvoy",
+     "pos": "D",
+     "team": "BOS",
+     "game_id": 2026020551,
+     "opp": "STL",
+     "start": "2026-12-18T00:00:00Z",
+     "expected": 0.76,
+     "actual": 0,
+     "p_start": null
+    },
+    {
+     "espn_id": 4697383,
+     "nhl_id": 8482124,
+     "name": "Quinton Byfield",
+     "pos": "C",
+     "team": "LAK",
+     "game_id": 2026020554,
+     "opp": "@PIT",
+     "start": "2026-12-18T00:00:00Z",
+     "expected": 0.64,
+     "actual": 0,
+     "p_start": null
+    },
+    {
+     "espn_id": 5080156,
+     "nhl_id": 8483485,
+     "name": "Denton Mateychuk",
+     "pos": "D",
+     "team": "CBJ",
+     "game_id": 2026020556,
+     "opp": "SEA",
+     "start": "2026-12-18T00:00:00Z",
+     "expected": 0.41,
+     "actual": 0,
+     "p_start": null
+    },
+    {
+     "espn_id": 4063401,
+     "nhl_id": 8479398,
+     "name": "Samuel Girard",
+     "pos": "D",
+     "team": "PIT",
+     "game_id": 2026020554,
+     "opp": "LAK",
+     "start": "2026-12-18T00:00:00Z",
+     "expected": 0.32,
+     "actual": 0,
+     "p_start": null
+    },
+    {
+     "espn_id": 4587996,
+     "nhl_id": 8480893,
+     "name": "Kirill Marchenko",
+     "pos": "LW",
+     "team": "TOR",
+     "game_id": 2026020553,
+     "opp": "@NJD",
+     "start": "2026-12-18T00:30:00Z",
+     "expected": 0.73,
+     "actual": 1,
+     "p_start": null
+    },
+    {
+     "espn_id": 4024857,
+     "nhl_id": 8479343,
+     "name": "Clayton Keller",
+     "pos": "LW",
+     "team": "UTA",
+     "game_id": 2026020558,
+     "opp": "CAR",
+     "start": "2026-12-18T02:00:00Z",
+     "expected": 0.97,
+     "actual": 1,
+     "p_start": null
+    },
+    {
+     "espn_id": 4874723,
+     "nhl_id": 8482699,
+     "name": "Dylan Guenther",
+     "pos": "RW",
+     "team": "UTA",
+     "game_id": 2026020558,
+     "opp": "CAR",
+     "start": "2026-12-18T02:00:00Z",
+     "expected": 0.73,
+     "actual": 0,
      "p_start": null
     }
    ]
@@ -2007,7 +2007,7 @@
    "opp": "@UTA",
    "start": "2026-12-18T02:00:00Z",
    "expected": 0.94,
-   "actual": null,
+   "actual": 0,
    "p_start": null,
    "injury": null
   },
@@ -2021,7 +2021,7 @@
    "opp": "@UTA",
    "start": "2026-12-18T02:00:00Z",
    "expected": 0.74,
-   "actual": null,
+   "actual": 0,
    "p_start": null,
    "injury": null
   },
@@ -2035,7 +2035,7 @@
    "opp": "CAR",
    "start": "2026-12-18T02:00:00Z",
    "expected": 0.69,
-   "actual": null,
+   "actual": 1,
    "p_start": null,
    "injury": null
   }
@@ -2091,7 +2091,7 @@
    "opp": "@UTA",
    "start": "2026-12-18T02:00:00Z",
    "expected": 1.24,
-   "actual": null,
+   "actual": 0,
    "p_start": null,
    "owner": {
     "team_id": 4,
