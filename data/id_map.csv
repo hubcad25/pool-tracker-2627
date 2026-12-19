@@ -698,7 +698,7 @@ espn_id,nhl_id,canonical_id,name,method
 4233668,8480068,ryan_poehling,Ryan Poehling,name
 4233685,8480028,morgan_frost,Morgan Frost,name
 4233686,,,Shane Bowers,unmatched
-4233705,,henri_jokiharju,Henri Jokiharju,unmatched
+4233705,8480035,henri_jokiharju,Henri Jokiharju,name
 4233720,8480009,eeli_tolvanen,Eeli Tolvanen,name
 4233868,8479982,conor_timmins,Conor Timmins,name
 4233870,8479980,nicolas_hague,Nicolas Hague,name
@@ -1127,7 +1127,7 @@ espn_id,nhl_id,canonical_id,name,method
 4874734,8482737,zack_bolduc,Zack Bolduc,name
 4874736,8482768,fedor_svechkov,Fedor Svechkov,name
 4874737,8482661,jesper_wallstedt,Jesper Wallstedt,name
-4874738,,fabian_lysell,Fabian Lysell,unmatched
+4874738,8482763,fabian_lysell,Fabian Lysell,name
 4874739,,xavier_bourgault,Xavier Bourgault,unmatched
 4874740,8482740,wyatt_johnston,Wyatt Johnston,name
 4874741,8482713,mackie_samoskevich,Mackie Samoskevich,name
@@ -1405,6 +1405,7 @@ espn_id,nhl_id,canonical_id,name,method
 5188334,8483768,victor_mancini,Victor Mancini,name
 5188341,8483787,,Cole Knuble,name
 5188343,,zakhar_bardakov,Zakhar Bardakov,unmatched
+5188344,8483441,,Quinn Finley,name
 5188348,8482877,jaroslav_chmelar,Jaroslav Chmelar,name
 5188356,8483731,alex_bump,Alex Bump,name
 5188366,8483703,sergei_murashov,Sergei Murashov,name
@@ -1492,7 +1493,7 @@ espn_id,nhl_id,canonical_id,name,method
 5216926,,,Jack Berglund,unmatched
 5216927,,,Leon Muggli,unmatched
 5216928,,,Leo Sahlin Wallenius,unmatched
-5216932,,,Carter George,unmatched
+5216932,8484857,,Carter George,name
 5216933,,,Linus Eriksson,unmatched
 5216934,,,Spencer Gill,unmatched
 5216935,,,Evan Gardner,unmatched
