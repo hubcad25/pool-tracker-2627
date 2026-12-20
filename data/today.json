@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "updated": "2026-12-20T03:02:07-05:00",
+ "updated": "2026-12-20T04:02:10-05:00",
  "games": [
   {
    "id": 2026020577,
@@ -540,7 +540,7 @@
    "delta_p_first_per_point": -0.00455,
    "final": 1141.9,
    "sd": 36.08,
-   "expected_tonight": 6.4,
+   "expected_tonight": 6.7,
    "actual_tonight": null,
    "playing_tonight": 8,
    "players": [
@@ -553,7 +553,7 @@
      "game_id": 2026020581,
      "opp": "NSH",
      "start": "2026-12-21T00:00:00Z",
-     "expected": 1.26,
+     "expected": 1.27,
      "actual": null,
      "p_start": null
     },
@@ -571,6 +571,19 @@
      "p_start": null
     },
     {
+     "espn_id": 3020225,
+     "nhl_id": 8476945,
+     "name": "Connor Hellebuyck",
+     "pos": "G",
+     "team": "NJD",
+     "game_id": 2026020581,
+     "opp": "NSH",
+     "start": "2026-12-21T00:00:00Z",
+     "expected": 1.01,
+     "actual": null,
+     "p_start": 0.892
+    },
+    {
      "espn_id": 5216858,
      "nhl_id": 8484762,
      "name": "Beckett Sennecke",
@@ -582,19 +595,6 @@
      "expected": 0.87,
      "actual": null,
      "p_start": null
-    },
-    {
-     "espn_id": 3020225,
-     "nhl_id": 8476945,
-     "name": "Connor Hellebuyck",
-     "pos": "G",
-     "team": "NJD",
-     "game_id": 2026020581,
-     "opp": "NSH",
-     "start": "2026-12-21T00:00:00Z",
-     "expected": 0.79,
-     "actual": null,
-     "p_start": 0.701
     },
     {
      "espn_id": 4697446,
@@ -727,7 +727,7 @@
      "start": "2026-12-21T00:00:00Z",
      "expected": 0.94,
      "actual": null,
-     "p_start": 0.831
+     "p_start": 0.832
     },
     {
      "espn_id": 5037,
@@ -738,7 +738,7 @@
      "game_id": 2026020581,
      "opp": "@NJD",
      "start": "2026-12-21T00:00:00Z",
-     "expected": 0.9,
+     "expected": 0.89,
      "actual": null,
      "p_start": null
     },
@@ -1007,7 +1007,7 @@
    "delta_p_first_per_point": -4e-05,
    "final": 1045.7,
    "sd": 33.02,
-   "expected_tonight": 5.2,
+   "expected_tonight": 4.6,
    "actual_tonight": null,
    "playing_tonight": 7,
    "players": [
@@ -1033,9 +1033,9 @@
      "game_id": 2026020580,
      "opp": "@WPG",
      "start": "2026-12-20T22:00:00Z",
-     "expected": 0.86,
+     "expected": 0.28,
      "actual": null,
-     "p_start": 0.765
+     "p_start": 0.247
     },
     {
      "espn_id": 4697389,
@@ -1072,7 +1072,7 @@
      "game_id": 2026020581,
      "opp": "@NJD",
      "start": "2026-12-21T00:00:00Z",
-     "expected": 0.85,
+     "expected": 0.84,
      "actual": null,
      "p_start": null
     },
@@ -1247,10 +1247,23 @@
    "delta_p_first_per_point": -1e-05,
    "final": 1022.5,
    "sd": 34.71,
-   "expected_tonight": 6.6,
+   "expected_tonight": 6.8,
    "actual_tonight": null,
    "playing_tonight": 9,
    "players": [
+    {
+     "espn_id": 4712036,
+     "nhl_id": 8480280,
+     "name": "Jeremy Swayman",
+     "pos": "G",
+     "team": "BOS",
+     "game_id": 2026020576,
+     "opp": "PHI",
+     "start": "2026-12-20T18:00:00Z",
+     "expected": 0.95,
+     "actual": null,
+     "p_start": 0.843
+    },
     {
      "espn_id": 3900169,
      "nhl_id": 8478439,
@@ -1263,19 +1276,6 @@
      "expected": 0.81,
      "actual": null,
      "p_start": null
-    },
-    {
-     "espn_id": 4712036,
-     "nhl_id": 8480280,
-     "name": "Jeremy Swayman",
-     "pos": "G",
-     "team": "BOS",
-     "game_id": 2026020576,
-     "opp": "PHI",
-     "start": "2026-12-20T18:00:00Z",
-     "expected": 0.7,
-     "actual": null,
-     "p_start": 0.622
     },
     {
      "espn_id": 4697385,
@@ -1604,7 +1604,7 @@
      "game_id": 2026020581,
      "opp": "@NJD",
      "start": "2026-12-21T00:00:00Z",
-     "expected": 0.89,
+     "expected": 0.88,
      "actual": null,
      "p_start": null
     },
@@ -1792,7 +1792,7 @@
    "delta_p_first_per_point": -0.0,
    "final": 907.5,
    "sd": 32.06,
-   "expected_tonight": 6.4,
+   "expected_tonight": 6.6,
    "actual_tonight": null,
    "playing_tonight": 9,
    "players": [
@@ -1857,9 +1857,9 @@
      "game_id": 2026020578,
      "opp": "@DET",
      "start": "2026-12-20T22:00:00Z",
-     "expected": 0.23,
+     "expected": 0.43,
      "actual": null,
-     "p_start": 0.206
+     "p_start": 0.38
     },
     {
      "espn_id": 5080145,
@@ -2040,7 +2040,7 @@
    "game_id": 2026020581,
    "opp": "NSH",
    "start": "2026-12-21T00:00:00Z",
-   "expected": 1.26,
+   "expected": 1.27,
    "actual": null,
    "p_start": null,
    "owner": {
@@ -2049,7 +2049,7 @@
     "name": "NWA"
    },
    "delta_p_first_per_point": -0.00455,
-   "threat": -0.00575
+   "threat": -0.00579
   },
   {
    "espn_id": 4352722,
@@ -2070,6 +2070,26 @@
    },
    "delta_p_first_per_point": -0.00455,
    "threat": -0.00501
+  },
+  {
+   "espn_id": 3020225,
+   "nhl_id": 8476945,
+   "name": "Connor Hellebuyck",
+   "pos": "G",
+   "team": "NJD",
+   "game_id": 2026020581,
+   "opp": "NSH",
+   "start": "2026-12-21T00:00:00Z",
+   "expected": 1.01,
+   "actual": null,
+   "p_start": 0.892,
+   "owner": {
+    "team_id": 4,
+    "abbrev": "NWA",
+    "name": "NWA"
+   },
+   "delta_p_first_per_point": -0.00455,
+   "threat": -0.00457
   },
   {
    "espn_id": 3895074,
@@ -2132,26 +2152,6 @@
    "threat": -0.00392
   },
   {
-   "espn_id": 3020225,
-   "nhl_id": 8476945,
-   "name": "Connor Hellebuyck",
-   "pos": "G",
-   "team": "NJD",
-   "game_id": 2026020581,
-   "opp": "NSH",
-   "start": "2026-12-21T00:00:00Z",
-   "expected": 0.79,
-   "actual": null,
-   "p_start": 0.701,
-   "owner": {
-    "team_id": 4,
-    "abbrev": "NWA",
-    "name": "NWA"
-   },
-   "delta_p_first_per_point": -0.00455,
-   "threat": -0.00359
-  },
-  {
    "espn_id": 4697446,
    "nhl_id": 8482146,
    "name": "Luke Evangelista",
@@ -2169,7 +2169,7 @@
     "name": "NWA"
    },
    "delta_p_first_per_point": -0.00455,
-   "threat": -0.0033
+   "threat": -0.00332
   },
   {
    "espn_id": 4697384,
