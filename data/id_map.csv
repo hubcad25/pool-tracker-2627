@@ -1400,7 +1400,7 @@ espn_id,nhl_id,canonical_id,name,method
 5173765,8484185,nick_lardis,Nick Lardis,name
 5174160,8483710,dennis_hildeby,Dennis Hildeby,name
 5174232,8484321,nikolas_matinpalo,Nikolas Matinpalo,name
-5174951,,,Isaac Poulter,unmatched
+5174951,8483659,,Isaac Poulter,name
 5188331,8482783,,Aleksei Kolosov,name
 5188334,8483768,victor_mancini,Victor Mancini,name
 5188341,8483787,,Cole Knuble,name
@@ -1541,7 +1541,7 @@ espn_id,nhl_id,canonical_id,name,method
 5291955,,justin_carbonneau,Justin Carbonneau,unmatched
 5291956,,,Pyotr Andreyanov,unmatched
 5291957,,,Cameron Reid,unmatched
-5291958,,,Bill Zonnon,unmatched
+5291958,8485351,,Bill Zonnon,name
 5291959,,,Logan Hensler,unmatched
 5291963,,,Vaclav Nestrasil,unmatched
 5291964,,,Ryker Lee,unmatched
