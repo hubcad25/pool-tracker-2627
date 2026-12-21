@@ -331,7 +331,7 @@ espn_id,nhl_id,canonical_id,name,method
 3042054,8477478,william_carrier,William Carrier,name
 3042055,8477447,shea_theodore,Shea Theodore,name
 3042056,8477479,tyler_bertuzzi,Tyler Bertuzzi,name
-3042057,,,Eric Comrie,unmatched
+3042057,8477480,,Eric Comrie,name
 3042062,8477450,jason_dickinson,Jason Dickinson,name
 3042063,8477451,ryan_hartman,Ryan Hartman,name
 3042069,8477484,,Spencer Martin,name
@@ -1344,7 +1344,7 @@ espn_id,nhl_id,canonical_id,name,method
 5149193,,colby_barlow,Colby Barlow,unmatched
 5149194,8484197,oliver_moore,Oliver Moore,name
 5149195,,,Eduard Sale,unmatched
-5149196,,charlie_stramel,Charlie Stramel,unmatched
+5149196,8484231,charlie_stramel,Charlie Stramel,name
 5149199,8484148,oliver_bonk,Oliver Bonk,name
 5149204,8484210,gabe_perreault,Gabe Perreault,name
 5149206,,tanner_molendyk,Tanner Molendyk,unmatched
