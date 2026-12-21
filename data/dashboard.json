@@ -13773,7 +13773,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 33.83,
+     "pct_owned": 33.75,
      "ros": {
       "mean": 35.6,
       "p10": 26.3,
@@ -13819,7 +13819,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 55.32,
+     "pct_owned": 55.26,
      "ros": {
       "mean": 35.4,
       "p10": 26.2,
@@ -13865,7 +13865,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 54.35,
+     "pct_owned": 54.32,
      "ros": {
       "mean": 35.1,
       "p10": 26.0,
@@ -13911,7 +13911,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 84.45,
+     "pct_owned": 84.46,
      "ros": {
       "mean": 34.7,
       "p10": 25.7,
@@ -13957,7 +13957,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 56.69,
+     "pct_owned": 56.78,
      "ros": {
       "mean": 34.4,
       "p10": 25.5,
@@ -14003,7 +14003,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 45.46,
+     "pct_owned": 45.53,
      "ros": {
       "mean": 34.4,
       "p10": 22.1,
@@ -14049,7 +14049,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 12.58,
+     "pct_owned": 12.6,
      "ros": {
       "mean": 33.3,
       "p10": 21.4,
@@ -14095,7 +14095,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 88.26,
+     "pct_owned": 88.3,
      "ros": {
       "mean": 33.1,
       "p10": 24.5,
@@ -14141,7 +14141,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 53.68,
+     "pct_owned": 53.95,
      "ros": {
       "mean": 33.0,
       "p10": 21.2,
@@ -14187,7 +14187,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 64.37,
+     "pct_owned": 64.47,
      "ros": {
       "mean": 32.0,
       "p10": 20.6,
@@ -14235,7 +14235,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 7.95,
+     "pct_owned": 7.92,
      "ros": {
       "mean": 24.2,
       "p10": 15.4,
@@ -14281,7 +14281,7 @@
      "status": "INJURY_RESERVE",
      "expected_return": "2026-12-27",
      "games_missed": 0,
-     "pct_owned": 49.37,
+     "pct_owned": 49.35,
      "ros": {
       "mean": 23.9,
       "p10": 13.8,
@@ -14327,7 +14327,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 21.2,
+     "pct_owned": 21.18,
      "ros": {
       "mean": 23.5,
       "p10": 13.6,
@@ -14373,7 +14373,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 0.76,
+     "pct_owned": 0.77,
      "ros": {
       "mean": 22.7,
       "p10": 13.2,
@@ -14419,7 +14419,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 24.17,
+     "pct_owned": 24.08,
      "ros": {
       "mean": 21.9,
       "p10": 12.7,
@@ -14488,7 +14488,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 77.65,
+     "pct_owned": 77.86,
      "ros": {
       "mean": 36.6,
       "p10": 25.7,
@@ -14509,7 +14509,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 43.35,
+     "pct_owned": 43.32,
      "ros": {
       "mean": 36.3,
       "p10": 25.1,
@@ -14530,7 +14530,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 39.47,
+     "pct_owned": 39.44,
      "ros": {
       "mean": 35.6,
       "p10": 24.6,
@@ -14551,7 +14551,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 64.94,
+     "pct_owned": 64.83,
      "ros": {
       "mean": 35.2,
       "p10": 24.0,
@@ -15230,6 +15230,7 @@
   "4419679": 45,
   "4419682": 27,
   "4419696": 73,
+  "4419724": 43,
   "4419778": 83,
   "4422415": 95,
   "4565222": 86,
@@ -15336,7 +15337,6 @@
   "4697461": 6,
   "4697468": 50,
   "4697470": 93,
-  "4697648": 77,
   "4697681": 46,
   "4697683": 35,
   "4697686": 75,
