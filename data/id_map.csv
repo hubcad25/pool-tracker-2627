@@ -488,6 +488,7 @@ espn_id,nhl_id,canonical_id,name,method
 3490175,,,Danick Martel,unmatched
 3527554,8478366,frank_vatrano,Frank Vatrano,name
 3571762,8477018,ben_hutton,Ben Hutton,name
+3601768,,,Nikita Soshnikov,unmatched
 3648002,8478403,jack_eichel,Jack Eichel,name
 3648008,8478542,evan_rodrigues,Evan Rodrigues,name
 3648015,8478421,aj_greer,A.J. Greer,name
@@ -1197,7 +1198,7 @@ espn_id,nhl_id,canonical_id,name,method
 4915855,8481721,arseny_gritsyuk,Arseny Gritsyuk,name
 4915856,8481716,dmitri_voronkov,Dmitri Voronkov,name
 4996077,,,Ronnie Attard,unmatched
-4996083,,jason_polin,Jason Polin,unmatched
+4996083,8484255,jason_polin,Jason Polin,name
 4996085,8485512,tim_washe,Tim Washe,name
 4996093,8483573,ethen_frank,Ethen Frank,name
 4996097,8483548,brandon_bussi,Brandon Bussi,name
@@ -1319,7 +1320,7 @@ espn_id,nhl_id,canonical_id,name,method
 5136735,8484258,sam_malinski,Sam Malinski,name
 5136792,,,Cameron Butler,unmatched
 5137433,,,Hunter McKown,unmatched
-5139042,,,Matthew Seminoff,unmatched
+5139042,8483514,,Matthew Seminoff,name
 5142131,,ethan_cardwell,Ethan Cardwell,unmatched
 5142461,8484304,uvis_balinskis,Uvis Balinskis,name
 5144058,,,Georgi Romanov,unmatched
