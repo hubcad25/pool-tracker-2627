@@ -1,5 +1,5 @@
 {
- "day": "2026-12-23",
+ "day": "2026-12-24",
  "team": {
   "id": 5,
   "name": "hubcad25"
@@ -9061,9 +9061,9 @@
     "injury": {
      "status": "OUT",
      "type": "Ankle",
-     "expected_return": "2027-01-02",
+     "expected_return": "2027-01-16",
      "out_for_season": false,
-     "games_missed": 3
+     "games_missed": 10
     },
     "gp": 0,
     "g": 0,
@@ -9074,25 +9074,25 @@
     "so": 0,
     "pace": 0.0,
     "prior": {
-     "p10": 38.1,
-     "p50": 45.8,
-     "p90": 53.5
+     "p10": 34.8,
+     "p50": 41.8,
+     "p90": 48.9
     },
     "ros_prior": {
-     "p10": 21.2,
-     "p50": 25.4,
-     "p90": 29.7
+     "p10": 17.9,
+     "p50": 21.5,
+     "p90": 25.1
     },
     "ros": {
-     "mean": 25.4,
-     "p10": 14.7,
-     "p90": 36.1,
-     "games_left": 45
+     "mean": 21.5,
+     "p10": 12.0,
+     "p90": 31.0,
+     "games_left": 38
     },
     "final": {
-     "mean": 25.4,
-     "p10": 14.7,
-     "p90": 36.1
+     "mean": 21.5,
+     "p10": 12.0,
+     "p90": 31.0
     },
     "luck": null,
     "verdict": null
@@ -9605,9 +9605,9 @@
     "injury": {
      "status": "OUT",
      "type": "Upper Body",
-     "expected_return": "2027-01-05",
+     "expected_return": "2027-01-16",
      "out_for_season": false,
-     "games_missed": 5
+     "games_missed": 9
     },
     "gp": 27.0,
     "g": 7.0,
@@ -9615,25 +9615,25 @@
     "points": 25.0,
     "pace": 77.8,
     "prior": {
-     "p10": 46.2,
-     "p50": 50.9,
-     "p90": 55.3
+     "p10": 43.5,
+     "p50": 47.9,
+     "p90": 52.0
     },
     "ros_prior": {
-     "p10": 27.6,
-     "p50": 30.4,
-     "p90": 33.0
+     "p10": 24.8,
+     "p50": 27.4,
+     "p90": 29.7
     },
     "ros": {
-     "mean": 31.5,
-     "p10": 23.3,
-     "p90": 39.3,
-     "games_left": 40
+     "mean": 28.3,
+     "p10": 18.5,
+     "p90": 36.9,
+     "games_left": 36
     },
     "final": {
-     "mean": 56.5,
-     "p10": 48.3,
-     "p90": 64.3
+     "mean": 53.3,
+     "p10": 43.5,
+     "p90": 61.9
     },
     "luck": {
      "expected_points": 18.9,
@@ -13486,53 +13486,6 @@
    "verdict": "petit_echantillon"
   },
   {
-   "espn_id": 4233566,
-   "name": "Elias Pettersson",
-   "pos": "C",
-   "team": "VAN",
-   "owner": "LLT",
-   "mine": false,
-   "status": "OUT",
-   "type": "Upper Body",
-   "expected_return": "2027-01-05",
-   "out_for_season": false,
-   "games_missed": 5,
-   "ros": {
-    "mean": 31.5,
-    "p10": 23.3,
-    "p90": 39.3
-   },
-   "gp": 27.0,
-   "points": 25.0,
-   "luck": {
-    "expected_points": 18.9,
-    "net_points": 6.1,
-    "goals": {
-     "obs": 7,
-     "expected": 5.6,
-     "shots": 34,
-     "sh_obs": 0.206,
-     "sh_expected": 0.164,
-     "percentile": 0.751
-    },
-    "assists": {
-     "shots": 190,
-     "sh_obs": 0.168,
-     "sh_expected": 0.125,
-     "percentile": 0.961,
-     "obs_goals": 32,
-     "expected_goals": 23.7
-    },
-    "sh": 0.206,
-    "sh_career": 0.159,
-    "g_minus_ixg": 2.3,
-    "oish": 0.168,
-    "oish_career": 0.12,
-    "toi": 20.0
-   },
-   "verdict": "chanceux"
-  },
-  {
    "espn_id": 3042002,
    "name": "Bo Horvat",
    "pos": "C",
@@ -13602,6 +13555,53 @@
    "verdict": "petit_echantillon"
   },
   {
+   "espn_id": 4233566,
+   "name": "Elias Pettersson",
+   "pos": "C",
+   "team": "VAN",
+   "owner": "LLT",
+   "mine": false,
+   "status": "OUT",
+   "type": "Upper Body",
+   "expected_return": "2027-01-16",
+   "out_for_season": false,
+   "games_missed": 9,
+   "ros": {
+    "mean": 28.3,
+    "p10": 18.5,
+    "p90": 36.9
+   },
+   "gp": 27.0,
+   "points": 25.0,
+   "luck": {
+    "expected_points": 18.9,
+    "net_points": 6.1,
+    "goals": {
+     "obs": 7,
+     "expected": 5.6,
+     "shots": 34,
+     "sh_obs": 0.206,
+     "sh_expected": 0.164,
+     "percentile": 0.751
+    },
+    "assists": {
+     "shots": 190,
+     "sh_obs": 0.168,
+     "sh_expected": 0.125,
+     "percentile": 0.961,
+     "obs_goals": 32,
+     "expected_goals": 23.7
+    },
+    "sh": 0.206,
+    "sh_career": 0.159,
+    "g_minus_ixg": 2.3,
+    "oish": 0.168,
+    "oish_career": 0.12,
+    "toi": 20.0
+   },
+   "verdict": "chanceux"
+  },
+  {
    "espn_id": 5509,
    "name": "Zach Hyman",
    "pos": "RW",
@@ -13657,13 +13657,13 @@
    "mine": false,
    "status": "OUT",
    "type": "Ankle",
-   "expected_return": "2027-01-02",
+   "expected_return": "2027-01-16",
    "out_for_season": false,
-   "games_missed": 3,
+   "games_missed": 10,
    "ros": {
-    "mean": 25.4,
-    "p10": 14.7,
-    "p90": 36.1
+    "mean": 21.5,
+    "p10": 12.0,
+    "p90": 31.0
    },
    "gp": 0,
    "points": 0,
@@ -13806,7 +13806,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 54.32,
+     "pct_owned": 54.15,
      "ros": {
       "mean": 35.0,
       "p10": 25.9,
@@ -13852,7 +13852,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 33.78,
+     "pct_owned": 33.67,
      "ros": {
       "mean": 34.3,
       "p10": 25.4,
@@ -13898,7 +13898,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 54.54,
+     "pct_owned": 54.51,
      "ros": {
       "mean": 34.1,
       "p10": 25.3,
@@ -13944,7 +13944,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 58.85,
+     "pct_owned": 59.2,
      "ros": {
       "mean": 33.9,
       "p10": 25.2,
@@ -13990,7 +13990,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 45.96,
+     "pct_owned": 46.05,
      "ros": {
       "mean": 33.3,
       "p10": 21.4,
@@ -14036,7 +14036,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 84.62,
+     "pct_owned": 84.66,
      "ros": {
       "mean": 32.9,
       "p10": 24.4,
@@ -14082,7 +14082,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 12.1,
+     "pct_owned": 12.01,
      "ros": {
       "mean": 32.2,
       "p10": 20.7,
@@ -14128,7 +14128,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 54.96,
+     "pct_owned": 55.3,
      "ros": {
       "mean": 32.1,
       "p10": 20.6,
@@ -14174,7 +14174,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 88.85,
+     "pct_owned": 88.93,
      "ros": {
       "mean": 32.0,
       "p10": 20.6,
@@ -14220,7 +14220,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 56.52,
+     "pct_owned": 56.42,
      "ros": {
       "mean": 31.2,
       "p10": 20.0,
@@ -14268,7 +14268,7 @@
      "status": "INJURY_RESERVE",
      "expected_return": "2026-12-27",
      "games_missed": 0,
-     "pct_owned": 49.11,
+     "pct_owned": 49.09,
      "ros": {
       "mean": 23.9,
       "p10": 13.8,
@@ -14314,7 +14314,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 21.25,
+     "pct_owned": 21.23,
      "ros": {
       "mean": 23.5,
       "p10": 13.6,
@@ -14360,7 +14360,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 7.95,
+     "pct_owned": 7.93,
      "ros": {
       "mean": 23.3,
       "p10": 14.8,
@@ -14406,7 +14406,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 24.01,
+     "pct_owned": 24.04,
      "ros": {
       "mean": 22.1,
       "p10": 14.0,
@@ -14452,7 +14452,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 0.91,
+     "pct_owned": 0.93,
      "ros": {
       "mean": 22.0,
       "p10": 12.8,
@@ -14500,7 +14500,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 79.85,
+     "pct_owned": 79.92,
      "ros": {
       "mean": 36.8,
       "p10": 25.8,
@@ -14521,7 +14521,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 77.08,
+     "pct_owned": 77.09,
      "ros": {
       "mean": 35.8,
       "p10": 25.1,
@@ -14584,7 +14584,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 95.63,
+     "pct_owned": 95.7,
      "ros": {
       "mean": 35.1,
       "p10": 24.2,
@@ -14615,8 +14615,8 @@
    "p90": 1205.4,
    "ros_p10": 601.0,
    "ros_p90": 695.4,
-   "p_first": 0.603,
-   "delta_p_first_per_point": 0.00851
+   "p_first": 0.607,
+   "delta_p_first_per_point": 0.00847
   },
   {
    "team_id": 4,
@@ -14632,25 +14632,8 @@
    "p90": 1175.3,
    "ros_p10": 576.1,
    "ros_p90": 665.3,
-   "p_first": 0.231,
-   "delta_p_first_per_point": -0.00457
-  },
-  {
-   "team_id": 9,
-   "abbrev": "LLT",
-   "name": "Laurent's Lucrative Team",
-   "mine": false,
-   "points": 511.0,
-   "ros": 593.1,
-   "final": 1104.1,
-   "sd": 34.38,
-   "luck_points": 36.8,
-   "p10": 1060.0,
-   "p90": 1148.2,
-   "ros_p10": 549.0,
-   "ros_p90": 637.2,
-   "p_first": 0.07,
-   "delta_p_first_per_point": -0.00167
+   "p_first": 0.234,
+   "delta_p_first_per_point": -0.00464
   },
   {
    "team_id": 12,
@@ -14666,8 +14649,25 @@
    "p90": 1145.3,
    "ros_p10": 588.5,
    "ros_p90": 676.3,
+   "p_first": 0.062,
+   "delta_p_first_per_point": -0.00151
+  },
+  {
+   "team_id": 9,
+   "abbrev": "LLT",
+   "name": "Laurent's Lucrative Team",
+   "mine": false,
+   "points": 511.0,
+   "ros": 589.9,
+   "final": 1100.9,
+   "sd": 34.56,
+   "luck_points": 36.8,
+   "p10": 1056.6,
+   "p90": 1145.2,
+   "ros_p10": 545.6,
+   "ros_p90": 634.2,
    "p_first": 0.061,
-   "delta_p_first_per_point": -0.00148
+   "delta_p_first_per_point": -0.00149
   },
   {
    "team_id": 7,
@@ -14683,8 +14683,8 @@
    "p90": 1135.1,
    "ros_p10": 575.9,
    "ros_p90": 665.1,
-   "p_first": 0.035,
-   "delta_p_first_per_point": -0.00091
+   "p_first": 0.036,
+   "delta_p_first_per_point": -0.00093
   },
   {
    "team_id": 2,
@@ -14776,13 +14776,13 @@
    "abbrev": "IGm",
    "name": "Yan The Man",
    "mine": false,
-   "points": 353.0,
+   "points": 354.0,
    "ros": 547.6,
-   "final": 900.6,
+   "final": 901.6,
    "sd": 31.3,
    "luck_points": 10.1,
-   "p10": 860.5,
-   "p90": 940.7,
+   "p10": 861.5,
+   "p90": 941.7,
    "ros_p10": 507.5,
    "ros_p90": 587.7,
    "p_first": 0.0,
@@ -14794,14 +14794,14 @@
    "name": "Nickla",
    "mine": false,
    "points": 371.0,
-   "ros": 519.1,
-   "final": 890.1,
-   "sd": 30.31,
+   "ros": 515.2,
+   "final": 886.2,
+   "sd": 30.06,
    "luck_points": -15.3,
-   "p10": 851.3,
-   "p90": 928.9,
-   "ros_p10": 480.3,
-   "ros_p90": 557.9,
+   "p10": 847.7,
+   "p90": 924.7,
+   "ros_p10": 476.7,
+   "ros_p90": 553.7,
    "p_first": 0.0,
    "delta_p_first_per_point": -0.0
   }
