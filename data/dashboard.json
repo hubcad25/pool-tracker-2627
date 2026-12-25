@@ -1,5 +1,5 @@
 {
- "day": "2026-12-24",
+ "day": "2026-12-25",
  "team": {
   "id": 5,
   "name": "hubcad25"
@@ -13806,7 +13806,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 54.15,
+     "pct_owned": 54.12,
      "ros": {
       "mean": 35.0,
       "p10": 25.9,
@@ -13852,7 +13852,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 33.67,
+     "pct_owned": 33.66,
      "ros": {
       "mean": 34.3,
       "p10": 25.4,
@@ -13898,7 +13898,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 54.51,
+     "pct_owned": 54.56,
      "ros": {
       "mean": 34.1,
       "p10": 25.3,
@@ -13944,7 +13944,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 59.2,
+     "pct_owned": 59.52,
      "ros": {
       "mean": 33.9,
       "p10": 25.2,
@@ -13990,7 +13990,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 46.05,
+     "pct_owned": 46.1,
      "ros": {
       "mean": 33.3,
       "p10": 21.4,
@@ -14036,7 +14036,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 84.66,
+     "pct_owned": 84.76,
      "ros": {
       "mean": 32.9,
       "p10": 24.4,
@@ -14082,7 +14082,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 12.01,
+     "pct_owned": 12.02,
      "ros": {
       "mean": 32.2,
       "p10": 20.7,
@@ -14128,7 +14128,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 55.3,
+     "pct_owned": 55.52,
      "ros": {
       "mean": 32.1,
       "p10": 20.6,
@@ -14174,7 +14174,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 88.93,
+     "pct_owned": 89.02,
      "ros": {
       "mean": 32.0,
       "p10": 20.6,
@@ -14220,7 +14220,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 56.42,
+     "pct_owned": 56.43,
      "ros": {
       "mean": 31.2,
       "p10": 20.0,
@@ -14314,7 +14314,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 21.23,
+     "pct_owned": 21.27,
      "ros": {
       "mean": 23.5,
       "p10": 13.6,
@@ -14406,7 +14406,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 24.04,
+     "pct_owned": 24.11,
      "ros": {
       "mean": 22.1,
       "p10": 14.0,
@@ -14452,7 +14452,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 0.93,
+     "pct_owned": 0.94,
      "ros": {
       "mean": 22.0,
       "p10": 12.8,
@@ -14500,7 +14500,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 79.92,
+     "pct_owned": 80.05,
      "ros": {
       "mean": 36.8,
       "p10": 25.8,
@@ -14521,7 +14521,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 77.09,
+     "pct_owned": 77.14,
      "ros": {
       "mean": 35.8,
       "p10": 25.1,
@@ -14584,7 +14584,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 95.7,
+     "pct_owned": 95.79,
      "ros": {
       "mean": 35.1,
       "p10": 24.2,
