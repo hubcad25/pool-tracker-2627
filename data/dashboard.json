@@ -1,10 +1,16 @@
 {
- "day": "2026-12-25",
+ "day": "2026-12-26",
  "team": {
   "id": 5,
   "name": "hubcad25"
  },
- "alerts": [],
+ "alerts": [
+  {
+   "kind": "status",
+   "message": "Vilardi → IR (non divulguée), retour ~31 déc, manque 2 matchs",
+   "priority": 3
+  }
+ ],
  "players": [
   {
    "espn_id": 3114727,
@@ -385,32 +391,38 @@
    "group": "F",
    "team": "WPG",
    "slot": "F",
-   "injury": null,
+   "injury": {
+    "status": "INJURY_RESERVE",
+    "type": "Undisclosed",
+    "expected_return": "2026-12-31",
+    "out_for_season": false,
+    "games_missed": 2
+   },
    "gp": 39.0,
    "g": 8.0,
    "a": 19.0,
    "points": 27.0,
    "pace": 58.2,
    "prior": {
-    "p10": 64.7,
-    "p50": 70.2,
-    "p90": 75.6
+    "p10": 63.1,
+    "p50": 68.5,
+    "p90": 73.8
    },
    "ros_prior": {
-    "p10": 34.6,
-    "p50": 37.6,
-    "p90": 40.5
+    "p10": 33.1,
+    "p50": 35.9,
+    "p90": 38.7
    },
    "ros": {
-    "mean": 36.0,
-    "p10": 26.7,
-    "p90": 44.9,
-    "games_left": 45
+    "mean": 34.4,
+    "p10": 25.5,
+    "p90": 42.9,
+    "games_left": 43
    },
    "final": {
-    "mean": 63.0,
-    "p10": 53.7,
-    "p90": 71.9
+    "mean": 61.4,
+    "p10": 52.5,
+    "p90": 69.9
    },
    "luck": {
     "expected_points": 33.7,
@@ -4033,11 +4045,11 @@
     "team": "PIT",
     "slot": "D",
     "injury": {
-     "status": "DAY_TO_DAY",
+     "status": "INJURY_RESERVE",
      "type": "Lower Body",
-     "expected_return": "2026-12-26",
+     "expected_return": "2026-12-29",
      "out_for_season": false,
-     "games_missed": 0
+     "games_missed": 1
     },
     "gp": 33.0,
     "g": 5.0,
@@ -4045,25 +4057,25 @@
     "points": 12.0,
     "pace": 30.5,
     "prior": {
-     "p10": 18.7,
-     "p50": 22.5,
-     "p90": 26.5
+     "p10": 18.5,
+     "p50": 22.2,
+     "p90": 26.1
     },
     "ros_prior": {
-     "p10": 11.0,
-     "p50": 13.2,
-     "p90": 15.5
+     "p10": 10.8,
+     "p50": 12.9,
+     "p90": 15.2
     },
     "ros": {
-     "mean": 15.0,
-     "p10": 8.7,
-     "p90": 20.5,
-     "games_left": 47
+     "mean": 14.7,
+     "p10": 8.5,
+     "p90": 20.0,
+     "games_left": 46
     },
     "final": {
-     "mean": 27.0,
-     "p10": 20.7,
-     "p90": 32.5
+     "mean": 26.7,
+     "p10": 20.5,
+     "p90": 32.0
     },
     "luck": {
      "expected_points": 11.0,
@@ -5492,32 +5504,38 @@
     "group": "F",
     "team": "WPG",
     "slot": "F",
-    "injury": null,
+    "injury": {
+     "status": "INJURY_RESERVE",
+     "type": "Undisclosed",
+     "expected_return": "2026-12-31",
+     "out_for_season": false,
+     "games_missed": 2
+    },
     "gp": 39.0,
     "g": 8.0,
     "a": 19.0,
     "points": 27.0,
     "pace": 58.2,
     "prior": {
-     "p10": 64.7,
-     "p50": 70.2,
-     "p90": 75.6
+     "p10": 63.1,
+     "p50": 68.5,
+     "p90": 73.8
     },
     "ros_prior": {
-     "p10": 34.6,
-     "p50": 37.6,
-     "p90": 40.5
+     "p10": 33.1,
+     "p50": 35.9,
+     "p90": 38.7
     },
     "ros": {
-     "mean": 36.0,
-     "p10": 26.7,
-     "p90": 44.9,
-     "games_left": 45
+     "mean": 34.4,
+     "p10": 25.5,
+     "p90": 42.9,
+     "games_left": 43
     },
     "final": {
-     "mean": 63.0,
-     "p10": 53.7,
-     "p90": 71.9
+     "mean": 61.4,
+     "p10": 52.5,
+     "p90": 69.9
     },
     "luck": {
      "expected_points": 33.7,
@@ -13204,6 +13222,53 @@
  },
  "injuries": [
   {
+   "espn_id": 4233583,
+   "name": "Gabriel Vilardi",
+   "pos": "RW",
+   "team": "WPG",
+   "owner": "HC25",
+   "mine": true,
+   "status": "INJURY_RESERVE",
+   "type": "Undisclosed",
+   "expected_return": "2026-12-31",
+   "out_for_season": false,
+   "games_missed": 2,
+   "ros": {
+    "mean": 34.4,
+    "p10": 25.5,
+    "p90": 42.9
+   },
+   "gp": 39.0,
+   "points": 27.0,
+   "luck": {
+    "expected_points": 33.7,
+    "net_points": -6.7,
+    "goals": {
+     "obs": 8,
+     "expected": 15.1,
+     "shots": 72,
+     "sh_obs": 0.111,
+     "sh_expected": 0.21,
+     "percentile": 0.015
+    },
+    "assists": {
+     "shots": 334,
+     "sh_obs": 0.126,
+     "sh_expected": 0.123,
+     "percentile": 0.578,
+     "obs_goals": 42,
+     "expected_goals": 40.9
+    },
+    "sh": 0.111,
+    "sh_career": 0.186,
+    "g_minus_ixg": -6.3,
+    "oish": 0.126,
+    "oish_career": 0.105,
+    "toi": 18.4
+   },
+   "verdict": "malchanceux"
+  },
+  {
    "espn_id": 5149125,
    "name": "Connor Bedard",
    "pos": "C",
@@ -13763,6 +13828,53 @@
     "toi": 22.1
    },
    "verdict": "conforme"
+  },
+  {
+   "espn_id": 4063401,
+   "name": "Samuel Girard",
+   "pos": "D",
+   "team": "PIT",
+   "owner": "AC",
+   "mine": false,
+   "status": "INJURY_RESERVE",
+   "type": "Lower Body",
+   "expected_return": "2026-12-29",
+   "out_for_season": false,
+   "games_missed": 1,
+   "ros": {
+    "mean": 14.7,
+    "p10": 8.5,
+    "p90": 20.0
+   },
+   "gp": 33.0,
+   "points": 12.0,
+   "luck": {
+    "expected_points": 11.0,
+    "net_points": 1.0,
+    "goals": {
+     "obs": 5,
+     "expected": 3.5,
+     "shots": 34,
+     "sh_obs": 0.147,
+     "sh_expected": 0.104,
+     "percentile": 0.793
+    },
+    "assists": {
+     "shots": 251,
+     "sh_obs": 0.104,
+     "sh_expected": 0.11,
+     "percentile": 0.383,
+     "obs_goals": 26,
+     "expected_goals": 27.6
+    },
+    "sh": 0.147,
+    "sh_career": 0.047,
+    "g_minus_ixg": 1.6,
+    "oish": 0.104,
+    "oish_career": 0.102,
+    "toi": 19.8
+   },
+   "verdict": "conforme"
   }
  ],
  "free_agents": {
@@ -13806,7 +13918,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 54.12,
+     "pct_owned": 54.0,
      "ros": {
       "mean": 35.0,
       "p10": 25.9,
@@ -13852,7 +13964,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 33.66,
+     "pct_owned": 33.61,
      "ros": {
       "mean": 34.3,
       "p10": 25.4,
@@ -13898,7 +14010,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 54.56,
+     "pct_owned": 54.58,
      "ros": {
       "mean": 34.1,
       "p10": 25.3,
@@ -13944,7 +14056,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 59.52,
+     "pct_owned": 59.69,
      "ros": {
       "mean": 33.9,
       "p10": 25.2,
@@ -13990,7 +14102,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 46.1,
+     "pct_owned": 46.15,
      "ros": {
       "mean": 33.3,
       "p10": 21.4,
@@ -14036,7 +14148,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 84.76,
+     "pct_owned": 84.79,
      "ros": {
       "mean": 32.9,
       "p10": 24.4,
@@ -14082,7 +14194,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 12.02,
+     "pct_owned": 11.98,
      "ros": {
       "mean": 32.2,
       "p10": 20.7,
@@ -14128,7 +14240,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 55.52,
+     "pct_owned": 55.82,
      "ros": {
       "mean": 32.1,
       "p10": 20.6,
@@ -14174,7 +14286,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 89.02,
+     "pct_owned": 89.08,
      "ros": {
       "mean": 32.0,
       "p10": 20.6,
@@ -14220,7 +14332,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 56.43,
+     "pct_owned": 56.31,
      "ros": {
       "mean": 31.2,
       "p10": 20.0,
@@ -14268,7 +14380,7 @@
      "status": "INJURY_RESERVE",
      "expected_return": "2026-12-27",
      "games_missed": 0,
-     "pct_owned": 49.09,
+     "pct_owned": 49.07,
      "ros": {
       "mean": 23.9,
       "p10": 13.8,
@@ -14314,7 +14426,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 21.27,
+     "pct_owned": 21.25,
      "ros": {
       "mean": 23.5,
       "p10": 13.6,
@@ -14360,7 +14472,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 7.93,
+     "pct_owned": 7.95,
      "ros": {
       "mean": 23.3,
       "p10": 14.8,
@@ -14406,7 +14518,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 24.11,
+     "pct_owned": 24.16,
      "ros": {
       "mean": 22.1,
       "p10": 14.0,
@@ -14452,7 +14564,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 0.94,
+     "pct_owned": 0.96,
      "ros": {
       "mean": 22.0,
       "p10": 12.8,
@@ -14500,7 +14612,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 80.05,
+     "pct_owned": 80.15,
      "ros": {
       "mean": 36.8,
       "p10": 25.8,
@@ -14521,7 +14633,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 77.14,
+     "pct_owned": 77.18,
      "ros": {
       "mean": 35.8,
       "p10": 25.1,
@@ -14542,7 +14654,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 43.03,
+     "pct_owned": 43.01,
      "ros": {
       "mean": 35.5,
       "p10": 24.5,
@@ -14563,7 +14675,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 64.19,
+     "pct_owned": 64.14,
      "ros": {
       "mean": 35.2,
       "p10": 24.0,
@@ -14584,7 +14696,7 @@
      "status": "ACTIVE",
      "expected_return": null,
      "games_missed": null,
-     "pct_owned": 95.79,
+     "pct_owned": 95.83,
      "ros": {
       "mean": 35.1,
       "p10": 24.2,
@@ -14607,16 +14719,16 @@
    "name": "hubcad25",
    "mine": true,
    "points": 510.0,
-   "ros": 648.2,
-   "final": 1158.2,
-   "sd": 36.85,
+   "ros": 646.6,
+   "final": 1156.6,
+   "sd": 36.79,
    "luck_points": 10.0,
-   "p10": 1111.0,
-   "p90": 1205.4,
-   "ros_p10": 601.0,
-   "ros_p90": 695.4,
-   "p_first": 0.607,
-   "delta_p_first_per_point": 0.00847
+   "p10": 1109.4,
+   "p90": 1203.8,
+   "ros_p10": 599.4,
+   "ros_p90": 693.8,
+   "p_first": 0.594,
+   "delta_p_first_per_point": 0.00856
   },
   {
    "team_id": 4,
@@ -14632,8 +14744,8 @@
    "p90": 1175.3,
    "ros_p10": 576.1,
    "ros_p90": 665.3,
-   "p_first": 0.234,
-   "delta_p_first_per_point": -0.00464
+   "p_first": 0.241,
+   "delta_p_first_per_point": -0.00467
   },
   {
    "team_id": 12,
@@ -14649,8 +14761,8 @@
    "p90": 1145.3,
    "ros_p10": 588.5,
    "ros_p90": 676.3,
-   "p_first": 0.062,
-   "delta_p_first_per_point": -0.00151
+   "p_first": 0.064,
+   "delta_p_first_per_point": -0.00154
   },
   {
    "team_id": 9,
@@ -14666,8 +14778,8 @@
    "p90": 1145.2,
    "ros_p10": 545.6,
    "ros_p90": 634.2,
-   "p_first": 0.061,
-   "delta_p_first_per_point": -0.00149
+   "p_first": 0.063,
+   "delta_p_first_per_point": -0.00152
   },
   {
    "team_id": 7,
@@ -14683,8 +14795,8 @@
    "p90": 1135.1,
    "ros_p10": 575.9,
    "ros_p90": 665.1,
-   "p_first": 0.036,
-   "delta_p_first_per_point": -0.00093
+   "p_first": 0.037,
+   "delta_p_first_per_point": -0.00095
   },
   {
    "team_id": 2,
@@ -14701,7 +14813,7 @@
    "ros_p10": 533.4,
    "ros_p90": 614.4,
    "p_first": 0.001,
-   "delta_p_first_per_point": -2e-05
+   "delta_p_first_per_point": -3e-05
   },
   {
    "team_id": 1,
@@ -14760,14 +14872,14 @@
    "name": "Cuzo",
    "mine": false,
    "points": 355.0,
-   "ros": 548.2,
-   "final": 903.2,
-   "sd": 31.61,
+   "ros": 547.9,
+   "final": 902.9,
+   "sd": 31.59,
    "luck_points": -5.1,
-   "p10": 862.7,
-   "p90": 943.7,
-   "ros_p10": 507.7,
-   "ros_p90": 588.7,
+   "p10": 862.4,
+   "p90": 943.4,
+   "ros_p10": 507.4,
+   "ros_p90": 588.4,
    "p_first": 0.0,
    "delta_p_first_per_point": -0.0
   },
@@ -15151,6 +15263,7 @@
   "4063401": 49,
   "4063433": 93,
   "4063449": 5,
+  "4063460": 73,
   "4063502": 14,
   "4063569": 19,
   "4063605": 15,
@@ -15240,6 +15353,7 @@
   "4378677": 42,
   "4378683": 5,
   "4378686": 7,
+  "4378695": 13,
   "4391255": 44,
   "4392072": 74,
   "4392260": 73,
@@ -15368,6 +15482,7 @@
   "4697461": 6,
   "4697468": 50,
   "4697470": 93,
+  "4697648": 77,
   "4697681": 46,
   "4697683": 35,
   "4697686": 75,
