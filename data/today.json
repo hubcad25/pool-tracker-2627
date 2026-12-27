@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "updated": "2026-12-27T11:01:34-05:00",
+ "updated": "2026-12-27T12:02:20-05:00",
  "games": [
   {
    "id": 2026020612,
@@ -1018,7 +1018,7 @@
    "delta_p_first_per_point": -2e-05,
    "final": 1039.5,
    "sd": 31.07,
-   "expected_tonight": 5.6,
+   "expected_tonight": 5.3,
    "actual_tonight": null,
    "playing_tonight": 8,
    "players": [
@@ -1075,19 +1075,6 @@
      "p_start": null
     },
     {
-     "espn_id": 4196914,
-     "nhl_id": 8479979,
-     "name": "Jake Oettinger",
-     "pos": "G",
-     "team": "DAL",
-     "game_id": 2026020615,
-     "opp": "@MTL",
-     "start": "2026-12-28T00:00:00Z",
-     "expected": 1.0,
-     "actual": null,
-     "p_start": 0.845
-    },
-    {
      "espn_id": 4268466,
      "nhl_id": 8479987,
      "name": "Morgan Geekie",
@@ -1099,6 +1086,19 @@
      "expected": 0.76,
      "actual": null,
      "p_start": null
+    },
+    {
+     "espn_id": 4196914,
+     "nhl_id": 8479979,
+     "name": "Jake Oettinger",
+     "pos": "G",
+     "team": "DAL",
+     "game_id": 2026020615,
+     "opp": "@MTL",
+     "start": "2026-12-28T00:00:00Z",
+     "expected": 0.75,
+     "actual": null,
+     "p_start": 0.631
     },
     {
      "espn_id": 5291933,
