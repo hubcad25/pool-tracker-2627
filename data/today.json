@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "updated": "2026-12-27T10:02:07-05:00",
+ "updated": "2026-12-27T11:01:34-05:00",
  "games": [
   {
    "id": 2026020612,
@@ -8,7 +8,10 @@
    "away": "PHI",
    "home": "CHI",
    "state": "FUT",
-   "goals": null
+   "goals": {
+    "away": 3.19,
+    "home": 2.738
+   }
   },
   {
    "id": 2026020614,
@@ -16,7 +19,10 @@
    "away": "NYR",
    "home": "STL",
    "state": "FUT",
-   "goals": null
+   "goals": {
+    "away": 3.11,
+    "home": 3.448
+   }
   },
   {
    "id": 2026020613,
@@ -24,7 +30,10 @@
    "away": "EDM",
    "home": "CBJ",
    "state": "FUT",
-   "goals": null
+   "goals": {
+    "away": 3.551,
+    "home": 2.791
+   }
   },
   {
    "id": 2026020615,
@@ -32,7 +41,10 @@
    "away": "DAL",
    "home": "MTL",
    "state": "FUT",
-   "goals": null
+   "goals": {
+    "away": 2.811,
+    "home": 2.706
+   }
   },
   {
    "id": 2026020616,
@@ -40,7 +52,10 @@
    "away": "BOS",
    "home": "NJD",
    "state": "FUT",
-   "goals": null
+   "goals": {
+    "away": 3.005,
+    "home": 3.944
+   }
   },
   {
    "id": 2026020617,
@@ -48,7 +63,10 @@
    "away": "OTT",
    "home": "NYI",
    "state": "FUT",
-   "goals": null
+   "goals": {
+    "away": 3.316,
+    "home": 2.458
+   }
   },
   {
    "id": 2026020618,
@@ -56,11 +74,14 @@
    "away": "COL",
    "home": "ANA",
    "state": "FUT",
-   "goals": null
+   "goals": {
+    "away": 3.847,
+    "home": 3.103
+   }
   }
  ],
  "p_first": {
-  "now": 0.594,
+  "now": 0.639,
   "yesterday": 0.594,
   "history": [
    {
@@ -418,6 +439,10 @@
    {
     "day": "2026-12-26",
     "p_first": 0.594
+   },
+   {
+    "day": "2026-12-27",
+    "p_first": 0.639
    }
   ]
  },
@@ -428,11 +453,11 @@
    "name": "hubcad25",
    "mine": true,
    "points": 521.0,
-   "p_first": 0.594,
-   "delta_p_first_per_point": 0.00856,
-   "final": 1156.6,
-   "sd": 36.79,
-   "expected_tonight": 5.0,
+   "p_first": 0.639,
+   "delta_p_first_per_point": 0.00829,
+   "final": 1159.2,
+   "sd": 36.35,
+   "expected_tonight": 5.1,
    "actual_tonight": null,
    "playing_tonight": 6,
    "players": [
@@ -471,7 +496,7 @@
      "game_id": 2026020613,
      "opp": "@CBJ",
      "start": "2026-12-27T23:00:00Z",
-     "expected": 1.53,
+     "expected": 1.58,
      "actual": null,
      "p_start": null
     },
@@ -484,7 +509,7 @@
      "game_id": 2026020613,
      "opp": "EDM",
      "start": "2026-12-27T23:00:00Z",
-     "expected": 0.57,
+     "expected": 0.6,
      "actual": null,
      "p_start": null
     },
@@ -497,7 +522,7 @@
      "game_id": 2026020613,
      "opp": "EDM",
      "start": "2026-12-27T23:00:00Z",
-     "expected": 0.11,
+     "expected": 0.09,
      "actual": null,
      "p_start": 0.102
     },
@@ -510,7 +535,7 @@
      "game_id": 2026020616,
      "opp": "BOS",
      "start": "2026-12-28T00:00:00Z",
-     "expected": 0.92,
+     "expected": 0.93,
      "actual": null,
      "p_start": null
     }
@@ -522,10 +547,10 @@
    "name": "NWA",
    "mine": false,
    "points": 518.0,
-   "p_first": 0.241,
-   "delta_p_first_per_point": -0.00467,
-   "final": 1130.7,
-   "sd": 34.79,
+   "p_first": 0.217,
+   "delta_p_first_per_point": -0.00462,
+   "final": 1128.1,
+   "sd": 34.76,
    "expected_tonight": 6.7,
    "actual_tonight": null,
    "playing_tonight": 9,
@@ -539,7 +564,7 @@
      "game_id": 2026020613,
      "opp": "@CBJ",
      "start": "2026-12-27T23:00:00Z",
-     "expected": 1.12,
+     "expected": 1.16,
      "actual": null,
      "p_start": null
     },
@@ -552,7 +577,7 @@
      "game_id": 2026020613,
      "opp": "@CBJ",
      "start": "2026-12-27T23:00:00Z",
-     "expected": 0.3,
+     "expected": 0.31,
      "actual": null,
      "p_start": null
     },
@@ -565,7 +590,7 @@
      "game_id": 2026020616,
      "opp": "BOS",
      "start": "2026-12-28T00:00:00Z",
-     "expected": 1.33,
+     "expected": 1.32,
      "actual": null,
      "p_start": null
     },
@@ -578,7 +603,7 @@
      "game_id": 2026020615,
      "opp": "DAL",
      "start": "2026-12-28T00:00:00Z",
-     "expected": 0.84,
+     "expected": 0.86,
      "actual": null,
      "p_start": null
     },
@@ -617,7 +642,7 @@
      "game_id": 2026020616,
      "opp": "BOS",
      "start": "2026-12-28T00:00:00Z",
-     "expected": 0.13,
+     "expected": 0.16,
      "actual": null,
      "p_start": 0.117
     },
@@ -656,9 +681,9 @@
    "mine": false,
    "points": 477.0,
    "p_first": 0.064,
-   "delta_p_first_per_point": -0.00154,
-   "final": 1101.4,
-   "sd": 34.29,
+   "delta_p_first_per_point": -0.00165,
+   "final": 1101.2,
+   "sd": 34.41,
    "expected_tonight": 7.5,
    "actual_tonight": null,
    "playing_tonight": 9,
@@ -711,7 +736,7 @@
      "game_id": 2026020617,
      "opp": "OTT",
      "start": "2026-12-28T00:00:00Z",
-     "expected": 0.67,
+     "expected": 0.68,
      "actual": null,
      "p_start": null
     },
@@ -737,7 +762,7 @@
      "game_id": 2026020616,
      "opp": "BOS",
      "start": "2026-12-28T00:00:00Z",
-     "expected": 0.61,
+     "expected": 0.6,
      "actual": null,
      "p_start": null
     },
@@ -788,11 +813,11 @@
    "name": "Laurent's Lucrative Team",
    "mine": false,
    "points": 516.0,
-   "p_first": 0.063,
-   "delta_p_first_per_point": -0.00152,
-   "final": 1100.9,
-   "sd": 34.56,
-   "expected_tonight": 6.6,
+   "p_first": 0.053,
+   "delta_p_first_per_point": -0.00142,
+   "final": 1098.2,
+   "sd": 33.98,
+   "expected_tonight": 6.5,
    "actual_tonight": null,
    "playing_tonight": 7,
    "players": [
@@ -818,7 +843,7 @@
      "game_id": 2026020613,
      "opp": "@CBJ",
      "start": "2026-12-27T23:00:00Z",
-     "expected": 1.76,
+     "expected": 1.82,
      "actual": null,
      "p_start": null
     },
@@ -857,7 +882,7 @@
      "game_id": 2026020616,
      "opp": "@NJD",
      "start": "2026-12-28T00:00:00Z",
-     "expected": 0.64,
+     "expected": 0.66,
      "actual": null,
      "p_start": null
     },
@@ -870,7 +895,7 @@
      "game_id": 2026020617,
      "opp": "OTT",
      "start": "2026-12-28T00:00:00Z",
-     "expected": 0.53,
+     "expected": 0.4,
      "actual": null,
      "p_start": 0.469
     },
@@ -895,10 +920,10 @@
    "name": "Vincenzo for the win",
    "mine": false,
    "points": 474.0,
-   "p_first": 0.037,
-   "delta_p_first_per_point": -0.00095,
-   "final": 1090.5,
-   "sd": 34.79,
+   "p_first": 0.026,
+   "delta_p_first_per_point": -0.00074,
+   "final": 1084.3,
+   "sd": 34.49,
    "expected_tonight": 4.6,
    "actual_tonight": null,
    "playing_tonight": 6,
@@ -990,10 +1015,10 @@
    "mine": false,
    "points": 476.0,
    "p_first": 0.001,
-   "delta_p_first_per_point": -3e-05,
-   "final": 1040.9,
-   "sd": 31.58,
-   "expected_tonight": 5.5,
+   "delta_p_first_per_point": -2e-05,
+   "final": 1039.5,
+   "sd": 31.07,
+   "expected_tonight": 5.6,
    "actual_tonight": null,
    "playing_tonight": 8,
    "players": [
@@ -1019,7 +1044,7 @@
      "game_id": 2026020613,
      "opp": "@CBJ",
      "start": "2026-12-27T23:00:00Z",
-     "expected": 0.59,
+     "expected": 0.61,
      "actual": null,
      "p_start": null
     },
@@ -1032,7 +1057,7 @@
      "game_id": 2026020613,
      "opp": "@CBJ",
      "start": "2026-12-27T23:00:00Z",
-     "expected": 0.4,
+     "expected": 0.42,
      "actual": null,
      "p_start": null
     },
@@ -1045,7 +1070,7 @@
      "game_id": 2026020615,
      "opp": "DAL",
      "start": "2026-12-28T00:00:00Z",
-     "expected": 0.98,
+     "expected": 1.0,
      "actual": null,
      "p_start": null
     },
@@ -1058,7 +1083,7 @@
      "game_id": 2026020615,
      "opp": "@MTL",
      "start": "2026-12-28T00:00:00Z",
-     "expected": 0.95,
+     "expected": 1.0,
      "actual": null,
      "p_start": 0.845
     },
@@ -1097,7 +1122,7 @@
      "game_id": 2026020615,
      "opp": "DAL",
      "start": "2026-12-28T00:00:00Z",
-     "expected": 0.67,
+     "expected": 0.66,
      "actual": null,
      "p_start": null
     }
@@ -1111,8 +1136,8 @@
    "points": 443.0,
    "p_first": 0.0,
    "delta_p_first_per_point": -0.0,
-   "final": 1012.7,
-   "sd": 34.34,
+   "final": 1001.8,
+   "sd": 31.97,
    "expected_tonight": 3.0,
    "actual_tonight": null,
    "playing_tonight": 5,
@@ -1152,7 +1177,7 @@
      "game_id": 2026020613,
      "opp": "EDM",
      "start": "2026-12-27T23:00:00Z",
-     "expected": 0.61,
+     "expected": 0.66,
      "actual": null,
      "p_start": null
     },
@@ -1165,7 +1190,7 @@
      "game_id": 2026020613,
      "opp": "EDM",
      "start": "2026-12-27T23:00:00Z",
-     "expected": 0.56,
+     "expected": 0.58,
      "actual": null,
      "p_start": null
     },
@@ -1178,7 +1203,7 @@
      "game_id": 2026020616,
      "opp": "@NJD",
      "start": "2026-12-28T00:00:00Z",
-     "expected": 0.22,
+     "expected": 0.16,
      "actual": null,
      "p_start": 0.193
     }
@@ -1192,8 +1217,8 @@
    "points": 437.0,
    "p_first": 0.0,
    "delta_p_first_per_point": -0.0,
-   "final": 990.8,
-   "sd": 32.98,
+   "final": 991.6,
+   "sd": 32.44,
    "expected_tonight": 5.2,
    "actual_tonight": null,
    "playing_tonight": 7,
@@ -1220,7 +1245,7 @@
      "game_id": 2026020616,
      "opp": "@NJD",
      "start": "2026-12-28T00:00:00Z",
-     "expected": 1.09,
+     "expected": 1.11,
      "actual": null,
      "p_start": null
     },
@@ -1259,7 +1284,7 @@
      "game_id": 2026020616,
      "opp": "@NJD",
      "start": "2026-12-28T00:00:00Z",
-     "expected": 0.67,
+     "expected": 0.66,
      "actual": null,
      "p_start": null
     },
@@ -1299,8 +1324,8 @@
    "points": 420.0,
    "p_first": 0.0,
    "delta_p_first_per_point": -0.0,
-   "final": 919.9,
-   "sd": 31.51,
+   "final": 929.4,
+   "sd": 31.18,
    "expected_tonight": 3.1,
    "actual_tonight": null,
    "playing_tonight": 5,
@@ -1380,9 +1405,9 @@
    "points": 381.0,
    "p_first": 0.0,
    "delta_p_first_per_point": -0.0,
-   "final": 886.2,
-   "sd": 30.06,
-   "expected_tonight": 2.7,
+   "final": 889.2,
+   "sd": 29.63,
+   "expected_tonight": 2.8,
    "actual_tonight": null,
    "playing_tonight": 4,
    "players": [
@@ -1408,7 +1433,7 @@
      "game_id": 2026020615,
      "opp": "DAL",
      "start": "2026-12-28T00:00:00Z",
-     "expected": 0.71,
+     "expected": 0.72,
      "actual": null,
      "p_start": null
     },
@@ -1434,7 +1459,7 @@
      "game_id": 2026020618,
      "opp": "@ANA",
      "start": "2026-12-28T01:00:00Z",
-     "expected": 0.49,
+     "expected": 0.59,
      "actual": null,
      "p_start": 0.439
     }
@@ -1448,8 +1473,8 @@
    "points": 360.0,
    "p_first": 0.0,
    "delta_p_first_per_point": -0.0,
-   "final": 902.9,
-   "sd": 31.59,
+   "final": 898.2,
+   "sd": 31.08,
    "expected_tonight": 5.4,
    "actual_tonight": null,
    "playing_tonight": 8,
@@ -1568,8 +1593,8 @@
    "points": 356.0,
    "p_first": 0.0,
    "delta_p_first_per_point": -0.0,
-   "final": 901.6,
-   "sd": 31.3,
+   "final": 882.7,
+   "sd": 31.25,
    "expected_tonight": 6.9,
    "actual_tonight": null,
    "playing_tonight": 10,
@@ -1609,7 +1634,7 @@
      "game_id": 2026020613,
      "opp": "EDM",
      "start": "2026-12-27T23:00:00Z",
-     "expected": 0.83,
+     "expected": 0.86,
      "actual": null,
      "p_start": null
     },
@@ -1622,7 +1647,7 @@
      "game_id": 2026020613,
      "opp": "@CBJ",
      "start": "2026-12-27T23:00:00Z",
-     "expected": 0.64,
+     "expected": 0.66,
      "actual": null,
      "p_start": null
     },
@@ -1745,7 +1770,7 @@
    "game_id": 2026020613,
    "opp": "@CBJ",
    "start": "2026-12-27T23:00:00Z",
-   "expected": 1.53,
+   "expected": 1.58,
    "actual": null,
    "p_start": null,
    "injury": null
@@ -1759,7 +1784,7 @@
    "game_id": 2026020613,
    "opp": "EDM",
    "start": "2026-12-27T23:00:00Z",
-   "expected": 0.57,
+   "expected": 0.6,
    "actual": null,
    "p_start": null,
    "injury": null
@@ -1773,7 +1798,7 @@
    "game_id": 2026020613,
    "opp": "EDM",
    "start": "2026-12-27T23:00:00Z",
-   "expected": 0.11,
+   "expected": 0.09,
    "actual": null,
    "p_start": 0.102,
    "injury": null
@@ -1787,7 +1812,7 @@
    "game_id": 2026020616,
    "opp": "BOS",
    "start": "2026-12-28T00:00:00Z",
-   "expected": 0.92,
+   "expected": 0.93,
    "actual": null,
    "p_start": null,
    "injury": null
@@ -1803,7 +1828,7 @@
    "game_id": 2026020616,
    "opp": "BOS",
    "start": "2026-12-28T00:00:00Z",
-   "expected": 1.33,
+   "expected": 1.32,
    "actual": null,
    "p_start": null,
    "owner": {
@@ -1811,8 +1836,8 @@
     "abbrev": "NWA",
     "name": "NWA"
    },
-   "delta_p_first_per_point": -0.00467,
-   "threat": -0.00621
+   "delta_p_first_per_point": -0.00462,
+   "threat": -0.0061
   },
   {
    "espn_id": 4352722,
@@ -1823,7 +1848,7 @@
    "game_id": 2026020613,
    "opp": "@CBJ",
    "start": "2026-12-27T23:00:00Z",
-   "expected": 1.12,
+   "expected": 1.16,
    "actual": null,
    "p_start": null,
    "owner": {
@@ -1831,8 +1856,8 @@
     "abbrev": "NWA",
     "name": "NWA"
    },
-   "delta_p_first_per_point": -0.00467,
-   "threat": -0.00522
+   "delta_p_first_per_point": -0.00462,
+   "threat": -0.00534
   },
   {
    "espn_id": 5216858,
@@ -1851,8 +1876,8 @@
     "abbrev": "NWA",
     "name": "NWA"
    },
-   "delta_p_first_per_point": -0.00467,
-   "threat": -0.00404
+   "delta_p_first_per_point": -0.00462,
+   "threat": -0.004
   },
   {
    "espn_id": 5080230,
@@ -1863,7 +1888,7 @@
    "game_id": 2026020615,
    "opp": "DAL",
    "start": "2026-12-28T00:00:00Z",
-   "expected": 0.84,
+   "expected": 0.86,
    "actual": null,
    "p_start": null,
    "owner": {
@@ -1871,8 +1896,8 @@
     "abbrev": "NWA",
     "name": "NWA"
    },
-   "delta_p_first_per_point": -0.00467,
-   "threat": -0.00394
+   "delta_p_first_per_point": -0.00462,
+   "threat": -0.00396
   },
   {
    "espn_id": 5798,
@@ -1891,8 +1916,8 @@
     "abbrev": "NWA",
     "name": "NWA"
    },
-   "delta_p_first_per_point": -0.00467,
-   "threat": -0.00375
+   "delta_p_first_per_point": -0.00462,
+   "threat": -0.00371
   },
   {
    "espn_id": 4697446,
@@ -1911,8 +1936,8 @@
     "abbrev": "NWA",
     "name": "NWA"
    },
-   "delta_p_first_per_point": -0.00467,
-   "threat": -0.0034
+   "delta_p_first_per_point": -0.00462,
+   "threat": -0.00336
   },
   {
    "espn_id": 3895074,
@@ -1923,7 +1948,7 @@
    "game_id": 2026020613,
    "opp": "@CBJ",
    "start": "2026-12-27T23:00:00Z",
-   "expected": 1.76,
+   "expected": 1.82,
    "actual": null,
    "p_start": null,
    "owner": {
@@ -1931,28 +1956,28 @@
     "abbrev": "LLT",
     "name": "Laurent's Lucrative Team"
    },
-   "delta_p_first_per_point": -0.00152,
-   "threat": -0.00268
+   "delta_p_first_per_point": -0.00142,
+   "threat": -0.00259
   },
   {
-   "espn_id": 2562605,
-   "nhl_id": 8476462,
-   "name": "Dougie Hamilton",
-   "pos": "D",
-   "team": "NJD",
-   "game_id": 2026020616,
-   "opp": "BOS",
-   "start": "2026-12-28T00:00:00Z",
-   "expected": 0.53,
+   "espn_id": 3041969,
+   "nhl_id": 8477492,
+   "name": "Nathan MacKinnon",
+   "pos": "C",
+   "team": "COL",
+   "game_id": 2026020618,
+   "opp": "@ANA",
+   "start": "2026-12-28T01:00:00Z",
+   "expected": 1.57,
    "actual": null,
    "p_start": null,
    "owner": {
-    "team_id": 4,
-    "abbrev": "NWA",
-    "name": "NWA"
+    "team_id": 12,
+    "abbrev": "RICo",
+    "name": "Rico"
    },
-   "delta_p_first_per_point": -0.00467,
-   "threat": -0.0025
+   "delta_p_first_per_point": -0.00165,
+   "threat": -0.00259
   }
  ]
 }
