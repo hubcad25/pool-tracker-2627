@@ -444,7 +444,7 @@ espn_id,nhl_id,canonical_id,name,method
 3115032,8477986,brandon_montour,Brandon Montour,name
 3115033,8477987,ryan_donato,Ryan Donato,name
 3115035,8477989,christian_dvorak,Christian Dvorak,name
-3115036,,,Brandon Halverson,unmatched
+3115036,8477990,,Brandon Halverson,name
 3115546,8477992,,Jonas Johansson,name
 3120307,8478042,viktor_arvidsson,Viktor Arvidsson,name
 3149603,8478047,michael_bunting,Michael Bunting,search:name
@@ -805,7 +805,7 @@ espn_id,nhl_id,canonical_id,name,method
 4378669,8480802,ryan_mcleod,Ryan McLeod,name
 4378671,8480835,jack_drury,Jack Drury,name
 4378677,8480796,martin_fehervary,Martin Fehervary,name
-4378682,,akil_thomas,Akil Thomas,unmatched
+4378682,8480851,akil_thomas,Akil Thomas,name
 4378683,8480434,sean_durzi,Sean Durzi,name
 4378685,8480870,benoit_olivier_groulx,Bo Groulx,name
 4378686,8480860,kevin_bahl,Kevin Bahl,name
