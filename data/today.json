@@ -1,13 +1,13 @@
 {
  "date": "2026-12-28",
- "updated": "2026-12-28T12:02:29-05:00",
+ "updated": "2026-12-28T14:57:46-05:00",
  "games": [
   {
    "id": 2026020619,
    "start": "2026-12-28T19:00:00Z",
    "away": "VGK",
    "home": "MIN",
-   "state": "FUT",
+   "state": "LIVE",
    "goals": {
     "away": 2.996,
     "home": 3.467
@@ -81,7 +81,7 @@
   }
  ],
  "p_first": {
-  "now": 0.679,
+  "now": 0.68,
   "yesterday": 0.639,
   "history": [
    {
@@ -446,7 +446,7 @@
    },
    {
     "day": "2026-12-28",
-    "p_first": 0.679
+    "p_first": 0.68
    }
   ]
  },
@@ -457,8 +457,8 @@
    "name": "hubcad25",
    "mine": true,
    "points": 527.0,
-   "p_first": 0.679,
-   "delta_p_first_per_point": 0.00794,
+   "p_first": 0.68,
+   "delta_p_first_per_point": 0.00793,
    "final": 1160.3,
    "sd": 36.08,
    "expected_tonight": 7.9,
@@ -577,8 +577,8 @@
    "name": "NWA",
    "mine": false,
    "points": 524.0,
-   "p_first": 0.207,
-   "delta_p_first_per_point": -0.00481,
+   "p_first": 0.208,
+   "delta_p_first_per_point": -0.00482,
    "final": 1126.5,
    "sd": 33.82,
    "expected_tonight": 7.2,
@@ -711,7 +711,7 @@
    "mine": false,
    "points": 484.0,
    "p_first": 0.058,
-   "delta_p_first_per_point": -0.00161,
+   "delta_p_first_per_point": -0.00162,
    "final": 1098.6,
    "sd": 33.88,
    "expected_tonight": 3.9,
@@ -791,10 +791,10 @@
    "name": "Laurent's Lucrative Team",
    "mine": false,
    "points": 520.0,
-   "p_first": 0.046,
-   "delta_p_first_per_point": -0.00134,
-   "final": 1094.9,
-   "sd": 33.56,
+   "p_first": 0.045,
+   "delta_p_first_per_point": -0.00132,
+   "final": 1094.5,
+   "sd": 33.54,
    "expected_tonight": 6.4,
    "actual_tonight": null,
    "playing_tonight": 7,
@@ -1380,8 +1380,8 @@
    "points": 425.0,
    "p_first": 0.0,
    "delta_p_first_per_point": -0.0,
-   "final": 933.0,
-   "sd": 31.09,
+   "final": 932.5,
+   "sd": 31.05,
    "expected_tonight": 6.5,
    "actual_tonight": null,
    "playing_tonight": 9,
@@ -1933,8 +1933,8 @@
     "abbrev": "NWA",
     "name": "NWA"
    },
-   "delta_p_first_per_point": -0.00481,
-   "threat": -0.00591
+   "delta_p_first_per_point": -0.00482,
+   "threat": -0.00593
   },
   {
    "espn_id": 4024854,
@@ -1953,8 +1953,8 @@
     "abbrev": "NWA",
     "name": "NWA"
    },
-   "delta_p_first_per_point": -0.00481,
-   "threat": -0.00588
+   "delta_p_first_per_point": -0.00482,
+   "threat": -0.00589
   },
   {
    "espn_id": 4352722,
@@ -1973,8 +1973,8 @@
     "abbrev": "NWA",
     "name": "NWA"
    },
-   "delta_p_first_per_point": -0.00481,
-   "threat": -0.0046
+   "delta_p_first_per_point": -0.00482,
+   "threat": -0.00461
   },
   {
    "espn_id": 5545,
@@ -1993,8 +1993,8 @@
     "abbrev": "NWA",
     "name": "NWA"
    },
-   "delta_p_first_per_point": -0.00481,
-   "threat": -0.00422
+   "delta_p_first_per_point": -0.00482,
+   "threat": -0.00423
   },
   {
    "espn_id": 5149172,
@@ -2013,7 +2013,7 @@
     "abbrev": "NWA",
     "name": "NWA"
    },
-   "delta_p_first_per_point": -0.00481,
+   "delta_p_first_per_point": -0.00482,
    "threat": -0.00351
   },
   {
@@ -2033,8 +2033,8 @@
     "abbrev": "NWA",
     "name": "NWA"
    },
-   "delta_p_first_per_point": -0.00481,
-   "threat": -0.00339
+   "delta_p_first_per_point": -0.00482,
+   "threat": -0.0034
   },
   {
    "espn_id": 3899979,
@@ -2053,7 +2053,7 @@
     "abbrev": "NWA",
     "name": "NWA"
    },
-   "delta_p_first_per_point": -0.00481,
+   "delta_p_first_per_point": -0.00482,
    "threat": -0.00339
   },
   {
@@ -2073,7 +2073,7 @@
     "abbrev": "NWA",
     "name": "NWA"
    },
-   "delta_p_first_per_point": -0.00481,
+   "delta_p_first_per_point": -0.00482,
    "threat": -0.00261
   }
  ]
