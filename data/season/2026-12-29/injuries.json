@@ -565,9 +565,9 @@
   "name": "Mavrik Bourque",
   "pos": "C",
   "pro_team": "NSH",
-  "injury_status": "OUT",
+  "injury_status": "INJURY_RESERVE",
   "injury_type": "Upper Body",
-  "expected_return": "2027-01-05",
+  "expected_return": "2027-01-07",
   "out_for_season": false,
   "pct_owned": 2.45
  },
