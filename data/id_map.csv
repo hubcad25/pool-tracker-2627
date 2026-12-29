@@ -484,6 +484,7 @@ espn_id,nhl_id,canonical_id,name,method
 3151741,8478046,danton_heinen,Danton Heinen,name
 3151763,8478115,pierre_engvall,Pierre Engvall,name
 3151784,8478055,gustav_forsling,Gustav Forsling,name
+3151792,,kevin_labanc,Kevin Labanc,unmatched
 3151981,8478009,ilya_sorokin,Ilya Sorokin,name
 3490175,,,Danick Martel,unmatched
 3527554,8478366,frank_vatrano,Frank Vatrano,name
@@ -1301,7 +1302,7 @@ espn_id,nhl_id,canonical_id,name,method
 5104200,8483756,jared_wright,Jared Wright,name
 5104209,,abram_wiebe,Abram Wiebe,unmatched
 5104219,8482949,,Arsenii Sergeev,name
-5104221,,cole_ohara,Cole O'Hara,unmatched
+5104221,8483696,cole_ohara,Cole O'Hara,name
 5104231,,joel_nystrom,Joel Nystrom,unmatched
 5104602,8483532,,Clay Stevenson,name
 5104716,8481719,maxwell_crozier,Maxwell Crozier,name
