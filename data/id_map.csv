@@ -864,7 +864,7 @@ espn_id,nhl_id,canonical_id,name,method
 4419815,8482634,alex_steeves,Alex Steeves,name
 4422415,8481624,ilya_mikheyev,Ilya Mikheyev,name
 4423398,,emil_bemstrom,Emil Bemstrom,unmatched
-4425678,,jonas_rondbjerg,Jonas Rondbjerg,unmatched
+4425678,8480007,jonas_rondbjerg,Jonas Rondbjerg,name
 4565222,8481559,jack_hughes,Jack Hughes,name
 4565223,8481554,kaapo_kakko,Kaapo Kakko,name
 4565224,8481523,kirby_dach,Kirby Dach,name
@@ -1589,6 +1589,7 @@ espn_id,nhl_id,canonical_id,name,method
 5334662,8485957,,Alberts Smits,name
 5342440,,,Keaton Verhoeff,unmatched
 5342529,8486067,gavin_mckenna,Gavin McKenna,name
+5342673,,,Joshua Kotai,unmatched
 5342690,,,Oscar Hemming,unmatched
 5346852,8486189,vitali_pinchuk,Vitali Pinchuk,name
 5357746,,,Benjamin Rautiainen,unmatched
