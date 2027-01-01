@@ -352,7 +352,7 @@ espn_id,nhl_id,canonical_id,name,method
 3042138,,tyler_motte,Tyler Motte,unmatched
 3042191,8477365,connor_clifton,Connor Clifton,name
 3042198,8477369,carson_soucy,Carson Soucy,name
-3042228,,,Joshua Brown,unmatched
+3042228,8477384,,Joshua Brown,name
 3042255,8477335,kyle_burroughs,Kyle Burroughs,name
 3042269,8477346,mackenzie_weegar,MacKenzie Weegar,name
 3042283,8477320,anton_blidh,Anton Blidh,name
@@ -1261,6 +1261,7 @@ espn_id,nhl_id,canonical_id,name,method
 5080204,8483442,jagger_firkus,Jagger Firkus,name
 5080205,8483436,,Artem Duda,name
 5080207,8483489,fraser_minten,Fraser Minten,name
+5080208,8483459,,Dylan James,name
 5080210,8483521,noah_warren,Noah Warren,name
 5080211,8483432,luca_del_bel_belluz,Luca Del Bel Belluz,name
 5080212,,seamus_casey,Seamus Casey,unmatched
